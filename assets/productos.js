@@ -14,7 +14,9 @@
 
    Campos:
    - id: lo que va en la dirección de la ficha (producto.html?p=id).
-   - marca, nombre, tipo (por ejemplo «Apósito de colágeno con plata»; null si falta), familia (nombre corto).
+   - marca y linea: el catálogo agrupa por marca y, dentro de ella, por línea (por ejemplo Covalon › CovaWound™).
+   - nombre, tipo (por ejemplo «Apósito de colágeno con plata»; null si falta).
+     Cada producto es un grupo de la lista de CTH (por ejemplo «CovaWound Hydrocolloid Con borde»), con su propia ficha.
    - descripcion: una o dos frases del fabricante.
    - presentaciones: una por línea de la lista de CTH:
        codigo: el código de la lista (va en el mensaje de WhatsApp para que CTH identifique el producto);
@@ -27,49 +29,101 @@
    - ficha: enlace a la ficha técnica del fabricante (null mientras no llegue). */
 window.CTH_PRODUCTOS = [
   {
-    id: 'covawound-silicona',
+    id: 'covawound-silicone-sin-borde',
     marca: 'Covalon',
-    nombre: 'CovaWound™ Silicone',
-    tipo: 'Apósito de silicona',
-    familia: 'Apósito de silicona',
+    linea: 'CovaWound™',
+    nombre: 'CovaWound™ Silicone sin borde',
+    tipo: 'Apósito de silicona sin borde',
     descripcion: null,
     presentaciones: [
-      { codigo: '1000505', nombre: 'Sin borde · 5 cm × 5 cm', precio: 6.05, existencia: 'disponible' },
-      { codigo: '1000507', nombre: 'Sin borde · 5 cm × 7 cm', precio: 7.26, existencia: 'disponible' },
-      { codigo: '1001010', nombre: 'Sin borde · 10 cm × 10 cm', precio: 9.68, existencia: 'disponible' },
-      { codigo: '1001212', nombre: 'Sin borde · 12,5 cm × 12,5 cm', precio: 14.53, existencia: 'baja' },
-      { codigo: '1001520', nombre: 'Sin borde · 15 cm × 20 cm', precio: null, existencia: 'disponible' },
-      { codigo: '1012026', nombre: 'Con borde (talón) · 20 cm × 26,5 cm', precio: 31.47, existencia: 'disponible' },
-      { codigo: '1012530', nombre: 'Con borde · 25 cm × 30 cm', precio: 72.63, existencia: 'disponible' },
-      { codigo: '1051517', nombre: 'Con borde (sacro) · 15 cm × 17 cm', precio: 33.89, existencia: 'disponible' },
-      { codigo: '1030505', nombre: 'Con borde (Lite) · 5 cm × 5 cm', precio: null, existencia: 'agotado' },
-      { codigo: '1031020', nombre: 'Con borde (Lite) · 10 cm × 20 cm', precio: null, existencia: 'agotado' },
-      { codigo: '1031212', nombre: 'Con borde (Lite) · 12,5 cm × 12,5 cm', precio: null, existencia: 'disponible' },
-      { codigo: '1031513', nombre: 'Con borde (Lite, oval) · 15 cm × 13 cm', precio: null, existencia: 'disponible' },
-      { codigo: '1031515', nombre: 'Con borde (Lite) · 15 cm × 15 cm', precio: null, existencia: 'agotado' },
-      { codigo: '1041020', nombre: 'Sin borde (Lite) · 10 cm × 20 cm', precio: 15.01, existencia: 'disponible' },
-      { codigo: '1047575', nombre: 'Sin borde (Lite) · 7,5 cm × 7,5 cm', precio: null, existencia: 'disponible' }
+      { codigo: '1000505', nombre: '5 cm × 5 cm', precio: 6.05, existencia: 'disponible' },
+      { codigo: '1000507', nombre: '5 cm × 7 cm', precio: 7.26, existencia: 'disponible' },
+      { codigo: '1001010', nombre: '10 cm × 10 cm', precio: 9.68, existencia: 'disponible' },
+      { codigo: '1001212', nombre: '12,5 cm × 12,5 cm', precio: 14.53, existencia: 'baja' },
+      { codigo: '1001520', nombre: '15 cm × 20 cm', precio: null, existencia: 'disponible' }
     ],
     aporta: [],
     foto: null,
     ficha: null
   },
   {
-    id: 'covawound-foam',
+    id: 'covawound-silicone-con-borde',
     marca: 'Covalon',
-    nombre: 'CovaWound™ Foam',
-    tipo: 'Apósito de espuma',
-    familia: 'Apósito de espuma',
+    linea: 'CovaWound™',
+    nombre: 'CovaWound™ Silicone con borde',
+    tipo: 'Apósito de silicona con borde',
     descripcion: null,
     presentaciones: [
-      { codigo: '2000505', nombre: 'Sin borde · 5 cm × 5 cm', precio: null, existencia: 'agotado' },
-      { codigo: '2001010', nombre: 'Sin borde · 10 cm × 10 cm', precio: 8.47, existencia: 'disponible' },
-      { codigo: '2001013', nombre: 'Sin borde (talón) · 10 cm × 13 cm', precio: null, existencia: 'agotado' },
-      { codigo: '2001020', nombre: 'Sin borde · 10 cm × 20 cm', precio: 15.83, existencia: 'disponible' },
-      { codigo: '2010505', nombre: 'Con borde (medida de la almohadilla) · 5 cm × 5 cm', precio: 8.47, existencia: 'baja' },
-      { codigo: '2010520', nombre: 'Con borde (medida de la almohadilla) · 5 cm × 20 cm', precio: 18.16, existencia: 'agotado' },
-      { codigo: '2011010', nombre: 'Con borde (medida de la almohadilla) · 10 cm × 10 cm', precio: 18.16, existencia: 'baja' },
-      { codigo: '2011110', nombre: 'Con borde (oval) · 14 cm × 15 cm', precio: null, existencia: 'disponible' }
+      { codigo: '1012026', nombre: 'Talón · 20 cm × 26,5 cm', precio: 31.47, existencia: 'disponible' },
+      { codigo: '1012530', nombre: '25 cm × 30 cm', precio: 72.63, existencia: 'disponible' },
+      { codigo: '1051517', nombre: 'Sacro · 15 cm × 17 cm', precio: 33.89, existencia: 'disponible' }
+    ],
+    aporta: [],
+    foto: null,
+    ficha: null
+  },
+  {
+    id: 'covawound-silicone-con-borde-lite',
+    marca: 'Covalon',
+    linea: 'CovaWound™',
+    nombre: 'CovaWound™ Silicone con borde Lite',
+    tipo: 'Apósito de silicona con borde, versión Lite',
+    descripcion: null,
+    presentaciones: [
+      { codigo: '1030505', nombre: '5 cm × 5 cm', precio: null, existencia: 'agotado' },
+      { codigo: '1031020', nombre: '10 cm × 20 cm', precio: null, existencia: 'agotado' },
+      { codigo: '1031212', nombre: '12,5 cm × 12,5 cm', precio: null, existencia: 'disponible' },
+      { codigo: '1031513', nombre: 'Oval · 15 cm × 13 cm', precio: null, existencia: 'disponible' },
+      { codigo: '1031515', nombre: '15 cm × 15 cm', precio: null, existencia: 'agotado' }
+    ],
+    aporta: [],
+    foto: null,
+    ficha: null
+  },
+  {
+    id: 'covawound-silicone-sin-borde-lite',
+    marca: 'Covalon',
+    linea: 'CovaWound™',
+    nombre: 'CovaWound™ Silicone sin borde Lite',
+    tipo: 'Apósito de silicona sin borde, versión Lite',
+    descripcion: null,
+    presentaciones: [
+      { codigo: '1041020', nombre: '10 cm × 20 cm', precio: 15.01, existencia: 'disponible' },
+      { codigo: '1047575', nombre: '7,5 cm × 7,5 cm', precio: null, existencia: 'disponible' }
+    ],
+    aporta: [],
+    foto: null,
+    ficha: null
+  },
+  {
+    id: 'covawound-foam-sin-borde',
+    marca: 'Covalon',
+    linea: 'CovaWound™',
+    nombre: 'CovaWound™ Foam sin borde',
+    tipo: 'Apósito de espuma sin borde',
+    descripcion: null,
+    presentaciones: [
+      { codigo: '2000505', nombre: '5 cm × 5 cm', precio: null, existencia: 'agotado' },
+      { codigo: '2001010', nombre: '10 cm × 10 cm', precio: 8.47, existencia: 'disponible' },
+      { codigo: '2001013', nombre: 'Talón · 10 cm × 13 cm', precio: null, existencia: 'agotado' },
+      { codigo: '2001020', nombre: '10 cm × 20 cm', precio: 15.83, existencia: 'disponible' }
+    ],
+    aporta: [],
+    foto: null,
+    ficha: null
+  },
+  {
+    id: 'covawound-foam-con-borde',
+    marca: 'Covalon',
+    linea: 'CovaWound™',
+    nombre: 'CovaWound™ Foam con borde',
+    tipo: 'Apósito de espuma con borde',
+    descripcion: null,
+    presentaciones: [
+      { codigo: '2010505', nombre: '5 cm × 5 cm (medida de la almohadilla)', precio: 8.47, existencia: 'baja' },
+      { codigo: '2010520', nombre: '5 cm × 20 cm (medida de la almohadilla)', precio: 18.16, existencia: 'agotado' },
+      { codigo: '2011010', nombre: '10 cm × 10 cm (medida de la almohadilla)', precio: 18.16, existencia: 'baja' },
+      { codigo: '2011110', nombre: 'Oval · 14 cm × 15 cm', precio: null, existencia: 'disponible' }
     ],
     aporta: [],
     foto: null,
@@ -78,9 +132,9 @@ window.CTH_PRODUCTOS = [
   {
     id: 'covawound-alginate',
     marca: 'Covalon',
-    nombre: 'CovaWound™ Alginate',
-    tipo: 'Alginato',
-    familia: 'Alginato',
+    linea: 'CovaWound™',
+    nombre: 'CovaWound™ Alginate sin plata',
+    tipo: 'Alginato sin plata',
     descripcion: null,
     presentaciones: [
       { codigo: '3000230', nombre: 'Cuerda · 2 cm × 30 cm', precio: 5.57, existencia: 'agotado' },
@@ -96,9 +150,9 @@ window.CTH_PRODUCTOS = [
   {
     id: 'covawound-alginate-ag',
     marca: 'Covalon',
-    nombre: 'CovaWound™ Alginate Ag',
+    linea: 'CovaWound™',
+    nombre: 'CovaWound™ Alginate con plata',
     tipo: 'Alginato con plata',
-    familia: 'Alginato con plata',
     descripcion: null,
     presentaciones: [
       { codigo: '3100230', nombre: 'Cuerda · 2 cm × 30 cm', precio: 18.40, existencia: 'disponible' },
@@ -113,47 +167,73 @@ window.CTH_PRODUCTOS = [
   {
     id: 'covawound-super-absorbent',
     marca: 'Covalon',
+    linea: 'CovaWound™',
     nombre: 'CovaWound™ Super Absorbent',
-    tipo: 'Apósito superabsorbente',
-    familia: 'Apósito superabsorbente',
+    tipo: 'Apósito superabsorbente sin borde',
     descripcion: null,
     presentaciones: [
-      { codigo: '4000575', nombre: 'Sin borde · 5 cm × 7,5 cm', precio: null, existencia: 'agotado' },
-      { codigo: '4001010', nombre: 'Sin borde · 10 cm × 10 cm', precio: 12.00, existencia: 'disponible' },
-      { codigo: '4002020', nombre: 'Sin borde · 20 cm × 20 cm', precio: 29.05, existencia: 'disponible' }
+      { codigo: '4000575', nombre: '5 cm × 7,5 cm', precio: null, existencia: 'agotado' },
+      { codigo: '4001010', nombre: '10 cm × 10 cm', precio: 12.00, existencia: 'disponible' },
+      { codigo: '4002020', nombre: '20 cm × 20 cm', precio: 29.05, existencia: 'disponible' }
     ],
     aporta: [],
     foto: null,
     ficha: null
   },
   {
-    id: 'covawound-hydrocolloid',
+    id: 'covawound-hydrocolloid-sin-borde',
     marca: 'Covalon',
-    nombre: 'CovaWound™ Hydrocolloid',
-    tipo: 'Apósito hidrocoloide',
-    familia: 'Apósito hidrocoloide',
+    linea: 'CovaWound™',
+    nombre: 'CovaWound™ Hydrocolloid sin borde',
+    tipo: 'Apósito hidrocoloide sin borde (estándar)',
     descripcion: null,
     presentaciones: [
-      { codigo: '5000505', nombre: 'Sin borde (estándar) · 5 cm × 5 cm', precio: null, existencia: 'agotado' },
-      { codigo: '5000510', nombre: 'Sin borde (estándar) · 5 cm × 10 cm', precio: null, existencia: 'agotado' },
-      { codigo: '5000520', nombre: 'Sin borde (estándar) · 5 cm × 20 cm', precio: 7.94, existencia: 'disponible' },
-      { codigo: '5001010', nombre: 'Sin borde (estándar) · 10 cm × 10 cm', precio: 4.84, existencia: 'agotado' },
-      { codigo: '5001515', nombre: 'Sin borde (estándar) · 15 cm × 15 cm', precio: 13.56, existencia: 'disponible' },
-      { codigo: '5002020', nombre: 'Sin borde (estándar) · 20 cm × 20 cm', precio: null, existencia: 'agotado' },
-      { codigo: '5010505', nombre: 'Con borde (estándar) · 5 cm × 5 cm', precio: 6.05, existencia: 'disponible' },
-      { codigo: '5011010', nombre: 'Con borde (estándar) · 10 cm × 10 cm', precio: 12.10, existencia: 'disponible' },
-      { codigo: '5011012', nombre: 'Con borde · 10 cm × 12 cm', precio: null, existencia: 'baja' },
-      { codigo: '5011515', nombre: 'Con borde (estándar) · 15 cm × 15 cm', precio: null, existencia: 'agotado' },
-      { codigo: '5200505', nombre: 'Delgado / transparente · 5 cm × 5 cm', precio: 4.84, existencia: 'disponible' },
-      { codigo: '5200507', nombre: 'Delgado / transparente · 5 cm × 7 cm', precio: 3.15, existencia: 'disponible' },
-      { codigo: '5200510', nombre: 'Delgado / transparente · 5 cm × 10 cm', precio: 7.26, existencia: 'disponible' },
-      { codigo: '5200520', nombre: 'Delgado / transparente · 5 cm × 20 cm', precio: null, existencia: 'agotado' },
-      { codigo: '5201010', nombre: 'Delgado / transparente · 10 cm × 10 cm', precio: 4.84, existencia: 'disponible' },
-      { codigo: '5201015', nombre: 'Delgado / transparente · 10 cm × 15 cm', precio: null, existencia: 'agotado' },
-      { codigo: '5201025', nombre: 'Delgado / transparente · 10 cm × 25 cm', precio: 15.83, existencia: 'disponible' },
-      { codigo: '5201515', nombre: 'Delgado / transparente · 15 cm × 15 cm', precio: 18.16, existencia: 'disponible' },
-      { codigo: '5201520', nombre: 'Delgado / transparente · 15 cm × 20 cm', precio: null, existencia: 'agotado' },
-      { codigo: '5202020', nombre: 'Delgado / transparente · 20 cm × 20 cm', precio: 19.37, existencia: 'disponible' }
+      { codigo: '5000505', nombre: '5 cm × 5 cm', precio: null, existencia: 'agotado' },
+      { codigo: '5000510', nombre: '5 cm × 10 cm', precio: null, existencia: 'agotado' },
+      { codigo: '5000520', nombre: '5 cm × 20 cm', precio: 7.94, existencia: 'disponible' },
+      { codigo: '5001010', nombre: '10 cm × 10 cm', precio: 4.84, existencia: 'agotado' },
+      { codigo: '5001515', nombre: '15 cm × 15 cm', precio: 13.56, existencia: 'disponible' },
+      { codigo: '5002020', nombre: '20 cm × 20 cm', precio: null, existencia: 'agotado' }
+    ],
+    aporta: [],
+    foto: null,
+    ficha: null
+  },
+  {
+    id: 'covawound-hydrocolloid-con-borde',
+    marca: 'Covalon',
+    linea: 'CovaWound™',
+    nombre: 'CovaWound™ Hydrocolloid con borde',
+    tipo: 'Apósito hidrocoloide con borde',
+    descripcion: null,
+    presentaciones: [
+      { codigo: '5010505', nombre: '5 cm × 5 cm', precio: 6.05, existencia: 'disponible' },
+      { codigo: '5011010', nombre: '10 cm × 10 cm', precio: 12.10, existencia: 'disponible' },
+      { codigo: '5011012', nombre: '10 cm × 12 cm', precio: null, existencia: 'baja' },
+      { codigo: '5011515', nombre: '15 cm × 15 cm', precio: null, existencia: 'agotado' }
+    ],
+    aporta: [],
+    foto: null,
+    ficha: null
+  },
+  {
+    id: 'covawound-hydrocolloid-delgado',
+    marca: 'Covalon',
+    linea: 'CovaWound™',
+    nombre: 'CovaWound™ Hydrocolloid delgado',
+    tipo: 'Apósito hidrocoloide delgado / transparente',
+    descripcion: null,
+    presentaciones: [
+      { codigo: '5200505', nombre: '5 cm × 5 cm', precio: 4.84, existencia: 'disponible' },
+      { codigo: '5200507', nombre: '5 cm × 7 cm', precio: 3.15, existencia: 'disponible' },
+      { codigo: '5200510', nombre: '5 cm × 10 cm', precio: 7.26, existencia: 'disponible' },
+      { codigo: '5200520', nombre: '5 cm × 20 cm', precio: null, existencia: 'agotado' },
+      { codigo: '5201010', nombre: '10 cm × 10 cm', precio: 4.84, existencia: 'disponible' },
+      { codigo: '5201015', nombre: '10 cm × 15 cm', precio: null, existencia: 'agotado' },
+      { codigo: '5201025', nombre: '10 cm × 25 cm', precio: 15.83, existencia: 'disponible' },
+      { codigo: '5201515', nombre: '15 cm × 15 cm', precio: 18.16, existencia: 'disponible' },
+      { codigo: '5201520', nombre: '15 cm × 20 cm', precio: null, existencia: 'agotado' },
+      { codigo: '5202020', nombre: '20 cm × 20 cm', precio: 19.37, existencia: 'disponible' }
     ],
     aporta: [],
     foto: null,
@@ -162,9 +242,9 @@ window.CTH_PRODUCTOS = [
   {
     id: 'colactive-plus',
     marca: 'Covalon',
-    nombre: 'ColActive® PLUS',
-    tipo: 'Apósito de colágeno',
-    familia: 'Colágeno',
+    linea: 'ColActive® PLUS',
+    nombre: 'ColActive® PLUS sin plata',
+    tipo: 'Apósito de colágeno sin plata',
     descripcion: null,
     presentaciones: [
       { codigo: '5550220', nombre: '5 cm × 5 cm', precio: 14.89, existencia: 'disponible' },
@@ -177,9 +257,9 @@ window.CTH_PRODUCTOS = [
   {
     id: 'colactive-plus-ag',
     marca: 'Covalon',
-    nombre: 'ColActive® PLUS Ag',
+    linea: 'ColActive® PLUS',
+    nombre: 'ColActive® PLUS con plata',
     tipo: 'Apósito de colágeno con plata',
-    familia: 'Colágeno con plata',
     descripcion: 'Apósito antimicrobiano diseñado para ayudar a mantener un ambiente húmedo en la superficie de la herida y apoyar el proceso de cicatrización.',
     presentaciones: [
       { codigo: '5551220', nombre: '5 cm × 5 cm', precio: 16.52, existencia: 'disponible' },
@@ -196,9 +276,9 @@ window.CTH_PRODUCTOS = [
   {
     id: 'iv-clear',
     marca: 'Covalon',
+    linea: 'IV Clear™',
     nombre: 'IV Clear™',
     tipo: null,
-    familia: 'IV Clear',
     descripcion: null,
     presentaciones: [
       { codigo: 'TWBD1012', nombre: 'Sin muesca · 10 cm × 12 cm', precio: null, existencia: 'pedido' },
@@ -213,9 +293,9 @@ window.CTH_PRODUCTOS = [
   {
     id: 'surgiclear',
     marca: 'Covalon',
+    linea: 'SurgiClear™',
     nombre: 'SurgiClear™',
     tipo: null,
-    familia: 'SurgiClear',
     descripcion: null,
     presentaciones: [
       { codigo: 'TWBD1017', nombre: '4 cm × 7 cm', precio: null, existencia: 'pedido' },
@@ -232,13 +312,13 @@ window.CTH_PRODUCTOS = [
   {
     id: 'platsul-a-crema',
     marca: 'Platsul',
+    linea: 'Platsul',
     nombre: 'Platsul-A crema',
     tipo: 'Crema',
-    familia: 'Crema',
     descripcion: null,
     presentaciones: [
-      { codigo: 'PLATSUL100', nombre: '100 g', precio: 26.70, existencia: 'disponible' },
       { codigo: 'PLATSUL30', nombre: '30 g', precio: 13.68, existencia: 'disponible' },
+      { codigo: 'PLATSUL100', nombre: '100 g', precio: 26.70, existencia: 'disponible' },
       { codigo: 'PLATSUL400', nombre: '400 g', precio: 56.39, existencia: 'agotado' }
     ],
     aporta: [],
@@ -248,9 +328,9 @@ window.CTH_PRODUCTOS = [
   {
     id: 'platsul-a-aerosol',
     marca: 'Platsul',
+    linea: 'Platsul',
     nombre: 'Platsul-A aerosol',
     tipo: 'Aerosol',
-    familia: 'Aerosol',
     descripcion: null,
     presentaciones: [
       { codigo: 'PLATAER', nombre: '50 ml', precio: 48.82, existencia: 'disponible' }
@@ -262,9 +342,9 @@ window.CTH_PRODUCTOS = [
   {
     id: 'platsul-ag-hilos-de-plata',
     marca: 'Platsul',
+    linea: 'Platsul',
     nombre: 'Platsul-Ag hilos de plata',
     tipo: 'Apósito con hilos de plata',
-    familia: 'Apósito con hilos de plata',
     descripcion: null,
     presentaciones: [
       { codigo: 'PLATSULH', nombre: '10 cm × 10 cm', precio: 43.02, existencia: 'disponible' }

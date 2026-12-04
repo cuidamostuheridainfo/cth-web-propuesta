@@ -180,6 +180,7 @@ Reemplaza, solo para los productos, «la web no vende ni muestra precios» (11 n
 - **Sin precio en la lista:** la presentación se muestra con «Consultar precio» y se puede agregar al pedido; CTH da el precio por WhatsApp.
 - **Existencia:** se muestra. Agotado no se puede pedir; «Pocas unidades» (Baja) y «Bajo pedido» (Contrapedido) sí, con su aviso.
 - **Catálogo:** los productos de Covalon y Platsul de las listas. Los de minoristas siguen retirados (30 oct).
+- **Agrupación (Jenny, 4 dic):** por marca y, dentro de ella, por línea, como los títulos de la lista de CTH: Covalon › CovaWound™ (Silicone sin borde, con borde, con borde Lite, sin borde Lite; Foam sin borde y con borde; Alginate sin plata y con plata; Super Absorbent; Hydrocolloid sin borde, con borde y delgado), ColActive® PLUS (sin plata y con plata), IV Clear™ y SurgiClear™; Platsul (crema, aerosol, hilos de plata). Cada tipo tiene su propia ficha. Reemplaza la «ficha por familia» del 30 oct.
 - **Mensaje de WhatsApp:** productos con su presentación y código, cantidades, precio y total, con el código `WEB-PEDIDO`. Sin nombre ni dirección: llegan con el WhatsApp de la persona. Sin datos clínicos.
 - **El pedido vive solo en el navegador** de la persona, mientras arma el pedido. Se puede vaciar.
 - **Más adelante:** la venta y el cobro pasan a la tienda de GESPRO, según la propuesta del 4 dic (Doc de Claude «CTH — Migración a Cloudflare, salida de Shopify y tienda con GESPRO»: https://claude.ai/artifact/BhobdsFuzR5TcGrocyKc1u).

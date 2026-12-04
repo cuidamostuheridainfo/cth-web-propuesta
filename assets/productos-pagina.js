@@ -50,21 +50,41 @@
   }
 
   // ---------- Catálogo ----------
-  var cat = document.getElementById('catalogo');
-  if (cat) {
-    cat.innerHTML = DATOS.map(function (p) {
+  // Agrupado por marca y, dentro de ella, por línea (4 dic): Covalon › CovaWound™, ColActive® PLUS…; Platsul.
+  function tarjeta(p) {
       var min = desde(p);
       var n = (p.presentaciones || []).length;
       var precio = min !== null ? 'Desde ' + usd(min) : 'Consultar precio';
       return '<a href="producto.html?p=' + encodeURIComponent(p.id) + '" class="prod-card" style="display: flex; flex-direction: column; gap: 14px; padding: 16px; border-radius: 18px; border: 1px solid #C9D9DE; background: #FFFFFF; color: #013451; text-decoration: none;">' +
         foto(p, 170) +
         '<span style="display: flex; flex-direction: column; gap: 6px; padding: 0 6px 6px; flex: 1;">' +
-          '<span style="font-size: 13px; font-weight: 700; color: #167E89; text-transform: uppercase; letter-spacing: 0.08em;">' + esc(p.marca) + '</span>' +
           '<span style="font-size: 20px; font-weight: 700;">' + esc(p.nombre) + '</span>' +
           '<span style="font-size: 15px; line-height: 1.5; color: #514C4C;">' + esc(p.tipo || TIPO_PEND) + (n ? ' · ' + n + (n === 1 ? ' presentación' : ' presentaciones') : '') + '</span>' +
           '<span style="font-size: 17px; font-weight: 700; color: #013451; margin-top: auto; padding-top: 6px;">' + esc(precio) + '</span>' +
           '<span style="font-size: 15px; font-weight: 700; color: #167E89;">Ver y pedir →</span>' +
         '</span></a>';
+  }
+  var cat = document.getElementById('catalogo');
+  if (cat) {
+    var marcas = [], porMarca = {};
+    DATOS.forEach(function (p) {
+      if (!porMarca[p.marca]) { porMarca[p.marca] = { lineas: [], porLinea: {} }; marcas.push(p.marca); }
+      var m = porMarca[p.marca], l = p.linea || p.marca;
+      if (!m.porLinea[l]) { m.porLinea[l] = []; m.lineas.push(l); }
+      m.porLinea[l].push(p);
+    });
+    cat.innerHTML = marcas.map(function (mk) {
+      var m = porMarca[mk];
+      return '<section aria-label="' + esc(mk) + '" style="display: flex; flex-direction: column; gap: 22px;">' +
+        '<h2 style="margin: 0; padding-bottom: 10px; border-bottom: 2px solid #013451; font-size: 28px; font-weight: 700; color: #013451;">' + esc(mk) + '</h2>' +
+        m.lineas.map(function (l) {
+          var solo = m.lineas.length === 1 && l === mk;
+          return '<div style="display: flex; flex-direction: column; gap: 14px;">' +
+            (solo ? '' : '<h3 style="margin: 0; font-size: 20px; font-weight: 700; color: #167E89;">' + esc(l) + '</h3>') +
+            '<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 20px;">' + m.porLinea[l].map(tarjeta).join('') + '</div>' +
+          '</div>';
+        }).join('') +
+      '</section>';
     }).join('');
   }
 
@@ -106,11 +126,11 @@
 
   ficha.innerHTML =
     '<div style="border-bottom: 1px solid #E3ECEF;"><nav aria-label="Ruta" style="max-width: 1200px; margin: 0 auto; padding: 16px 24px; font-size: 14px; color: #514C4C;">' +
-      '<a href="index.html" style="color: #167E89;">CTH</a> / <a href="productos.html" style="color: #167E89;">Productos</a> / <span aria-current="page">' + esc(p.familia) + '</span></nav></div>' +
+      '<a href="index.html" style="color: #167E89;">CTH</a> / <a href="productos.html" style="color: #167E89;">Productos</a> / ' + esc(p.marca) + (p.linea && p.linea !== p.marca ? ' / ' + esc(p.linea) : '') + ' / <span aria-current="page">' + esc(p.nombre) + '</span></nav></div>' +
     '<section style="max-width: 1200px; margin: 0 auto; padding: 32px 24px 40px; display: flex; flex-wrap: wrap; gap: 32px 48px; align-items: flex-start;">' +
       '<div style="flex: 1 1 280px; max-width: 460px; min-width: 0;">' + foto(p, 320) + '</div>' +
       '<div style="flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 14px;">' +
-        '<p style="margin: 0; font-size: 13px; font-weight: 700; color: #167E89; text-transform: uppercase; letter-spacing: 0.12em;">' + esc(p.marca) + '</p>' +
+        '<p style="margin: 0; font-size: 13px; font-weight: 700; color: #167E89; text-transform: uppercase; letter-spacing: 0.12em;">' + esc(p.marca + (p.linea && p.linea !== p.marca ? ' · ' + p.linea : '')) + '</p>' +
         '<h1 style="margin: 0; font-size: 36px; line-height: 1.15; font-weight: 700; color: #013451;">' + esc(p.nombre) + '</h1>' +
         '<p style="margin: 0; font-size: 19px; color: #013451;">' + esc(p.tipo || TIPO_PEND) + '</p>' +
         '<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #514C4C;">' + desc + '</p>' +

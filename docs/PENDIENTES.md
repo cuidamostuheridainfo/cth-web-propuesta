@@ -6,7 +6,7 @@
 
 - **22 presentaciones sin precio** en la lista de CTH: hoy dicen «Consultar precio». Pedir los precios a CTH.
 - **Actualización de precios y existencia:** quién envía la lista nueva y cada cuánto. Al llegar, se actualiza `assets/productos.js` por código.
-- **Fotos oficiales, descripción y «Qué aporta esta tecnología»** de los 13 productos, según el fabricante (hoy solo ColActive® PLUS Ag tiene texto).
+- **Fotos oficiales, descripción y «Qué aporta esta tecnología»** de los 19 tipos de producto, según el fabricante (hoy solo ColActive® PLUS Ag tiene texto).
 - **Tipo de producto de IV Clear™ y SurgiClear™:** según la ficha del fabricante (hoy va entre corchetes).
 - **Quién atiende los pedidos** que llegan por WhatsApp con `WEB-PEDIDO` (Carmen atiende hoy las compras de Shopify).
 - **«Consultar disponibilidad» se quitó de la ficha:** lo reemplaza «Agregar al pedido». «Consulta con un especialista» sigue.

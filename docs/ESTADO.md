@@ -16,7 +16,7 @@
 
 ## 4 dic 2026
 
-- **Productos con precio y pedido por WhatsApp** (decisión de Jenny): 13 productos y 74 presentaciones de las listas de CTH (Covalon y Platsul), con precio público por unidad en USD y existencia. 52 tienen precio; 22 dicen «Consultar precio»; 17 están agotadas y no se pueden pedir. La ficha agrega al pedido; la página nueva `pedido.html` lo envía por WhatsApp (`WEB-PEDIDO`). La web no cobra ni guarda pedidos.
+- **Productos con precio y pedido por WhatsApp** (decisión de Jenny): 19 tipos de producto y 74 presentaciones de las listas de CTH (Covalon y Platsul), agrupados por marca y línea como en la lista (Covalon › CovaWound™, ColActive® PLUS, IV Clear™, SurgiClear™; Platsul), cada tipo con su ficha, con precio público por unidad en USD y existencia. 52 tienen precio; 22 dicen «Consultar precio»; 17 están agotadas y no se pueden pedir. La ficha agrega al pedido; la página nueva `pedido.html` lo envía por WhatsApp (`WEB-PEDIDO`). La web no cobra ni guarda pedidos.
 - **Propuesta para la gerencia:** migrar la web a Cloudflare, salir de Shopify (USD 39 al mes, 1 pedido en 30 días) y, más adelante, vender y cobrar desde la tienda de GESPRO. Doc de Claude «CTH — Migración a Cloudflare, salida de Shopify y tienda con GESPRO» (https://claude.ai/artifact/BhobdsFuzR5TcGrocyKc1u) y presentación «CTH: nueva web, salida de Shopify y tienda con GESPRO» (https://claude.ai/artifact/3s6JsNed1cxjoJ53AyCDVD). Contienen datos internos: no van en este repositorio.
 - **GESPRO:** el usuario de Jenny solo ve Medical Shields; no se sabe si la empresa CTH está creada. La tienda en línea de GESPRO existe (catálogo, carrito, pagos con comprobante y en línea); su API no cobra.
 
@@ -57,7 +57,7 @@ Páginas nuevas (19 nov), con la misma cabecera y el mismo pie:
 |---|---|---|
 | `pedido.html` (4 dic) | «Tu pedido»: productos, cantidades y total; lo envía por WhatsApp | `WEB-PEDIDO` |
 | `cita.html` | «Solicita tu cita» para pacientes y familiares: abre WhatsApp o el correo con el mensaje listo | `WEB-CITA` |
-| `productos.html` | Catálogo: 13 productos con «Desde USD …» (4 dic) | `WEB-PRODUCTOS` |
+| `productos.html` | Catálogo por marca y línea: 19 tipos con «Desde USD …» (4 dic) | `WEB-PRODUCTOS` |
 | `producto.html?p=<id>` | Ficha: presentación con precio y existencia, cantidad y «Agregar al pedido» (4 dic); «Consulta con un especialista» | `WEB-PRODUCTOS` |
 
 Botones de WhatsApp (19 nov): un solo número; «quiero agendar una cita», «quisiera el enlace para IRIS» o «quiero información», con el código de la página. El formulario de Corporativo («Hablemos de una colaboración») todavía no envía: se define al migrar a Cloudflare Pages.
