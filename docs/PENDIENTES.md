@@ -6,10 +6,10 @@
 
 - **22 presentaciones sin precio** en la lista de CTH: hoy dicen «Consultar precio». Pedir los precios a CTH.
 - **Actualización de precios y existencia:** quién envía la lista nueva y cada cuánto. Al llegar, se actualiza `assets/productos.js` por código.
-- **Fotos oficiales, descripción y «Qué aporta esta tecnología»** de los 19 tipos de producto, según el fabricante (hoy solo ColActive® PLUS Ag tiene texto).
-- **Tipo de producto de IV Clear™ y SurgiClear™:** según la ficha del fabricante (hoy va entre corchetes).
+- **Descripción corta de cada subfamilia,** según el fabricante (hoy solo ColActive® PLUS con plata). Las fotos ya están: son las de las listas de CTH; confirmar con CTH que se pueden publicar, y el uso del logo de Covalon.
 - **Quién atiende los pedidos** que llegan por WhatsApp con `WEB-PEDIDO` (Carmen atiende hoy las compras de Shopify).
-- **«Consultar disponibilidad» se quitó de la ficha:** lo reemplaza «Agregar al pedido». «Consulta con un especialista» sigue.
+- **Botones del producto:** «Agregar al pedido», «Consultar disponibilidad» y «Consulta con un especialista». La existencia no se muestra.
+- **`producto.html`:** ya no se usa (lleva al catálogo); retirarlo al migrar.
 - **Propuesta para la gerencia** (Doc y presentación, enlaces en `ESTADO.md`): respuestas de José Alberto (si CTH está creada en GESPRO, dirección y dominio de la tienda, enlace a cada producto, kits y combos, clave de solo lectura) y decisiones de la gerencia (formas de pago, entrega, quién atiende, precios en la web).
 
 **Planilla del 19 nov para el equipo de CTH:** «CTH · Información pendiente para la página web» (36 datos: videos, fotos, productos, contenido de cada página y especialistas), con la columna Respuesta para completar: https://claude.ai/artifact/UsHiNV8WujvhDPFQmA4EwA. **Enviada el 19 nov en Excel**, junto con el mensaje al comité. Cuando llegue respondida, se aplica y se cierran aquí los puntos que cubre.

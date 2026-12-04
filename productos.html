@@ -90,6 +90,8 @@ summary::-webkit-details-marker{display:none}
 .prod-card{transition:transform .2s ease, box-shadow .2s ease, border-color .2s ease}
 .prod-card:hover,.prod-card:focus-visible{transform:translateY(-4px);border-color:#00A0D0 !important;box-shadow:0 0 0 3px rgba(0,160,208,.25),0 10px 22px rgba(1,52,81,.12);outline:none}
 @media (prefers-reduced-motion: reduce){.prod-card{transition:none}.prod-card:hover{transform:none}}
+/* Catálogo por niveles (4 dic): en el teléfono las tarjetas son filas compactas, para no alargar la página */
+@media (max-width: 600px){.prod-card{flex-direction:row !important;align-items:center !important;gap:14px !important;padding:10px !important}.prod-card .pc-foto{flex:0 0 84px;width:84px;height:84px !important;border-radius:12px !important}.prod-card .pc-texto{padding:0 !important}}
 </style>
 <link rel="stylesheet" href="assets/grupo.css">
 </head>
@@ -128,7 +130,7 @@ Desde el 4 dic 2026 muestra el precio de cada producto y la ficha lo agrega al p
 </section>
 <section aria-label="Productos" style="background: #FFFFFF;">
 <div style="max-width: 1200px; margin: 0 auto; padding: 36px 24px 72px; display: flex; flex-direction: column; gap: 20px;">
-<div id="catalogo" style="display: flex; flex-direction: column; gap: 48px;"></div>
+<div id="catalogo" style="display: flex; flex-direction: column; gap: 28px;"></div>
 <p style="margin: 0; font-size: 14px; line-height: 1.5; color: #514C4C;">Precios por unidad en dólares. Envías tu pedido por WhatsApp y te confirmamos la disponibilidad, el pago y la entrega.</p>
 </div>
 </section>

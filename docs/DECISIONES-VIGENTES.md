@@ -178,9 +178,20 @@ Reemplaza, solo para los productos, «la web no vende ni muestra precios» (11 n
 - **Precio:** precio público final por unidad, en USD, redondeado a dos decimales. Las dos listas son precio público final (confirmado por Jenny).
 - **Venta por unidad,** no por caja.
 - **Sin precio en la lista:** la presentación se muestra con «Consultar precio» y se puede agregar al pedido; CTH da el precio por WhatsApp.
-- **Existencia:** se muestra. Agotado no se puede pedir; «Pocas unidades» (Baja) y «Bajo pedido» (Contrapedido) sí, con su aviso.
+- ~~**Existencia:** se muestra. Agotado no se puede pedir.~~ Reemplazado el mismo día: la existencia no se muestra (ver «Catálogo por niveles»).
 - **Catálogo:** los productos de Covalon y Platsul de las listas. Los de minoristas siguen retirados (30 oct).
-- **Agrupación (Jenny, 4 dic):** por marca y, dentro de ella, por línea, como los títulos de la lista de CTH: Covalon › CovaWound™ (Silicone sin borde, con borde, con borde Lite, sin borde Lite; Foam sin borde y con borde; Alginate sin plata y con plata; Super Absorbent; Hydrocolloid sin borde, con borde y delgado), ColActive® PLUS (sin plata y con plata), IV Clear™ y SurgiClear™; Platsul (crema, aerosol, hilos de plata). Cada tipo tiene su propia ficha. Reemplaza la «ficha por familia» del 30 oct.
+- ~~**Agrupación (Jenny, 4 dic):** por marca y línea, un tipo por grupo de la lista, cada uno con su ficha.~~ Reemplazada el mismo día: ver «Catálogo por niveles».
 - **Mensaje de WhatsApp:** productos con su presentación y código, cantidades, precio y total, con el código `WEB-PEDIDO`. Sin nombre ni dirección: llegan con el WhatsApp de la persona. Sin datos clínicos.
 - **El pedido vive solo en el navegador** de la persona, mientras arma el pedido. Se puede vaciar.
 - **Más adelante:** la venta y el cobro pasan a la tienda de GESPRO, según la propuesta del 4 dic (Doc de Claude «CTH — Migración a Cloudflare, salida de Shopify y tienda con GESPRO»: https://claude.ai/artifact/BhobdsFuzR5TcGrocyKc1u).
+
+## Catálogo por niveles (4 dic 2026, Jenny, más tarde)
+
+- **Cuatro niveles, una pantalla por nivel, sin desplazamiento interminable:** Marca (Covalon, Platsul) › Familia (CovaWound™, ColActive® PLUS, IV Clear™, SurgiClear™; Platsul-A crema, Platsul-A aerosol, Platsul-Ag hilos de plata) › Subfamilia (los títulos de la lista, por ejemplo «Hydrocolloid con borde») › productos. Si una familia tiene una sola subfamilia, pasa directo a sus productos. Todo en `productos.html` con `?m=&f=&s=`.
+- **Están los 74 productos de las dos listas** (69 de Covalon en 16 títulos y 5 de Platsul). Las listas reenviadas el 4 dic son idénticas a las primeras.
+- **Tarjeta de cada producto:** el nombre y «Ver y pedir». Al tocarla se abre con la descripción corta, la presentación, el precio por unidad y el código.
+- **Descripción corta:** espacio pendiente entre corchetes hasta tener el texto del fabricante (hoy solo ColActive® PLUS con plata).
+- **No se muestra la existencia.** Todos los productos se ven y se pueden pedir, también los que la lista marca agotados: CTH confirma la disponibilidad por WhatsApp. La existencia se guarda en los datos, sin mostrarse.
+- **Botones del producto:** «Agregar al pedido», «Consultar disponibilidad» y «Consulta con un especialista».
+- **Fotos:** las de las listas de CTH, una por subfamilia, y el logo de Covalon en la tarjeta de la marca.
+- `producto.html` (ficha del 19 nov) ya no se usa: lleva al catálogo. Se retira al migrar.
