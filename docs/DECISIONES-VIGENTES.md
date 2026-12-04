@@ -91,7 +91,7 @@ Solo se agregan decisiones. Si una cambia, se marca la anterior como superada co
 ## Respuestas de CTH y estructura (11 nov 2026, segunda sesión)
 
 - **Corporativo:** CTH respondió «Seguros y corporativos», pero a nivel comercial manda Daniel: queda como él lo orientó el 9 nov (empresas, aseguradoras, Estado y organizaciones sin fines de lucro). No se cambia la página.
-- **Productos:** la web no vende ni muestra precios; una persona de CTH atiende la compra, como hasta ahora. ~~Para captar el contacto hay un formulario «¿Te interesa un producto?» en la sección Productos del inicio (`#info-producto`): nombre y teléfono obligatorios, producto de interés y correo opcional, código `WEB-PRODUCTOS`. La llamada la hace la ejecutiva de telemarketing.~~ Reemplazado el 19 nov: ver «Formularios, WhatsApp y productos (19 nov 2026)».
+- **Productos:** ~~la web no vende ni muestra precios~~ (reemplazado el 4 dic: ver «Carrito con precios y pedido por WhatsApp»); una persona de CTH atiende la compra, como hasta ahora. ~~Para captar el contacto hay un formulario «¿Te interesa un producto?» en la sección Productos del inicio (`#info-producto`): nombre y teléfono obligatorios, producto de interés y correo opcional, código `WEB-PRODUCTOS`. La llamada la hace la ejecutiva de telemarketing.~~ Reemplazado el 19 nov: ver «Formularios, WhatsApp y productos (19 nov 2026)».
 - **Textos de la Dra. Milagros Jaimes** (equipo, láser, fisiatría con láser, ecografía y Doppler): están validados por ella y van tal cual. Solo se aplican las reglas de lenguaje vigentes («Heridas que tratamos», «úlceras vasculares»). «Lesión» se mantiene donde se refiere a músculos, tendones o articulaciones.
 - **Equipo de la Unidad:** nueve especialistas con nombre, especialidad y áreas. Entra **Traumatología y ortopedia** (Dr. José Gregorio Barrio). **Medicina general** la atiende la Dra. Milagros. El equipo va a crecer: se mantiene en `assets/equipo.js`, separado del código.
 - **Láser:** es un solo equipo con varias funciones. Está activo en Cuidamos tu herida (cicatrización avanzada) y también se usa en fisiatría, en la prevención (antes y después de una cirugía) y, próximamente, en cosmetología y cuidado antienvejecimiento.
@@ -168,3 +168,18 @@ Decisiones cerradas. No se vuelven a preguntar.
 - **Se conserva la cuenta y la tienda de Shopify de CTH** (no se migra a otra tienda ni a otra cuenta), por el historial, los pagos y el SEO. El detalle de seguridad de la cuenta no va en este repositorio (es público).
 - **Al publicar la web nueva, CTH deja de vender en línea por Shopify.** Todas las compras se atienden por WhatsApp, como ya prevé la web (sin precios ni venta en línea, 11 nov). Respuesta del equipo de CTH a la pregunta de Jenny. Las direcciones de productos y colecciones se tratan según `docs/MIGRACION-CTH.md`.
 - **No se usa WordPress** (se reconfirma la decisión del 30 oct ante la consulta del equipo).
+
+## Carrito con precios y pedido por WhatsApp (4 dic 2026, Jenny)
+
+Reemplaza, solo para los productos, «la web no vende ni muestra precios» (11 nov). Los servicios siguen sin precios. D2 (24 nov) sigue vigente: al publicar la web nueva se deja de vender por Shopify y las compras van por WhatsApp.
+
+- **La web muestra los productos con su precio y arma un pedido** que se envía por WhatsApp. La web no cobra ni guarda pedidos: CTH confirma por WhatsApp la disponibilidad, el pago y la entrega.
+- **Fuente:** las listas de precios que envía CTH (4 dic: Covalon y Platsul). Al llegar una lista nueva se actualiza `assets/productos.js`.
+- **Precio:** precio público final por unidad, en USD, redondeado a dos decimales. Las dos listas son precio público final (confirmado por Jenny).
+- **Venta por unidad,** no por caja.
+- **Sin precio en la lista:** la presentación se muestra con «Consultar precio» y se puede agregar al pedido; CTH da el precio por WhatsApp.
+- **Existencia:** se muestra. Agotado no se puede pedir; «Pocas unidades» (Baja) y «Bajo pedido» (Contrapedido) sí, con su aviso.
+- **Catálogo:** los productos de Covalon y Platsul de las listas. Los de minoristas siguen retirados (30 oct).
+- **Mensaje de WhatsApp:** productos con su presentación y código, cantidades, precio y total, con el código `WEB-PEDIDO`. Sin nombre ni dirección: llegan con el WhatsApp de la persona. Sin datos clínicos.
+- **El pedido vive solo en el navegador** de la persona, mientras arma el pedido. Se puede vaciar.
+- **Más adelante:** la venta y el cobro pasan a la tienda de GESPRO, según la propuesta del 4 dic (Doc de Claude «CTH — Migración a Cloudflare, salida de Shopify y tienda con GESPRO»: https://claude.ai/artifact/BhobdsFuzR5TcGrocyKc1u).

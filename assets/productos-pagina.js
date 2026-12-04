@@ -1,19 +1,45 @@
-/* Catálogo y ficha de producto (19 nov 2026).
+/* Catálogo y ficha de producto (19 nov 2026; precios y pedido desde el 4 dic 2026).
    Lee los datos de assets/productos.js. En productos.html arma la lista (#catalogo);
    en producto.html arma la ficha (#ficha) del producto que indica ?p=<id>.
-   Los botones abren WhatsApp con un mensaje listo y el código WEB-PRODUCTOS. La web no vende ni muestra precios. */
+   La ficha muestra cada presentación con su precio por unidad y su existencia, y la agrega al pedido
+   (assets/pedido.js), que se envía por WhatsApp desde pedido.html. La web no cobra.
+   «Consulta con un especialista» abre WhatsApp con el código WEB-PRODUCTOS. */
 (function () {
   'use strict';
 
   var WA = 'https://wa.me/584166181760?text=';
   var CODIGO = 'WEB-PRODUCTOS';
   var DATOS = window.CTH_PRODUCTOS || [];
+  var PEDIDO = window.CTH_PEDIDO;
 
   function esc(t) {
     return String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
   }
   function wa(texto) {
     return WA + encodeURIComponent(texto + ' (' + CODIGO + ')');
+  }
+  function usd(n) {
+    if (PEDIDO) return PEDIDO.usd(n);
+    return 'USD ' + n.toFixed(2).replace('.', ',');
+  }
+  var TIPO_PEND = '[Tipo de producto según la ficha del fabricante]';
+  var ESTADO = {
+    disponible: { t: 'Disponible', bg: '#E6F2DA', c: '#2E5A10' },
+    baja: { t: 'Pocas unidades', bg: '#FFF1D6', c: '#7A4B00' },
+    pedido: { t: 'Bajo pedido', bg: '#E1F0F4', c: '#0D5F68' },
+    agotado: { t: 'Agotado', bg: '#F5E3E3', c: '#8A1F1F' }
+  };
+  function insignia(ex) {
+    var e = ESTADO[ex] || ESTADO.disponible;
+    return '<span style="display: inline-flex; align-items: center; min-height: 28px; padding: 0 12px; border-radius: 999px; background: ' + e.bg + '; color: ' + e.c + '; font-size: 14px; font-weight: 700;">' + e.t + '</span>';
+  }
+  // Precio más bajo entre las presentaciones que se pueden pedir y tienen precio.
+  function desde(p) {
+    var min = null;
+    (p.presentaciones || []).forEach(function (x) {
+      if (x.existencia !== 'agotado' && x.precio != null && (min === null || x.precio < min)) min = x.precio;
+    });
+    return min;
   }
   function foto(p, alto) {
     var base = 'border-radius: 20px; background: #EEF4F5; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; text-align: center; padding: 24px; box-sizing: border-box; font-size: 14px; color: #013451; min-height: ' + alto + 'px;';
@@ -27,13 +53,17 @@
   var cat = document.getElementById('catalogo');
   if (cat) {
     cat.innerHTML = DATOS.map(function (p) {
+      var min = desde(p);
+      var n = (p.presentaciones || []).length;
+      var precio = min !== null ? 'Desde ' + usd(min) : 'Consultar precio';
       return '<a href="producto.html?p=' + encodeURIComponent(p.id) + '" class="prod-card" style="display: flex; flex-direction: column; gap: 14px; padding: 16px; border-radius: 18px; border: 1px solid #C9D9DE; background: #FFFFFF; color: #013451; text-decoration: none;">' +
         foto(p, 170) +
-        '<span style="display: flex; flex-direction: column; gap: 6px; padding: 0 6px 6px;">' +
+        '<span style="display: flex; flex-direction: column; gap: 6px; padding: 0 6px 6px; flex: 1;">' +
           '<span style="font-size: 13px; font-weight: 700; color: #167E89; text-transform: uppercase; letter-spacing: 0.08em;">' + esc(p.marca) + '</span>' +
           '<span style="font-size: 20px; font-weight: 700;">' + esc(p.nombre) + '</span>' +
-          '<span style="font-size: 15px; line-height: 1.5; color: #514C4C;">' + esc(p.tipo) + '</span>' +
-          '<span style="font-size: 15px; font-weight: 700; color: #167E89; margin-top: 4px;">Ver ficha →</span>' +
+          '<span style="font-size: 15px; line-height: 1.5; color: #514C4C;">' + esc(p.tipo || TIPO_PEND) + (n ? ' · ' + n + (n === 1 ? ' presentación' : ' presentaciones') : '') + '</span>' +
+          '<span style="font-size: 17px; font-weight: 700; color: #013451; margin-top: auto; padding-top: 6px;">' + esc(precio) + '</span>' +
+          '<span style="font-size: 15px; font-weight: 700; color: #167E89;">Ver y pedir →</span>' +
         '</span></a>';
     }).join('');
   }
@@ -54,19 +84,25 @@
   }
 
   document.title = p.nombre + ' · Productos · CTH · Propuesta para revisión';
+  var pres = p.presentaciones || [];
   var desc = p.descripcion ? esc(p.descripcion) : '[Descripción según la ficha del fabricante]';
-  var opciones = '<option value="">Necesito orientación</option>' +
-    (p.presentaciones.length
-      ? p.presentaciones.map(function (x) { return '<option>' + esc(x) + '</option>'; }).join('')
-      : '<option value="" disabled>[Presentaciones según la ficha del fabricante]</option>');
+  var primera = -1;
+  for (var k = 0; k < pres.length; k++) if (pres[k].existencia !== 'agotado') { primera = k; break; }
+  var opciones = pres.length
+    ? pres.map(function (x, j) {
+        var et = x.nombre + ' · ' + (x.precio != null ? usd(x.precio) : 'consultar precio') + (x.existencia === 'agotado' ? ' (agotado)' : '');
+        return '<option value="' + j + '"' + (x.existencia === 'agotado' ? ' disabled' : '') + (j === primera ? ' selected' : '') + '>' + esc(et) + '</option>';
+      }).join('')
+    : '<option value="" disabled selected>[Presentaciones por confirmar con CTH]</option>';
   var aporta = p.aporta.length ? p.aporta : [
     { t: '[Función 1]', d: '[Según la ficha del fabricante]' },
     { t: '[Función 2]', d: '[Según la ficha del fabricante]' },
     { t: '[Función 3]', d: '[Según la ficha del fabricante]' }
   ];
-  var btn = 'display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 52px; padding: 0 24px; border-radius: 999px; font-weight: 700; font-size: 17px; text-decoration: none; box-sizing: border-box; width: 100%;';
+  var btn = 'display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 52px; padding: 0 24px; border-radius: 999px; font-weight: 700; font-size: 17px; text-decoration: none; box-sizing: border-box; width: 100%; font-family: Roboto, Arial, sans-serif; cursor: pointer;';
+  var btnCant = 'width: 44px; height: 44px; border-radius: 999px; border: 1px solid #C9D9DE; background: #FFFFFF; color: #013451; font-size: 22px; font-family: Roboto, Arial, sans-serif; cursor: pointer; display: flex; align-items: center; justify-content: center;';
   var icoChat = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.5 7.4L3 20.5l1.6-5.3A8.4 8.4 0 1 1 21 11.5z"></path></svg>';
-  var icoCaja = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8l-9-5-9 5 9 5 9-5z"></path><path d="M3 8v8l9 5 9-5V8"></path><path d="M12 13v8"></path></svg>';
+  var icoCarro = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6h15l-1.5 9h-12z"></path><path d="M6 6L5 3H2"></path><circle cx="9" cy="20" r="1.4"></circle><circle cx="18" cy="20" r="1.4"></circle></svg>';
 
   ficha.innerHTML =
     '<div style="border-bottom: 1px solid #E3ECEF;"><nav aria-label="Ruta" style="max-width: 1200px; margin: 0 auto; padding: 16px 24px; font-size: 14px; color: #514C4C;">' +
@@ -76,14 +112,25 @@
       '<div style="flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 14px;">' +
         '<p style="margin: 0; font-size: 13px; font-weight: 700; color: #167E89; text-transform: uppercase; letter-spacing: 0.12em;">' + esc(p.marca) + '</p>' +
         '<h1 style="margin: 0; font-size: 36px; line-height: 1.15; font-weight: 700; color: #013451;">' + esc(p.nombre) + '</h1>' +
-        '<p style="margin: 0; font-size: 19px; color: #013451;">' + esc(p.tipo) + '</p>' +
+        '<p style="margin: 0; font-size: 19px; color: #013451;">' + esc(p.tipo || TIPO_PEND) + '</p>' +
         '<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #514C4C;">' + desc + '</p>' +
-        '<label style="display: flex; flex-direction: column; gap: 8px; font-size: 15px; font-weight: 700; color: #013451; margin-top: 6px;">Presentación de interés' +
-          '<select id="presentacion" style="min-height: 50px; padding: 0 14px; border-radius: 12px; border: 1px solid #C9D9DE; font-family: Roboto, Arial, sans-serif; font-size: 16px; color: #013451; background: #FFFFFF;">' + opciones + '</select></label>' +
-        '<p style="margin: -4px 0 0; font-size: 13px; color: #514C4C;">Medidas del fabricante. Consulta las presentaciones disponibles en CTH.</p>' +
-        '<a id="btn-especialista" target="_blank" rel="noopener" style="' + btn + ' background: #84B953; color: #013451;">' + icoChat + 'Consulta con un especialista</a>' +
-        '<a id="btn-disponibilidad" target="_blank" rel="noopener" style="' + btn + ' background: #FFFFFF; color: #167E89; border: 2px solid #167E89;">' + icoCaja + 'Consultar disponibilidad</a>' +
-        '<p style="margin: 0; font-size: 14px; line-height: 1.5; color: #514C4C;">¿No sabes cuál elegir? El especialista puede orientarte. Si ya conoces el producto, pregunta por su disponibilidad.</p>' +
+        '<label style="display: flex; flex-direction: column; gap: 8px; font-size: 15px; font-weight: 700; color: #013451; margin-top: 6px;">Presentación' +
+          '<select id="presentacion" style="min-height: 50px; max-width: 100%; padding: 0 14px; border-radius: 12px; border: 1px solid #C9D9DE; font-family: Roboto, Arial, sans-serif; font-size: 16px; color: #013451; background: #FFFFFF;">' + opciones + '</select></label>' +
+        '<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 20px;">' +
+          '<div style="display: flex; flex-direction: column; gap: 6px;">' +
+            '<p id="precio" style="margin: 0; font-size: 26px; font-weight: 700; color: #013451;"></p>' +
+            '<div id="estado"></div>' +
+          '</div>' +
+          '<div role="group" aria-label="Cantidad" style="display: flex; align-items: center; gap: 12px;">' +
+            '<button type="button" id="menos" aria-label="Quitar una unidad" style="' + btnCant + '">−</button>' +
+            '<span id="cantidad" aria-live="polite" style="min-width: 28px; text-align: center; font-size: 20px; font-weight: 700; color: #013451;">1</span>' +
+            '<button type="button" id="mas" aria-label="Agregar una unidad" style="' + btnCant + '">+</button>' +
+          '</div>' +
+        '</div>' +
+        '<button type="button" id="btn-agregar" style="' + btn + ' border: 0; background: #84B953; color: #013451;">' + icoCarro + 'Agregar al pedido</button>' +
+        '<p id="agregado" role="status" style="margin: 0; min-height: 22px; font-size: 15px; font-weight: 700; color: #2E5A10;"></p>' +
+        '<a id="btn-especialista" target="_blank" rel="noopener" style="' + btn + ' background: #FFFFFF; color: #167E89; border: 2px solid #167E89;">' + icoChat + 'Consulta con un especialista</a>' +
+        '<p style="margin: 0; font-size: 14px; line-height: 1.5; color: #514C4C;">Precio por unidad en dólares. Envías tu pedido por WhatsApp y te confirmamos la disponibilidad, el pago y la entrega. ¿No sabes cuál elegir? El especialista puede orientarte.</p>' +
       '</div>' +
     '</section>' +
     '<section style="border-top: 1px solid #E3ECEF;"><div style="max-width: 1200px; margin: 0 auto; padding: 32px 24px 48px; display: flex; flex-direction: column; gap: 22px;">' +
@@ -102,15 +149,45 @@
       '</div>' +
     '</div></section>';
 
-  // Los mensajes de WhatsApp dicen el producto y, si la eligió, la presentación.
   var sel = document.getElementById('presentacion');
+  var elPrecio = document.getElementById('precio');
+  var elEstado = document.getElementById('estado');
+  var elCant = document.getElementById('cantidad');
+  var bMenos = document.getElementById('menos');
+  var bMas = document.getElementById('mas');
+  var bAgregar = document.getElementById('btn-agregar');
+  var elAgregado = document.getElementById('agregado');
   var bEsp = document.getElementById('btn-especialista');
-  var bDisp = document.getElementById('btn-disponibilidad');
-  function actualizar() {
-    var pres = sel.value ? ', presentación ' + sel.value : '';
-    bEsp.href = wa('Hola, quiero consultar con un especialista sobre ' + p.nombre);
-    bDisp.href = wa('Hola, quiero consultar la disponibilidad de ' + p.nombre + pres);
+  var cant = 1;
+
+  function elegida() {
+    var j = parseInt(sel.value, 10);
+    return isNaN(j) ? null : pres[j];
   }
-  sel.addEventListener('change', actualizar);
+  function actualizar() {
+    var x = elegida();
+    var puede = !!(x && x.existencia !== 'agotado' && PEDIDO);
+    elPrecio.textContent = !x ? 'Sin presentaciones disponibles' : (x.precio != null ? usd(x.precio) + ' c/u' : 'Consultar precio');
+    elEstado.innerHTML = x ? insignia(x.existencia) : insignia('agotado');
+    elCant.textContent = cant;
+    bMenos.disabled = !puede || cant <= 1;
+    bMas.disabled = !puede || cant >= 99;
+    bAgregar.disabled = !puede;
+    bAgregar.style.opacity = puede ? '1' : '0.5';
+    bAgregar.style.cursor = puede ? 'pointer' : 'not-allowed';
+    bEsp.href = wa('Hola, quiero consultar con un especialista sobre ' + p.nombre + (x ? ', presentación ' + x.nombre : ''));
+  }
+  sel.addEventListener('change', function () { cant = 1; elAgregado.textContent = ''; actualizar(); });
+  bMenos.addEventListener('click', function () { if (cant > 1) cant--; actualizar(); });
+  bMas.addEventListener('click', function () { if (cant < 99) cant++; actualizar(); });
+  bAgregar.addEventListener('click', function () {
+    var x = elegida();
+    if (!x || !PEDIDO) return;
+    if (PEDIDO.agregar(p.id, x.codigo, cant)) {
+      elAgregado.innerHTML = 'Agregado a tu pedido: ' + cant + ' × ' + esc(x.nombre) + '. <a href="pedido.html" style="color: #167E89;">Ver pedido</a>';
+      cant = 1;
+      actualizar();
+    }
+  });
   actualizar();
 })();

@@ -118,18 +118,18 @@ summary::-webkit-details-marker{display:none}
 </header>
 
 <!-- CATÁLOGO DE PRODUCTOS (19 nov 2026). Lo arma assets/productos-pagina.js con los datos de assets/productos.js.
-La web no vende ni muestra precios: cada ficha lleva a «Consulta con un especialista» y «Consultar disponibilidad» por WhatsApp. -->
+Desde el 4 dic 2026 muestra el precio de cada producto y la ficha lo agrega al pedido (assets/pedido.js), que se envía por WhatsApp desde pedido.html. La web no cobra. -->
 <section id="inicio" style="background: #F6F7F7;">
 <div style="max-width: 1200px; margin: 0 auto; padding: 32px 24px 40px; display: flex; flex-direction: column; gap: 14px;">
 <nav aria-label="Ruta" style="font-size: 14px; color: #514C4C;"><a href="index.html" style="color: #167E89;">Inicio</a> › <span aria-current="page">Productos</span></nav>
 <h1 style="margin: 8px 0 0; font-size: 40px; line-height: 1.15; font-weight: 700; color: #013451;">Productos que usamos <em style="color: #00A0D0;">en tu tratamiento</em></h1>
-<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #514C4C; max-width: 720px;">Conoce para qué sirve cada tecnología y consulta con un especialista cuál es la indicada para tu herida.</p>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #514C4C; max-width: 720px;">Conoce para qué sirve cada tecnología, arma tu pedido y envíalo por WhatsApp. Si no sabes cuál es la indicada para tu herida, consulta con un especialista.</p>
 </div>
 </section>
 <section aria-label="Productos" style="background: #FFFFFF;">
 <div style="max-width: 1200px; margin: 0 auto; padding: 36px 24px 72px; display: flex; flex-direction: column; gap: 20px;">
 <div id="catalogo" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px;"></div>
-<p style="margin: 0; font-size: 14px; color: #514C4C;">[Otros productos del catálogo, por confirmar con CTH]</p>
+<p style="margin: 0; font-size: 14px; line-height: 1.5; color: #514C4C;">Precios por unidad en dólares. Envías tu pedido por WhatsApp y te confirmamos la disponibilidad, el pago y la entrega.</p>
 </div>
 </section>
 
@@ -176,6 +176,7 @@ La web no vende ni muestra precios: cada ficha lleva a «Consulta con un especia
 </div>
 
 <script src="assets/productos.js"></script>
+<script src="assets/pedido.js"></script>
 <script src="assets/productos-pagina.js"></script>
 <script src="assets/app.js"></script>
 <script src="assets/grupo.js"></script>
