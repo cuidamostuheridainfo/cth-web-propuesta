@@ -210,3 +210,12 @@ Reemplaza, solo para los productos, «la web no vende ni muestra precios» (11 n
 - **Reglas de lenguaje del sitio también en estas descripciones:** «úlceras vasculares» (también donde el fabricante dice «venosas» o «varicosas») y «úlceras por presión» (en lugar de «escaras»).
 - **Platsul se publica con precio y pedido:** tiene permiso sanitario en Venezuela y se puede comercializar (Jenny). Sus descripciones terminan con «Medicamento: úsalo según la indicación de tu médico» (por confirmar, ver `PENDIENTES.md`).
 - **«Ver más»:** al abrir un producto se ve la primera oración de la descripción; el resto se abre con «Ver más». Las contraindicaciones y avisos («No se usa…», «Medicamento:…») se ven siempre. Así el precio queda en la primera pantalla del teléfono.
+
+## Video, SEO y Search Console (7 dic 2026, tarde, Jenny)
+
+- **Video del inicio en pausa:** no se reproduce solo; arranca cuando la persona toca «Ver el video» y no se descarga antes. Sigue arrancando sin sonido, con «Activar sonido» (30 oct). Cuando llegue el video nuevo (dos sedes y unidad móvil), aplica igual.
+- **Caso de la portada:** el de una paciente del terremoto de La Guaira, con el texto que edita la Dra. Milagros Jaimes.
+- **«Abierto ahora»:** aprobado como personalización ligera (estado de cada sede según el horario).
+- **SEO, datos para Google y preguntas frecuentes se preparan ya**, antes de la migración, con los datos de Search Console, como en la Cumbre. No tocan el sitio actual de Shopify.
+- **Search Console de CTH en la cuenta de Jenny** (la de la Cumbre y Ethical Shields AI), para no manejar tantas cuentas. Al verificar, la cuenta de CTH se agrega como usuario con permiso «Completo», de respaldo.
+- **Acceso al DNS de cuidamostuherida.com:** Jenny tiene acceso delegado «Domains Only» a la cuenta de GoDaddy de Greg, donde está el dominio (7 dic). Sin acceso a compras.

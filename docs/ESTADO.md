@@ -1,11 +1,11 @@
 # ESTADO — Rediseño web de CTH
 
-Última actualización: 7 dic 2026 (catálogo: descripciones del fabricante y «Ver más»).
+Última actualización: 7 dic 2026, tarde (precios completos, video en pausa, análisis web 2027 y Search Console).
 
 ## Dónde estamos
 
 - **Fase actual:** propuesta de diseño con el inicio en **cuatro módulos** y **siete landing pages**. El 11 nov entraron las primeras respuestas de CTH y el texto de la Dra. Milagros sobre el equipo y los equipos (láser, fisiatría con láser, ecografía y Doppler).
-- **Publicada en:** https://cuidamostuheridainfo.github.io/cth-web-propuesta/ (con `noindex`). Último commit publicado: `50cff19` (4 dic): catálogo por niveles con precios y pedido por WhatsApp. Antes, `985d6ab` y `18a2b81` (4 dic) y `44dc830` (24 nov). El 4 dic se hizo por error en `cumbre-web` el commit `c89f1cc` con el mensaje de CTH; su contenido son documentos de la Cumbre (ver `BITACORA.md`).
+- **Publicada en:** https://cuidamostuheridainfo.github.io/cth-web-propuesta/ (con `noindex`). Último commit publicado: `dffc0d7` (7 dic): video del inicio en pausa. Antes, `1cdd44d` (7 dic, los 22 precios que faltaban), `a58d58a` (7 dic, descripciones del fabricante y «Ver más»; también subió la carpeta `trabajo/`) y `50cff19` (4 dic, catálogo por niveles). El 4 dic se hizo por error en `cumbre-web` el commit `c89f1cc` con el mensaje de CTH; su contenido son documentos de la Cumbre (ver `BITACORA.md`).
 - **No se publica todavía como sitio final:** faltan contenido de CTH y las decisiones del comité.
 - **Documento de diseño completo:** Doc de Claude (enlace en `CLAUDE.md`), secciones 1 a 14. No se actualizó el 9 nov; la estructura vigente es la de este archivo y `DECISIONES-VIGENTES.md`.
 - **Propuesta del área corporativa (9 nov):** Doc de Claude «CTH Corporativo — Propuesta para desarrollar el área de servicios a empresas»: https://claude.ai/artifact/B64YgbKyJW7if5Zo7WPfvW. Es para presentarla a CTH; contiene análisis comercial interno y **no** se sube a este repositorio público.
@@ -13,6 +13,15 @@
 - **Hosting (19 nov):** el sitio final irá a Cloudflare Pages (plan gratuito), no a Netlify. Primero se migra la Cumbre; después, CTH.
 - El 9 nov se publicó la propuesta para la revisión del comité.
 - 11 nov: llegaron las respuestas a los puntos 2, 3 y parte del 4 del mensaje del 30 oct (detalle en `PENDIENTES.md`). El logo del grupo quedó elegido el 16 nov (completado). El feedback de Social Media todavía no llega.
+
+## 7 dic 2026 (tarde)
+
+- **Precios completos:** CTH envió la lista de Covalon con los 22 precios que faltaban («PRECIOS_VENTAS__CTH_1»). Comparada código por código: los mismos 69 productos, ningún otro precio ni existencia cambió y ninguno dice «No se vende». Los 74 productos tienen precio; ya no queda «Consultar precio». Publicado (`1cdd44d`).
+- **Video del inicio en pausa** hasta que la persona toca «Ver el video» (botón en el centro). No se descarga antes (6,2 MB menos al abrir la página). Al reproducirse aparecen «Activar sonido» y pausa, como antes. Prueba a 1280 y 390 px: sin errores ni desborde. Publicado (`dffc0d7`).
+- **Análisis con el artículo de Graticle sobre la web de 2027** (agencia de diseño; predicciones especulativas, sin datos). La web ya cumple: preguntas en texto simple, accesibilidad, contacto con un toque por WhatsApp, menú visible y sin 3D. Falta: velocidad en el teléfono (video, resuelto; imágenes sin carga diferida), pruebas reales (casos y equipo), datos estructurados para Google (al migrar), teléfono para llamar, «Abierto ahora» y transiciones entre páginas. Detalle en `PENDIENTES.md`.
+- **Casos reales:** la Dra. Milagros los está editando (los del sitio actual son largos y con datos clínicos innecesarios). El caso de la portada será el de una paciente del terremoto de La Guaira.
+- **Search Console verificado:** la propiedad de dominio `cuidamostuherida.com` está en la cuenta de Jenny (la de la Cumbre y Ethical Shields AI), verificada el 7 dic con un TXT nuevo en el DNS. El dominio está en la cuenta de GoDaddy de **Greg** (no en la de Daniel), y Jenny tiene acceso delegado «Domains Only» a esa cuenta desde el 7 dic. Historial de 16 meses disponible: 2.710 clics, 296.000 impresiones, posición media 12,2. La exportación queda para la próxima sesión.
+- **Fotos con IA:** la carpeta `trabajo/` subió al repositorio con `a58d58a`; no está enlazada desde ninguna página. Jenny la deja así.
 
 ## 7 dic 2026 (catálogo)
 
@@ -82,9 +91,10 @@ Revisión del 11 nov: las nueve páginas sin enlaces internos rotos, sin errores
 1. ~~Enviar al comité el mensaje con todas las dudas.~~ Enviado el 19 nov con la planilla en Excel: esperar las respuestas.
 2. Recibir de CTH el contenido que falta, las fotos y el video.
 3. Presentar a CTH la propuesta del área corporativa.
-4. Completar productos, fichas y demás contenido con las respuestas de la planilla del 19 nov. **Productos (4 dic):** catálogo con precios publicado; faltan 22 precios (pedidos a Ros el 7 dic), el permiso de CTH para las fotos (Jenny ya lo pidió) y quién atiende los pedidos `WEB-PEDIDO`. Descripciones del fabricante: cargadas el 7 dic.
+4. Completar productos, fichas y demás contenido con las respuestas de la planilla del 19 nov. **Productos:** catálogo publicado con los 74 precios (7 dic) y las descripciones del fabricante; faltan el permiso de CTH para las fotos (Jenny ya lo pidió), quién atiende los pedidos `WEB-PEDIDO` y los tres textos por confirmar.
 4b. **Propuesta para la gerencia (4 dic):** presentarla y conseguir las respuestas de José Alberto (empresa CTH en GESPRO, tienda, enlaces, kits, clave de lectura) y las decisiones de la gerencia (formas de pago, entrega, atención, lista de precios).
-5. Inventario SEO y mapa de redirecciones: **inventario hecho el 24 nov** (`docs/MIGRACION-CTH.md` y `docs/seo/inventario-shopify.tsv`, 111 direcciones con su propuesta). Faltan las decisiones D1 y D3 a D6, verificar Search Console (TXT en GoDaddy, cuenta de Greg) y los datos del administrador de Shopify; después se arma `_redirects`.
+4c. **SEO, datos para Google y preguntas frecuentes (7 dic):** se preparan antes de migrar, como en la Cumbre, con la exportación de 16 meses de Search Console. Search Console ya está verificado (7 dic): falta exportar los 16 meses y analizarlos.
+5. Inventario SEO y mapa de redirecciones: **inventario hecho el 24 nov** (`docs/MIGRACION-CTH.md` y `docs/seo/inventario-shopify.tsv`, 111 direcciones con su propuesta). Faltan las decisiones D1 y D3 a D6, los datos de Search Console (verificado el 7 dic; falta la exportación) y los datos del administrador de Shopify; después se arma `_redirects`.
 6. Al migrar CTH a Cloudflare Pages (después de la Cumbre): evaluación de seguridad de los datos médicos, envío de los formularios y aplicación de las piezas del grupo.
 
 ## Fases del proyecto

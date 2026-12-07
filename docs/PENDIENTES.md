@@ -1,10 +1,10 @@
 # PENDIENTES — Rediseño web de CTH
 
-Última actualización: 7 dic 2026.
+Última actualización: 7 dic 2026, tarde.
 
 ## Productos y pedido (4 dic)
 
-- **22 presentaciones sin precio** en la lista de CTH: hoy dicen «Consultar precio». El 7 dic se preparó para Ros la tabla en Excel «CTH precios que faltan» (código, producto, presentación y columna amarilla para el precio). Al llegar, se actualiza `assets/productos.js` por código; los que digan «No se vende» se quitan del catálogo.
+- ~~**22 presentaciones sin precio.**~~ **Cerrado el 7 dic:** CTH envió la lista de Covalon completa; cargados y publicados (`1cdd44d`). Los 74 productos tienen precio.
 - **Actualización de precios y existencia:** quién envía la lista nueva y cada cuánto. Al llegar, se actualiza `assets/productos.js` por código.
 - **Descripciones del fabricante:** cargadas el 7 dic en las 18 subfamilias. Queda por revisar:
   - **Platsul-A aerosol:** texto corto (solo componentes y acción). Completarlo con la caja o el prospecto que llega a Venezuela (la presentación de CTH es de 50 ml; la información encontrada es de la de 100 ml de Argentina).
@@ -20,11 +20,36 @@
 
 **Planilla del 19 nov para el equipo de CTH:** «CTH · Información pendiente para la página web» (36 datos: videos, fotos, productos, contenido de cada página y especialistas), con la columna Respuesta para completar: https://claude.ai/artifact/UsHiNV8WujvhDPFQmA4EwA. **Enviada el 19 nov en Excel**, junto con el mensaje al comité. Cuando llegue respondida, se aplica y se cierran aquí los puntos que cubre.
 
+## SEO, datos para Google y preguntas frecuentes (7 dic, Jenny: se prepara ya, antes de migrar)
+
+- ~~**Verificar Search Console.**~~ **Hecho el 7 dic:** propiedad de dominio `cuidamostuherida.com` verificada en la cuenta de Jenny, con un TXT nuevo en el DNS (cuenta de GoDaddy de Greg; no se tocó ningún otro registro). El TXT no se borra: la verificación depende de él.
+- **Agregar la cuenta de CTH como usuario** de la propiedad, con permiso «Completo», de respaldo. La propiedad sin verificar del 24 nov en la cuenta de CTH puede quedarse.
+- **Otro TXT de verificación de Google** en el DNS (empieza por `bCZRo9S5`), de una cuenta que no conocemos (quizás la de la administradora anterior). No se tocó. Revisar en Search Console (Ajustes → Usuarios y permisos) quién más es propietario.
+- Con la exportación de 16 meses (Rendimiento → Resultados de búsqueda → Exportar):
+  - **Preguntas frecuentes:** ajustar `preguntas-frecuentes.html` a lo que la gente busca, con respuesta directa en la primera oración (método de la Cumbre del 3 dic).
+  - **Datos para Google:** ficha de CTH (dos sedes, horario, WhatsApp, preguntas). Los especialistas y sus credenciales entran cuando lleguen. Se publica al migrar.
+  - **Inventario SEO:** decidir D4 y D6 con las visitas reales.
+  - Datos generales (16 meses): 2.710 clics, 296.000 impresiones, posición media 12,2.
+
+## Mejoras del análisis de la web de 2027 (7 dic)
+
+Del artículo de Graticle («Way too early 2027 web design predictions»; agencia de diseño, predicciones sin datos).
+
+- **Video del inicio en pausa:** hecho (7 dic).
+- **Imagen de portada del video:** hoy es un cuadro borroso con el texto «DE LOS PACIENTES». Elegirla bien cuando llegue el video nuevo (dos sedes y unidad móvil).
+- **Carga diferida de las imágenes** que están más abajo en cada página (ninguna de las 42 la tiene).
+- **Teléfono para llamar:** Jenny lo pide a CTH; no se sabe si es el mismo número del WhatsApp. Si existe, decidir dónde va (hoy la regla es un solo WhatsApp).
+- **«Abierto ahora» (personalización ligera):** aprobado por Jenny. Estado de cada sede según el horario (lunes a viernes, 8:00 a. m. a 5:00 p. m.), en las sedes y junto al WhatsApp.
+- **Video guía a cada sede (idea de Jenny):** un mapa que se acerca hasta la sede, como guía para llegar. Va con los enlaces de Google Maps de las dos sedes, que siguen pendientes.
+- **Transiciones entre páginas:** opcional, de terminación, respetando «reducir movimiento».
+- **Pruebas reales:** dependen de los casos (la Dra. Milagros los está editando; el de la portada será el de una paciente del terremoto de La Guaira) y de las fotos y credenciales del equipo.
+
 ## Fotos de producto con IA (7 dic)
 
 - **ColActive PLUS Ag v2** (`trabajo/2026-12-07-producto-colactive-plus-ag/colactive-hospital-v2.png`): Jenny decide si se usa así, se corrige el tono del apósito (salió algo más cálido) o se prueba con GPT 2.6.
 - **Texto pequeño de la etiqueta:** en la foto real las líneas en francés y español están cortadas. El prompt asume «Pansement de Matrice Collagène à l'Argent» y «Apósito Matriz de Colágeno con Plata»: confirmarlo con la caja.
 - **Permiso para publicar** fotos hechas con IA a partir de las fotos y la marca de Covalon (va con el punto de las fotos y el logo de Covalon, arriba).
+- **La carpeta `trabajo/` está en el repositorio público** desde `a58d58a` (7 dic), sin enlace desde ninguna página. Jenny la deja así; si cambia de idea, se saca del repositorio (queda en el historial).
 - **Dónde se usan:** Instagram, el catálogo de la web o ambos.
 
 ## Para el comité (enviado el 19 nov)
@@ -50,7 +75,7 @@ Se envió el 19 nov con la planilla en Excel. Los puntos 1 a 9 están en la plan
 | 2 | Clientes del servicio para empresas | CTH respondió «Seguros y corporativos» (11 nov). Jenny decidió que vale la orientación comercial de Daniel (9 nov): empresas, aseguradoras, Estado y organizaciones sin fines de lucro. **Cerrado.** Falta lo que ofrecen y sus beneficios (ver Corporativo) |
 | 3 | Venta de productos | Cerrado el 11 nov (sin precios). **Cambió el 4 dic:** la web muestra precios y arma un pedido que se envía por WhatsApp; una persona de CTH lo atiende |
 | 4 | Catálogo del 26 ago (Covalon y Platsul) | **Cerrado (4 dic):** CTH envió las listas de precios de Covalon y Platsul |
-| 5 | Acceso a Shopify y a Google Search Console | **Shopify: resuelto (24 nov).** Jenny es la propietaria de la cuenta y de la tienda, tras la salida de la administradora anterior; la cuenta quedó revisada y asegurada. Decisión: no se migra a otra tienda ni a otra cuenta, para conservar el historial, los pagos y el SEO. El detalle de seguridad no va en este repositorio (es público). **Search Console: en curso (24 nov).** Cristina todavía no compartió Search Console, Merchant Center ni Google Ads con la cuenta de CTH. Se creó la propiedad de dominio `cuidamostuherida.com` con la cuenta de CTH, pendiente de verificar: falta agregar en GoDaddy (cuenta de Greg) el registro TXT que muestra Search Console, como registro nuevo y sin tocar los existentes. Se pidió a Greg acceso delegado. Al verificarla se ve el historial completo del sitio |
+| 5 | Acceso a Shopify y a Google Search Console | **Shopify: resuelto (24 nov).** Jenny es la propietaria de la cuenta y de la tienda, tras la salida de la administradora anterior; la cuenta quedó revisada y asegurada. Decisión: no se migra a otra tienda ni a otra cuenta, para conservar el historial, los pagos y el SEO. El detalle de seguridad no va en este repositorio (es público). **Search Console: verificado el 7 dic** en la cuenta de Jenny (ver «SEO, datos para Google y preguntas frecuentes»). Antes, el 24 nov: Cristina todavía no compartió Search Console, Merchant Center ni Google Ads con la cuenta de CTH. Se creó la propiedad de dominio `cuidamostuherida.com` con la cuenta de CTH, pendiente de verificar: falta agregar en GoDaddy (cuenta de Greg) el registro TXT que muestra Search Console, como registro nuevo y sin tocar los existentes. Se pidió a Greg acceso delegado. Al verificarla se ve el historial completo del sitio |
 | 6 | Correo de destino de los formularios y quién los atiende | Esperando: planilla, fila 15 (hoy solo aplica a Corporativo) |
 | 7 | Fecha esperada de publicación | Esperando. Jenny (11 nov): todavía no se publica |
 | 8 | «Farmacia» en el menú: ¿servicio aparte o catálogo? | Esperando: planilla, fila 16 |
@@ -117,6 +142,7 @@ Se envió el 19 nov con la planilla en Excel. Los puntos 1 a 9 están en la plan
 
 - Autorización de las personas que aparecen en el video y en las fotos (paciente y equipo).
 - Fotos de hospitales, clínicas, empresas o reuniones con aseguradoras para Corporativo.
+- **Casos reales (7 dic):** la Dra. Milagros los está editando, más cortos y sin datos clínicos innecesarios. El caso de la portada será el de una paciente del terremoto de La Guaira.
 - **Video de inicio (Jenny, 19 nov):** reemplaza al video actual de la Unidad. Debe mostrar las dos sedes (San Bernardino y Altamira) y la unidad móvil. En los textos de la web se sigue diciendo «atención domiciliaria» (decisión del 30 oct). Necesita la autorización de las personas que aparecen.
 - **Videos de casos clínicos reales (Jenny, 19 nov):** pueden ser varios, para «Historias reales». Cada caso necesita título y resumen validados por la Dra. Milagros Jaimes, el consentimiento escrito del paciente y aviso antes de mostrar imágenes sensibles. Con varios videos, la sección cambia de diseño (hoy tiene un caso y un testimonio).
 - **Aprende con videos de Instagram (Jenny, 19 nov):** la sección «Aprende sobre el cuidado de heridas» usará videos ya publicados en Instagram. Falta la lista de videos (enlaces) y un título para cada uno; decidir si reemplazan o se suman a los artículos del blog actual (cuyas rutas se conservan por SEO) y si los videos se incrustan desde Instagram o se suben a la web.
