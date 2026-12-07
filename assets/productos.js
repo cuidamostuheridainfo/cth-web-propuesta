@@ -2,6 +2,7 @@
    Arma productos.html por niveles: Marca › Familia › Subfamilia › productos. Lo usa también el pedido (pedido.html).
 
    Fuente: las listas de CTH del 4 dic 2026 («PRECIOS_PLATSUL_CTH» y «PRECIOS_VENTAS_CTH»): 74 productos.
+   7 dic 2026: lista de Covalon con los 22 precios que faltaban; el resto, sin cambios. Ya no queda ningún «Consultar precio».
    Cada subfamilia es un título de la lista (por ejemplo «CovaWound Hydrocolloid Con borde»), y su foto es la de la lista.
    Precio público final por unidad, en USD, redondeado a dos decimales. Venta por unidad, no por caja.
    La existencia se guarda pero NO se muestra (Jenny, 4 dic): todos los productos se pueden pedir y CTH confirma la
@@ -37,7 +38,7 @@ window.CTH_CATALOGO = {
               { codigo: '1000507', nombre: '5 cm × 7 cm', precio: 7.26, existencia: 'disponible' },
               { codigo: '1001010', nombre: '10 cm × 10 cm', precio: 9.68, existencia: 'disponible' },
               { codigo: '1001212', nombre: '12,5 cm × 12,5 cm', precio: 14.53, existencia: 'baja' },
-              { codigo: '1001520', nombre: '15 cm × 20 cm', precio: null, existencia: 'disponible' }
+              { codigo: '1001520', nombre: '15 cm × 20 cm', precio: 20.58, existencia: 'disponible' }
             ]
           },
           {
@@ -57,11 +58,11 @@ window.CTH_CATALOGO = {
             foto: 'assets/productos/covawound-silicone-con-borde-lite.png',
             descripcion: 'Versión Lite del apósito de espuma de silicona suave con borde, absorbente y autoadherente: el adhesivo de silicona no se pega al lecho de la herida. Para heridas con exudado leve a moderado, como úlceras por presión, de pierna y de pie, quemaduras superficiales y de espesor parcial, y heridas traumáticas y quirúrgicas.',
             productos: [
-              { codigo: '1030505', nombre: '5 cm × 5 cm', precio: null, existencia: 'agotado' },
-              { codigo: '1031020', nombre: '10 cm × 20 cm', precio: null, existencia: 'agotado' },
-              { codigo: '1031212', nombre: '12,5 cm × 12,5 cm', precio: null, existencia: 'disponible' },
-              { codigo: '1031513', nombre: 'Oval · 15 cm × 13 cm', precio: null, existencia: 'disponible' },
-              { codigo: '1031515', nombre: '15 cm × 15 cm', precio: null, existencia: 'agotado' }
+              { codigo: '1030505', nombre: '5 cm × 5 cm', precio: 8.23, existencia: 'agotado' },
+              { codigo: '1031020', nombre: '10 cm × 20 cm', precio: 17.43, existencia: 'agotado' },
+              { codigo: '1031212', nombre: '12,5 cm × 12,5 cm', precio: 14.72, existencia: 'disponible' },
+              { codigo: '1031513', nombre: 'Oval · 15 cm × 13 cm', precio: 19.85, existencia: 'disponible' },
+              { codigo: '1031515', nombre: '15 cm × 15 cm', precio: 18.88, existencia: 'agotado' }
             ]
           },
           {
@@ -71,7 +72,7 @@ window.CTH_CATALOGO = {
             descripcion: 'Versión Lite del apósito de espuma de silicona suave, absorbente y autoadherente: el adhesivo de silicona no se pega al lecho de la herida. Para heridas con exudado leve a moderado, como úlceras por presión, de pierna y de pie, quemaduras superficiales y de espesor parcial, y heridas traumáticas y quirúrgicas.',
             productos: [
               { codigo: '1041020', nombre: '10 cm × 20 cm', precio: 15.01, existencia: 'disponible' },
-              { codigo: '1047575', nombre: '7,5 cm × 7,5 cm', precio: null, existencia: 'disponible' }
+              { codigo: '1047575', nombre: '7,5 cm × 7,5 cm', precio: 7.99, existencia: 'disponible' }
             ]
           },
           {
@@ -80,9 +81,9 @@ window.CTH_CATALOGO = {
             foto: 'assets/productos/covawound-foam-sin-borde.png',
             descripcion: 'Apósito de espuma no adherente, suave y adaptable, con una película exterior de poliuretano transpirable e impermeable. Absorbe y retiene el exudado y mantiene un ambiente húmedo en la herida. Para heridas con exudado moderado a abundante, también las rodeadas de piel sensible, como úlceras vasculares, por presión, de pierna, diabéticas y de pie, quemaduras superficiales y de espesor parcial, zonas donantes, heridas traumáticas y heridas quirúrgicas.',
             productos: [
-              { codigo: '2000505', nombre: '5 cm × 5 cm', precio: null, existencia: 'agotado' },
+              { codigo: '2000505', nombre: '5 cm × 5 cm', precio: 7.26, existencia: 'agotado' },
               { codigo: '2001010', nombre: '10 cm × 10 cm', precio: 8.47, existencia: 'disponible' },
-              { codigo: '2001013', nombre: 'Talón · 10 cm × 13 cm', precio: null, existencia: 'agotado' },
+              { codigo: '2001013', nombre: 'Talón · 10 cm × 13 cm', precio: 19.8, existencia: 'agotado' },
               { codigo: '2001020', nombre: '10 cm × 20 cm', precio: 15.83, existencia: 'disponible' }
             ]
           },
@@ -95,7 +96,7 @@ window.CTH_CATALOGO = {
               { codigo: '2010505', nombre: '5 cm × 5 cm (medida de la almohadilla)', precio: 8.47, existencia: 'baja' },
               { codigo: '2010520', nombre: '5 cm × 20 cm (medida de la almohadilla)', precio: 18.16, existencia: 'agotado' },
               { codigo: '2011010', nombre: '10 cm × 10 cm (medida de la almohadilla)', precio: 18.16, existencia: 'baja' },
-              { codigo: '2011110', nombre: 'Oval · 14 cm × 15 cm', precio: null, existencia: 'disponible' }
+              { codigo: '2011110', nombre: 'Oval · 14 cm × 15 cm', precio: 19.37, existencia: 'disponible' }
             ]
           },
           {
@@ -129,7 +130,7 @@ window.CTH_CATALOGO = {
             foto: 'assets/productos/covawound-super-absorbent.png',
             descripcion: 'Apósito superabsorbente: absorbe y retiene el líquido incluso bajo presión, lo que disminuye el riesgo de maceración de la herida y de la piel que la rodea. Su capa exterior repele los líquidos y evita que el exudado traspase. Para heridas con exudado moderado a abundante, como úlceras vasculares de pierna, úlceras de pie y por presión, heridas traumáticas y quirúrgicas, y quemaduras de primer y segundo grado. Puede usarse con terapia de compresión.',
             productos: [
-              { codigo: '4000575', nombre: '5 cm × 7,5 cm', precio: null, existencia: 'agotado' },
+              { codigo: '4000575', nombre: '5 cm × 7,5 cm', precio: 8.23, existencia: 'agotado' },
               { codigo: '4001010', nombre: '10 cm × 10 cm', precio: 12.00, existencia: 'disponible' },
               { codigo: '4002020', nombre: '20 cm × 20 cm', precio: 29.05, existencia: 'disponible' }
             ]
@@ -140,12 +141,12 @@ window.CTH_CATALOGO = {
             foto: 'assets/productos/covawound-hydrocolloid-sin-borde.png',
             descripcion: 'Apósito de hidrocoloide con una película de poliuretano transpirable. Absorbe el exudado y forma un gel cohesivo que mantiene un ambiente húmedo en la herida; se retira en una sola pieza. Para heridas con exudado leve a moderado, como úlceras por presión, de pierna, de pie y diabéticas, quemaduras superficiales de espesor parcial, zonas donantes, heridas posoperatorias y abrasiones de la piel. También para heridas pequeñas al final de la cicatrización.',
             productos: [
-              { codigo: '5000505', nombre: '5 cm × 5 cm', precio: null, existencia: 'agotado' },
-              { codigo: '5000510', nombre: '5 cm × 10 cm', precio: null, existencia: 'agotado' },
+              { codigo: '5000505', nombre: '5 cm × 5 cm', precio: 3.24, existencia: 'agotado' },
+              { codigo: '5000510', nombre: '5 cm × 10 cm', precio: 4.89, existencia: 'agotado' },
               { codigo: '5000520', nombre: '5 cm × 20 cm', precio: 7.94, existencia: 'disponible' },
               { codigo: '5001010', nombre: '10 cm × 10 cm', precio: 4.84, existencia: 'agotado' },
               { codigo: '5001515', nombre: '15 cm × 15 cm', precio: 13.56, existencia: 'disponible' },
-              { codigo: '5002020', nombre: '20 cm × 20 cm', precio: null, existencia: 'agotado' }
+              { codigo: '5002020', nombre: '20 cm × 20 cm', precio: 21.79, existencia: 'agotado' }
             ]
           },
           {
@@ -156,8 +157,8 @@ window.CTH_CATALOGO = {
             productos: [
               { codigo: '5010505', nombre: '5 cm × 5 cm', precio: 6.05, existencia: 'disponible' },
               { codigo: '5011010', nombre: '10 cm × 10 cm', precio: 12.10, existencia: 'disponible' },
-              { codigo: '5011012', nombre: '10 cm × 12 cm', precio: null, existencia: 'baja' },
-              { codigo: '5011515', nombre: '15 cm × 15 cm', precio: null, existencia: 'agotado' }
+              { codigo: '5011012', nombre: '10 cm × 12 cm', precio: 19.37, existencia: 'baja' },
+              { codigo: '5011515', nombre: '15 cm × 15 cm', precio: 19.37, existencia: 'agotado' }
             ]
           },
           {
@@ -169,12 +170,12 @@ window.CTH_CATALOGO = {
               { codigo: '5200505', nombre: '5 cm × 5 cm', precio: 4.84, existencia: 'disponible' },
               { codigo: '5200507', nombre: '5 cm × 7 cm', precio: 3.15, existencia: 'disponible' },
               { codigo: '5200510', nombre: '5 cm × 10 cm', precio: 7.26, existencia: 'disponible' },
-              { codigo: '5200520', nombre: '5 cm × 20 cm', precio: null, existencia: 'agotado' },
+              { codigo: '5200520', nombre: '5 cm × 20 cm', precio: 6.05, existencia: 'agotado' },
               { codigo: '5201010', nombre: '10 cm × 10 cm', precio: 4.84, existencia: 'disponible' },
-              { codigo: '5201015', nombre: '10 cm × 15 cm', precio: null, existencia: 'agotado' },
+              { codigo: '5201015', nombre: '10 cm × 15 cm', precio: 7.41, existencia: 'agotado' },
               { codigo: '5201025', nombre: '10 cm × 25 cm', precio: 15.83, existencia: 'disponible' },
               { codigo: '5201515', nombre: '15 cm × 15 cm', precio: 18.16, existencia: 'disponible' },
-              { codigo: '5201520', nombre: '15 cm × 20 cm', precio: null, existencia: 'agotado' },
+              { codigo: '5201520', nombre: '15 cm × 20 cm', precio: 16.95, existencia: 'agotado' },
               { codigo: '5202020', nombre: '20 cm × 20 cm', precio: 19.37, existencia: 'disponible' }
             ]
           }
@@ -218,7 +219,7 @@ window.CTH_CATALOGO = {
             foto: 'assets/productos/iv-clear.png',
             descripcion: 'Apósito transparente de silicona suave para fijar catéteres, con doble antimicrobiano (clorhexidina y plata) en toda su superficie. Sirve de barrera frente a la contaminación externa y permite ver el sitio de inserción. Para catéteres intravenosos, vías venosas centrales, PICC, catéteres epidurales y de hemodiálisis, clavos ortopédicos y otros dispositivos percutáneos.',
             productos: [
-              { codigo: 'TWBD1012', nombre: 'Sin muesca · 10 cm × 12 cm', precio: null, existencia: 'pedido' },
+              { codigo: 'TWBD1012', nombre: 'Sin muesca · 10 cm × 12 cm', precio: 19.97, existencia: 'pedido' },
               { codigo: 'TWBD1014', nombre: 'Con muesca · 10 cm × 12 cm', precio: 23.60, existencia: 'disponible' },
               { codigo: 'TWBD1016', nombre: 'Sin muesca · 6 cm × 7 cm', precio: 12.71, existencia: 'pedido' },
               { codigo: 'TWBD1020', nombre: 'Con muesca · 6 cm × 7 cm', precio: 18.16, existencia: 'disponible' }
@@ -237,10 +238,10 @@ window.CTH_CATALOGO = {
             foto: 'assets/productos/surgiclear.png',
             descripcion: 'Apósito posoperatorio transparente y transpirable de silicona, con doble antimicrobiano (clorhexidina y plata) en toda su superficie. Cubre y protege la herida que dejan dispositivos percutáneos como drenajes, tubos de tórax, clavos, fijadores y alambres ortopédicos; también sirve para cubrir y fijar apósitos primarios. Por ser transparente, permite revisar el sitio sin retirarlo.',
             productos: [
-              { codigo: 'TWBD1017', nombre: '4 cm × 7 cm', precio: null, existencia: 'pedido' },
+              { codigo: 'TWBD1017', nombre: '4 cm × 7 cm', precio: 14.16, existencia: 'pedido' },
               { codigo: 'TWBD1018', nombre: '4 cm × 13 cm', precio: 18.88, existencia: 'disponible' },
               { codigo: 'TWBD1019', nombre: '10 cm × 12 cm', precio: 23.60, existencia: 'disponible' },
-              { codigo: 'TWBD1022', nombre: '4 cm × 4 cm', precio: null, existencia: 'pedido' },
+              { codigo: 'TWBD1022', nombre: '4 cm × 4 cm', precio: 9.44, existencia: 'pedido' },
               { codigo: 'TWBD1023', nombre: '6 cm × 20 cm', precio: 42.49, existencia: 'disponible' },
               { codigo: 'TWBD1024', nombre: '6 cm × 25 cm', precio: 47.21, existencia: 'pedido' }
             ]
