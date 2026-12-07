@@ -8,7 +8,7 @@
   var EQ = window.CTH_EQUIPO || { especialidades: [], especialistas: [] };
   var SPECS = EQ.especialidades || [];
 
-  var state = { p: 0, heroPaused: false, soundOn: false, stepsIn: false, openStep: 0, openSpec: '', openMod: '' };
+  var state = { p: 0, heroPaused: true, soundOn: false, stepsIn: false, openStep: 0, openSpec: '', openMod: '' };
 
   function fmt(n) { return String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, '.'); }
 
@@ -244,7 +244,7 @@
     if (video) video.pause();
     set({ p: 1, heroPaused: true, stepsIn: true });
   } else {
-    if (video) play(video);
+    // El video arranca en pausa: se reproduce solo cuando la persona lo pide (7 dic 2026)
     render();
     onVisible(refs.setBand, runCount, 0.4);
     onVisible(refs.setSteps, function () { set({ stepsIn: true }); }, 0.25);
