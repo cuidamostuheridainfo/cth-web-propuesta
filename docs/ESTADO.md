@@ -1,6 +1,6 @@
 # ESTADO — Rediseño web de CTH
 
-Última actualización: 7 dic 2026 (cierre técnico del 4 dic).
+Última actualización: 7 dic 2026 (catálogo: descripciones del fabricante y «Ver más»).
 
 ## Dónde estamos
 
@@ -14,9 +14,20 @@
 - El 9 nov se publicó la propuesta para la revisión del comité.
 - 11 nov: llegaron las respuestas a los puntos 2, 3 y parte del 4 del mensaje del 30 oct (detalle en `PENDIENTES.md`). El logo del grupo quedó elegido el 16 nov (completado). El feedback de Social Media todavía no llega.
 
+## 7 dic 2026 (catálogo)
+
+- **Descripciones del fabricante en las 18 subfamilias** del catálogo (Covalon y Platsul), en `assets/productos.js`. Fuentes: páginas de Covalon y sus fichas en WoundSource; para Platsul (Soubeiran Chobet), la información publicada del fabricante. Platsul tiene permiso sanitario en Venezuela (Jenny).
+- **«Ver más» en la descripción** (`assets/productos-pagina.js`): al abrir un producto se ve la primera oración; los avisos («No se usa…», «Medicamento:…») se ven siempre. En el teléfono el precio queda en la primera pantalla.
+- **22 precios que faltan:** tabla en Excel «CTH precios que faltan» y mensaje para pedírselos a Ros (7 dic).
+- Prueba a 1280 y 390 px: sin errores de JavaScript ni desborde; «Ver más» abre y cierra.
+
+## 7 dic 2026 (fotos de producto)
+
+- **Fotos de producto con IA para Covalon,** con Magnific y la foto real como referencia. ColActive PLUS Ag: la v1 (bodegón de piedra y lino) se descartó; la v2 (ambiente hospitalario amable con manos enguantadas) tiene la etiqueta correcta. Todo en `trabajo/` (ver `trabajo/README.md`). No se ha subido a la web ni a redes.
+
 ## 4 dic 2026
 
-- **Productos con precio y pedido por WhatsApp** (decisión de Jenny): 74 productos de las listas de CTH (Covalon y Platsul) en un catálogo por niveles: Marca › Familia › Subfamilia › productos, un nivel por pantalla, con la foto de la lista en cada subfamilia; cada producto se abre con presentación, precio y botones, sin mostrar la existencia, con precio público por unidad en USD y existencia. 52 tienen precio; 22 dicen «Consultar precio»; 17 están agotadas y no se pueden pedir. La ficha agrega al pedido; la página nueva `pedido.html` lo envía por WhatsApp (`WEB-PEDIDO`). La web no cobra ni guarda pedidos.
+- **Productos con precio y pedido por WhatsApp** (decisión de Jenny): 74 productos de las listas de CTH (Covalon y Platsul) en un catálogo por niveles: Marca › Familia › Subfamilia › productos, un nivel por pantalla, con la foto de la lista en cada subfamilia; cada producto se abre con presentación, precio público por unidad en USD y botones, sin mostrar la existencia. 52 tienen precio y 22 dicen «Consultar precio». Todos se pueden pedir: la lista marca 17 como agotados y CTH confirma la disponibilidad por WhatsApp. La ficha agrega al pedido; la página nueva `pedido.html` lo envía por WhatsApp (`WEB-PEDIDO`). La web no cobra ni guarda pedidos.
 - **Propuesta para la gerencia:** migrar la web a Cloudflare, salir de Shopify (USD 39 al mes, 1 pedido en 30 días) y, más adelante, vender y cobrar desde la tienda de GESPRO. Doc de Claude «CTH — Migración a Cloudflare, salida de Shopify y tienda con GESPRO» (https://claude.ai/artifact/BhobdsFuzR5TcGrocyKc1u) y presentación «CTH: nueva web, salida de Shopify y tienda con GESPRO» (https://claude.ai/artifact/3s6JsNed1cxjoJ53AyCDVD). Contienen datos internos: no van en este repositorio.
 - **GESPRO:** el usuario de Jenny solo ve Medical Shields; no se sabe si la empresa CTH está creada. La tienda en línea de GESPRO existe (catálogo, carrito, pagos con comprobante y en línea); su API no cobra.
 
@@ -71,7 +82,7 @@ Revisión del 11 nov: las nueve páginas sin enlaces internos rotos, sin errores
 1. ~~Enviar al comité el mensaje con todas las dudas.~~ Enviado el 19 nov con la planilla en Excel: esperar las respuestas.
 2. Recibir de CTH el contenido que falta, las fotos y el video.
 3. Presentar a CTH la propuesta del área corporativa.
-4. Completar productos, fichas y demás contenido con las respuestas de la planilla del 19 nov. **Productos (4 dic):** catálogo con precios publicado; faltan 22 precios, las descripciones del fabricante, el permiso de CTH para las fotos y quién atiende los pedidos `WEB-PEDIDO`.
+4. Completar productos, fichas y demás contenido con las respuestas de la planilla del 19 nov. **Productos (4 dic):** catálogo con precios publicado; faltan 22 precios (pedidos a Ros el 7 dic), el permiso de CTH para las fotos (Jenny ya lo pidió) y quién atiende los pedidos `WEB-PEDIDO`. Descripciones del fabricante: cargadas el 7 dic.
 4b. **Propuesta para la gerencia (4 dic):** presentarla y conseguir las respuestas de José Alberto (empresa CTH en GESPRO, tienda, enlaces, kits, clave de lectura) y las decisiones de la gerencia (formas de pago, entrega, atención, lista de precios).
 5. Inventario SEO y mapa de redirecciones: **inventario hecho el 24 nov** (`docs/MIGRACION-CTH.md` y `docs/seo/inventario-shopify.tsv`, 111 direcciones con su propuesta). Faltan las decisiones D1 y D3 a D6, verificar Search Console (TXT en GoDaddy, cuenta de Greg) y los datos del administrador de Shopify; después se arma `_redirects`.
 6. Al migrar CTH a Cloudflare Pages (después de la Cumbre): evaluación de seguridad de los datos médicos, envío de los formularios y aplicación de las piezas del grupo.

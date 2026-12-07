@@ -84,3 +84,18 @@
 ## 7 dic 2026
 
 - Cierre técnico de la sesión del 4 dic: los tres commits del día (`985d6ab`, `18a2b81`, `50cff19`) están en `main` y publicados. `ESTADO.md` al día con el último commit y el próximo paso.
+
+## 7 dic 2026 (fotos de producto)
+
+- Primera foto de producto con IA para Covalon (ColActive PLUS Ag), con el plugin Creative Architect y Magnific, usando la foto real de la lista de CTH como referencia.
+- v1: bodegón editorial con travertino y lino. Jenny la descartó porque parecía un producto de baño; además, las líneas pequeñas en francés y español de la etiqueta salieron con palabras inventadas.
+- v2: ambiente hospitalario amable, caja sobre mesa médica de acero y apósito en manos con guantes, fondo clínico desenfocado. Etiqueta revisada letra por letra: correcta. El apósito sale algo más cálido que en la foto real.
+- Perfil de marca de Covalon actualizado con la nueva dirección. Todo copiado a `trabajo/` de este repositorio (antes estaba en la carpeta local de Ethical Shields AI) y documentado en `trabajo/README.md`, `CLAUDE.md`, `ESTADO.md`, `PENDIENTES.md` y `DECISIONES-VIGENTES.md`.
+
+## 7 dic 2026 (catálogo)
+
+- Ritual de inicio. Nada nuevo del grupo que copiar; el Registro de cambios del plan común sigue en el 24 nov. El commit `c89f1cc` de cumbre-web todavía no está anotado allá (cumbre-web no tiene `BITACORA.md`): queda para el chat de la Cumbre.
+- 22 precios que faltan: tabla en Excel «CTH precios que faltan» y mensaje para Ros, a pedido de Jenny.
+- Descripciones del fabricante en las 18 subfamilias (`assets/productos.js`): Covalon desde sus páginas de producto y sus fichas en WoundSource; Platsul (Soubeiran Chobet) desde la información publicada del fabricante. Antes de cargar Platsul se consultó a Jenny por ser medicamento: tiene permiso sanitario en Venezuela.
+- «Ver más» en la descripción (`assets/productos-pagina.js`), con los avisos siempre visibles. Prueba a 1280 y 390 px: sin errores ni desborde.
+- Documentación al día: se corrigió en `ESTADO.md` la línea del 4 dic que se contradecía sobre la existencia, en `PENDIENTES.md` los «13 productos» y en `DECISIONES-VIGENTES.md` los «sin precios» que seguían sin marcar. En paralelo, otra sesión documentó las fotos de producto con IA (`trabajo/`); no se tocó.

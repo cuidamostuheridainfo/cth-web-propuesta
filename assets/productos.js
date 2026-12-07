@@ -31,7 +31,7 @@ window.CTH_CATALOGO = {
             id: 'silicone-sin-borde',
             nombre: 'Silicone sin borde',
             foto: 'assets/productos/covawound-silicone-sin-borde.png',
-            descripcion: null,
+            descripcion: 'Apósito de espuma de silicona suave, absorbente y autoadherente: el adhesivo de silicona no se pega al lecho de la herida. Para heridas con exudado moderado a abundante, como úlceras por presión, de pierna y de pie, quemaduras superficiales y de espesor parcial, y heridas traumáticas y quirúrgicas.',
             productos: [
               { codigo: '1000505', nombre: '5 cm × 5 cm', precio: 6.05, existencia: 'disponible' },
               { codigo: '1000507', nombre: '5 cm × 7 cm', precio: 7.26, existencia: 'disponible' },
@@ -44,7 +44,7 @@ window.CTH_CATALOGO = {
             id: 'silicone-con-borde',
             nombre: 'Silicone con borde',
             foto: 'assets/productos/covawound-silicone-con-borde.png',
-            descripcion: null,
+            descripcion: 'Apósito de espuma de silicona suave, absorbente y autoadherente, con borde: el adhesivo de silicona no se pega al lecho de la herida. Incluye formatos para talón y sacro. Para heridas con exudado moderado a abundante, como úlceras por presión, de pierna y de pie, quemaduras superficiales y de espesor parcial, y heridas traumáticas y quirúrgicas.',
             productos: [
               { codigo: '1012026', nombre: 'Talón · 20 cm × 26,5 cm', precio: 31.47, existencia: 'disponible' },
               { codigo: '1012530', nombre: '25 cm × 30 cm', precio: 72.63, existencia: 'disponible' },
@@ -55,7 +55,7 @@ window.CTH_CATALOGO = {
             id: 'silicone-con-borde-lite',
             nombre: 'Silicone con borde Lite',
             foto: 'assets/productos/covawound-silicone-con-borde-lite.png',
-            descripcion: null,
+            descripcion: 'Versión Lite del apósito de espuma de silicona suave con borde, absorbente y autoadherente: el adhesivo de silicona no se pega al lecho de la herida. Para heridas con exudado leve a moderado, como úlceras por presión, de pierna y de pie, quemaduras superficiales y de espesor parcial, y heridas traumáticas y quirúrgicas.',
             productos: [
               { codigo: '1030505', nombre: '5 cm × 5 cm', precio: null, existencia: 'agotado' },
               { codigo: '1031020', nombre: '10 cm × 20 cm', precio: null, existencia: 'agotado' },
@@ -68,7 +68,7 @@ window.CTH_CATALOGO = {
             id: 'silicone-sin-borde-lite',
             nombre: 'Silicone sin borde Lite',
             foto: 'assets/productos/covawound-silicone-sin-borde-lite.png',
-            descripcion: null,
+            descripcion: 'Versión Lite del apósito de espuma de silicona suave, absorbente y autoadherente: el adhesivo de silicona no se pega al lecho de la herida. Para heridas con exudado leve a moderado, como úlceras por presión, de pierna y de pie, quemaduras superficiales y de espesor parcial, y heridas traumáticas y quirúrgicas.',
             productos: [
               { codigo: '1041020', nombre: '10 cm × 20 cm', precio: 15.01, existencia: 'disponible' },
               { codigo: '1047575', nombre: '7,5 cm × 7,5 cm', precio: null, existencia: 'disponible' }
@@ -78,7 +78,7 @@ window.CTH_CATALOGO = {
             id: 'foam-sin-borde',
             nombre: 'Foam sin borde',
             foto: 'assets/productos/covawound-foam-sin-borde.png',
-            descripcion: null,
+            descripcion: 'Apósito de espuma no adherente, suave y adaptable, con una película exterior de poliuretano transpirable e impermeable. Absorbe y retiene el exudado y mantiene un ambiente húmedo en la herida. Para heridas con exudado moderado a abundante, también las rodeadas de piel sensible, como úlceras vasculares, por presión, de pierna, diabéticas y de pie, quemaduras superficiales y de espesor parcial, zonas donantes, heridas traumáticas y heridas quirúrgicas.',
             productos: [
               { codigo: '2000505', nombre: '5 cm × 5 cm', precio: null, existencia: 'agotado' },
               { codigo: '2001010', nombre: '10 cm × 10 cm', precio: 8.47, existencia: 'disponible' },
@@ -90,7 +90,7 @@ window.CTH_CATALOGO = {
             id: 'foam-con-borde',
             nombre: 'Foam con borde',
             foto: 'assets/productos/covawound-foam-con-borde.png',
-            descripcion: null,
+            descripcion: 'Apósito de espuma no adherente con borde adhesivo y una película exterior de poliuretano transpirable e impermeable. Absorbe y retiene el exudado y mantiene un ambiente húmedo en la herida. Para heridas con exudado leve a moderado, como úlceras por presión, de pierna, diabéticas y de pie, quemaduras superficiales y de espesor parcial, zonas donantes, heridas traumáticas y heridas quirúrgicas.',
             productos: [
               { codigo: '2010505', nombre: '5 cm × 5 cm (medida de la almohadilla)', precio: 8.47, existencia: 'baja' },
               { codigo: '2010520', nombre: '5 cm × 20 cm (medida de la almohadilla)', precio: 18.16, existencia: 'agotado' },
@@ -102,7 +102,7 @@ window.CTH_CATALOGO = {
             id: 'alginate-sin-plata',
             nombre: 'Alginate sin plata',
             foto: 'assets/productos/covawound-alginate-sin-plata.png',
-            descripcion: null,
+            descripcion: 'Apósito primario de alginato, en lámina para heridas abiertas o en cuerda para cavidades. Al contacto con el exudado forma un gel suave que se adapta a la herida. Para heridas con exudado moderado a abundante, como quemaduras de espesor parcial, zonas donantes, úlceras de pierna, por presión, vasculares y diabéticas, heridas cavitadas, incisiones quirúrgicas y heridas traumáticas.',
             productos: [
               { codigo: '3000230', nombre: 'Cuerda · 2 cm × 30 cm', precio: 5.57, existencia: 'agotado' },
               { codigo: '3000505', nombre: '5 cm × 5 cm', precio: 3.63, existencia: 'disponible' },
@@ -115,7 +115,7 @@ window.CTH_CATALOGO = {
             id: 'alginate-con-plata',
             nombre: 'Alginate con plata',
             foto: 'assets/productos/covawound-alginate-con-plata.png',
-            descripcion: null,
+            descripcion: 'Apósito de fibras de alginato de calcio con plata, en lámina para heridas abiertas o en cuerda para rellenar cavidades. Al contacto con el exudado o la sangre forma un gel que crea un ambiente húmedo, y los iones de plata ayudan a proteger frente a diversos microorganismos. Para heridas superficiales o profundas con exudado moderado a abundante, como úlceras por presión, vasculares de pierna y diabéticas, y heridas posoperatorias.',
             productos: [
               { codigo: '3100230', nombre: 'Cuerda · 2 cm × 30 cm', precio: 18.40, existencia: 'disponible' },
               { codigo: '3100505', nombre: '5 cm × 5 cm', precio: 10.65, existencia: 'baja' },
@@ -127,7 +127,7 @@ window.CTH_CATALOGO = {
             id: 'super-absorbent',
             nombre: 'Super Absorbent',
             foto: 'assets/productos/covawound-super-absorbent.png',
-            descripcion: null,
+            descripcion: 'Apósito superabsorbente: absorbe y retiene el líquido incluso bajo presión, lo que disminuye el riesgo de maceración de la herida y de la piel que la rodea. Su capa exterior repele los líquidos y evita que el exudado traspase. Para heridas con exudado moderado a abundante, como úlceras vasculares de pierna, úlceras de pie y por presión, heridas traumáticas y quirúrgicas, y quemaduras de primer y segundo grado. Puede usarse con terapia de compresión.',
             productos: [
               { codigo: '4000575', nombre: '5 cm × 7,5 cm', precio: null, existencia: 'agotado' },
               { codigo: '4001010', nombre: '10 cm × 10 cm', precio: 12.00, existencia: 'disponible' },
@@ -138,7 +138,7 @@ window.CTH_CATALOGO = {
             id: 'hydrocolloid-sin-borde',
             nombre: 'Hydrocolloid sin borde',
             foto: 'assets/productos/covawound-hydrocolloid-sin-borde.png',
-            descripcion: null,
+            descripcion: 'Apósito de hidrocoloide con una película de poliuretano transpirable. Absorbe el exudado y forma un gel cohesivo que mantiene un ambiente húmedo en la herida; se retira en una sola pieza. Para heridas con exudado leve a moderado, como úlceras por presión, de pierna, de pie y diabéticas, quemaduras superficiales de espesor parcial, zonas donantes, heridas posoperatorias y abrasiones de la piel. También para heridas pequeñas al final de la cicatrización.',
             productos: [
               { codigo: '5000505', nombre: '5 cm × 5 cm', precio: null, existencia: 'agotado' },
               { codigo: '5000510', nombre: '5 cm × 10 cm', precio: null, existencia: 'agotado' },
@@ -152,7 +152,7 @@ window.CTH_CATALOGO = {
             id: 'hydrocolloid-con-borde',
             nombre: 'Hydrocolloid con borde',
             foto: 'assets/productos/covawound-hydrocolloid-con-borde.png',
-            descripcion: null,
+            descripcion: 'Apósito de hidrocoloide con una película de poliuretano transpirable. Absorbe el exudado y forma un gel cohesivo que mantiene un ambiente húmedo en la herida; se retira en una sola pieza. Para heridas con exudado leve a moderado, como úlceras por presión, de pierna, de pie y diabéticas, quemaduras superficiales de espesor parcial, zonas donantes, heridas posoperatorias y abrasiones de la piel. También para heridas pequeñas al final de la cicatrización.',
             productos: [
               { codigo: '5010505', nombre: '5 cm × 5 cm', precio: 6.05, existencia: 'disponible' },
               { codigo: '5011010', nombre: '10 cm × 10 cm', precio: 12.10, existencia: 'disponible' },
@@ -164,7 +164,7 @@ window.CTH_CATALOGO = {
             id: 'hydrocolloid-delgado',
             nombre: 'Hydrocolloid delgado / transparente',
             foto: 'assets/productos/covawound-hydrocolloid-delgado.png',
-            descripcion: null,
+            descripcion: 'Versión delgada del apósito de hidrocoloide, con una película de poliuretano transpirable. Absorbe el exudado y forma un gel cohesivo que mantiene un ambiente húmedo en la herida; se retira en una sola pieza. Para heridas con exudado leve a moderado, como úlceras por presión, de pierna, de pie y diabéticas, quemaduras superficiales de espesor parcial, zonas donantes, heridas posoperatorias y abrasiones de la piel. También para heridas pequeñas al final de la cicatrización.',
             productos: [
               { codigo: '5200505', nombre: '5 cm × 5 cm', precio: 4.84, existencia: 'disponible' },
               { codigo: '5200507', nombre: '5 cm × 7 cm', precio: 3.15, existencia: 'disponible' },
@@ -189,7 +189,7 @@ window.CTH_CATALOGO = {
             id: 'sin-plata',
             nombre: 'Sin plata',
             foto: 'assets/productos/colactive-plus-sin-plata.png',
-            descripcion: null,
+            descripcion: 'Apósito de colágeno con EDTA, alginato y carboximetilcelulosa (CMC), para heridas de espesor total y parcial. Absorbe hasta 20 veces su peso en agua y mantiene un ambiente húmedo en la herida. Indicado en úlceras por presión, diabéticas y vasculares (también las de origen mixto), zonas donantes y de injerto, abrasiones, heridas traumáticas que cierran por segunda intención, heridas quirúrgicas dehiscentes y quemaduras de primer y segundo grado. No se usa en quemaduras de tercer grado ni en personas con alergia al colágeno de pescado.',
             productos: [
               { codigo: '5550220', nombre: '5 cm × 5 cm', precio: 14.89, existencia: 'disponible' },
               { codigo: '5550440', nombre: '10 cm × 10 cm', precio: 30.00, existencia: 'disponible' }
@@ -216,7 +216,7 @@ window.CTH_CATALOGO = {
             id: 'iv-clear',
             nombre: 'IV Clear™',
             foto: 'assets/productos/iv-clear.png',
-            descripcion: null,
+            descripcion: 'Apósito transparente de silicona suave para fijar catéteres, con doble antimicrobiano (clorhexidina y plata) en toda su superficie. Sirve de barrera frente a la contaminación externa y permite ver el sitio de inserción. Para catéteres intravenosos, vías venosas centrales, PICC, catéteres epidurales y de hemodiálisis, clavos ortopédicos y otros dispositivos percutáneos.',
             productos: [
               { codigo: 'TWBD1012', nombre: 'Sin muesca · 10 cm × 12 cm', precio: null, existencia: 'pedido' },
               { codigo: 'TWBD1014', nombre: 'Con muesca · 10 cm × 12 cm', precio: 23.60, existencia: 'disponible' },
@@ -235,7 +235,7 @@ window.CTH_CATALOGO = {
             id: 'surgiclear',
             nombre: 'SurgiClear™',
             foto: 'assets/productos/surgiclear.png',
-            descripcion: null,
+            descripcion: 'Apósito posoperatorio transparente y transpirable de silicona, con doble antimicrobiano (clorhexidina y plata) en toda su superficie. Cubre y protege la herida que dejan dispositivos percutáneos como drenajes, tubos de tórax, clavos, fijadores y alambres ortopédicos; también sirve para cubrir y fijar apósitos primarios. Por ser transparente, permite revisar el sitio sin retirarlo.',
             productos: [
               { codigo: 'TWBD1017', nombre: '4 cm × 7 cm', precio: null, existencia: 'pedido' },
               { codigo: 'TWBD1018', nombre: '4 cm × 13 cm', precio: 18.88, existencia: 'disponible' },
@@ -263,7 +263,7 @@ window.CTH_CATALOGO = {
             id: 'platsul-a-crema',
             nombre: 'Platsul-A crema',
             foto: 'assets/productos/platsul-a-crema.png',
-            descripcion: null,
+            descripcion: 'Crema con sulfadiazina de plata, vitamina A y lidocaína. Antiséptico y cicatrizante, indicado especialmente en afecciones de la piel infectadas o con riesgo de infectarse: quemaduras pequeñas y grandes, úlceras vasculares, úlceras por presión y tratamiento local del herpes zóster. Medicamento: úsalo según la indicación de tu médico.',
             productos: [
               { codigo: 'PLATSUL30', nombre: '30 g', precio: 13.68, existencia: 'disponible' },
               { codigo: 'PLATSUL100', nombre: '100 g', precio: 26.70, existencia: 'disponible' },
@@ -281,7 +281,7 @@ window.CTH_CATALOGO = {
             id: 'platsul-a-aerosol',
             nombre: 'Platsul-A aerosol',
             foto: 'assets/productos/platsul-a-aerosol.png',
-            descripcion: null,
+            descripcion: 'Aerosol con sulfadiazina de plata y otros componentes asociados. Antibacteriano y cicatrizante, de uso externo. Medicamento: úsalo según la indicación de tu médico.',
             productos: [
               { codigo: 'PLATAER', nombre: '50 ml', precio: 48.82, existencia: 'disponible' }
             ]
@@ -297,7 +297,7 @@ window.CTH_CATALOGO = {
             id: 'platsul-ag-hilos-de-plata',
             nombre: 'Platsul-Ag hilos de plata',
             foto: 'assets/productos/platsul-ag-hilos-de-plata.png',
-            descripcion: null,
+            descripcion: 'Apósito de tela de hilo de plata para el tratamiento local de heridas en la piel: da protección mecánica y, con los iones de plata, previene la colonización microbiana, mientras mantiene un ambiente húmedo alrededor de la herida. Indicado en quemaduras, zonas donantes, úlceras por presión, heridas con riesgo de infectarse y cicatrices quirúrgicas. Medicamento: úsalo según la indicación de tu médico.',
             productos: [
               { codigo: 'PLATSULH', nombre: '10 cm × 10 cm', precio: 43.02, existencia: 'disponible' }
             ]

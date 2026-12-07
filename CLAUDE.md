@@ -31,6 +31,7 @@ Al terminar cada sesión: actualizar `ESTADO.md`, `PENDIENTES.md` y `DECISIONES-
 | Hosting, migración y SEO de las cuatro webs | Doc de Claude «Grupo Ethical Shields: hosting, migración y SEO de las cuatro webs»: https://claude.ai/artifact/3cC3bMZQAJq3sAQMzE2N5c |
 | Logo del grupo (archivos) | Repositorio `cumbre-web`, `assets/img/grupo-oficial/`: `logo-esg-compacto-claro.svg` y `-oscuro.svg` (encabezado), `logo-esg-horizontal-claro.svg` y `-oscuro.svg` (pie y sección). La carpeta `assets/img/grupo/` tiene las propuestas descartadas: no se usa |
 | Datos oficiales de CTH (sedes, horario, preguntas del bot) | Repositorio privado `IRIS-cth` (solo lectura para este frente) |
+| Fotos de producto con IA (Covalon; desde el 7 dic) | Este repositorio: `trabajo/` (leer `trabajo/README.md`). Perfil de marca en `trabajo/marcas/covalon.json`; cada pieza en su carpeta con la foto real, `prompts.md` y los resultados. No es parte de la web |
 | Sitio actual | cuidamostuherida.com (Shopify) |
 | Sitio final | Cloudflare Pages, proyecto propio de CTH en la cuenta del grupo. Se migra después de la Cumbre |
 

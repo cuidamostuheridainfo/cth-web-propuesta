@@ -1,18 +1,31 @@
 # PENDIENTES — Rediseño web de CTH
 
-Última actualización: 4 dic 2026.
+Última actualización: 7 dic 2026.
 
 ## Productos y pedido (4 dic)
 
-- **22 presentaciones sin precio** en la lista de CTH: hoy dicen «Consultar precio». Pedir los precios a CTH.
+- **22 presentaciones sin precio** en la lista de CTH: hoy dicen «Consultar precio». El 7 dic se preparó para Ros la tabla en Excel «CTH precios que faltan» (código, producto, presentación y columna amarilla para el precio). Al llegar, se actualiza `assets/productos.js` por código; los que digan «No se vende» se quitan del catálogo.
 - **Actualización de precios y existencia:** quién envía la lista nueva y cada cuánto. Al llegar, se actualiza `assets/productos.js` por código.
-- **Descripción corta de cada subfamilia,** según el fabricante (hoy solo ColActive® PLUS con plata). Las fotos ya están: son las de las listas de CTH; confirmar con CTH que se pueden publicar, y el uso del logo de Covalon.
+- **Descripciones del fabricante:** cargadas el 7 dic en las 18 subfamilias. Queda por revisar:
+  - **Platsul-A aerosol:** texto corto (solo componentes y acción). Completarlo con la caja o el prospecto que llega a Venezuela (la presentación de CTH es de 50 ml; la información encontrada es de la de 100 ml de Argentina).
+  - **ColActive® PLUS con plata:** conserva su texto anterior, sin la contraindicación que sí lleva el de sin plata (quemaduras de tercer grado y alergia al colágeno de pescado). Jenny decide si se agrega.
+  - **Silicone y Silicone Lite:** el nivel de exudado sale de los íconos de la página de Covalon, no de un texto.
+  - **Hydrocolloid con borde y delgado:** Covalon no los describe aparte; llevan el texto general del hidrocoloide.
+  - **«Medicamento: úsalo según la indicación de tu médico»** en los tres de Platsul: lo agregamos nosotras, no viene de la ficha. Jenny decide si se queda.
+- **Fotos de las listas y logo de Covalon:** confirmar con CTH que se pueden publicar (Jenny ya lo pidió el 7 dic).
 - **Quién atiende los pedidos** que llegan por WhatsApp con `WEB-PEDIDO` (Carmen atiende hoy las compras de Shopify).
 - **Botones del producto:** «Agregar al pedido», «Consultar disponibilidad» y «Consulta con un especialista». La existencia no se muestra.
 - **`producto.html`:** ya no se usa (lleva al catálogo); retirarlo al migrar.
 - **Propuesta para la gerencia** (Doc y presentación, enlaces en `ESTADO.md`): respuestas de José Alberto (si CTH está creada en GESPRO, dirección y dominio de la tienda, enlace a cada producto, kits y combos, clave de solo lectura) y decisiones de la gerencia (formas de pago, entrega, quién atiende, precios en la web).
 
 **Planilla del 19 nov para el equipo de CTH:** «CTH · Información pendiente para la página web» (36 datos: videos, fotos, productos, contenido de cada página y especialistas), con la columna Respuesta para completar: https://claude.ai/artifact/UsHiNV8WujvhDPFQmA4EwA. **Enviada el 19 nov en Excel**, junto con el mensaje al comité. Cuando llegue respondida, se aplica y se cierran aquí los puntos que cubre.
+
+## Fotos de producto con IA (7 dic)
+
+- **ColActive PLUS Ag v2** (`trabajo/2026-12-07-producto-colactive-plus-ag/colactive-hospital-v2.png`): Jenny decide si se usa así, se corrige el tono del apósito (salió algo más cálido) o se prueba con GPT 2.6.
+- **Texto pequeño de la etiqueta:** en la foto real las líneas en francés y español están cortadas. El prompt asume «Pansement de Matrice Collagène à l'Argent» y «Apósito Matriz de Colágeno con Plata»: confirmarlo con la caja.
+- **Permiso para publicar** fotos hechas con IA a partir de las fotos y la marca de Covalon (va con el punto de las fotos y el logo de Covalon, arriba).
+- **Dónde se usan:** Instagram, el catálogo de la web o ambos.
 
 ## Para el comité (enviado el 19 nov)
 
@@ -79,6 +92,7 @@ Se envió el 19 nov con la planilla en Excel. Los puntos 1 a 9 están en la plan
 
 ## Ecosistema del grupo (Ethical Shields Group)
 
+- **Registro de cambios (7 dic):** confirmar con Jenny si lo del 4 dic (salida de Shopify, venta futura desde la tienda de GESPRO, precios de Covalon y Platsul en la web de CTH) afecta a Ethical Shields AI o a Medical Shields; si es así, anotarlo en el Registro de cambios del plan común.
 - **Plan común:** actualizarlo con los cambios del 16 al 19 nov (nombre, logo, regla del encabezado y del pie, líneas de las marcas, hosting) en una sesión aparte. Mientras tanto, la fuente es `cumbre-web/docs/DECISIONES-VIGENTES.md`.
 - **Encabezado y pie del grupo:** visibles siempre (cerrado el 20 nov), con las medidas de la Cumbre (`assets/grupo.js` y `assets/grupo.css`). Si la Cumbre cambia las marcas, sus textos, el logo del grupo o las medidas, copiar el cambio aquí.
 - **Aplicar al migrar CTH a Cloudflare Pages:** la sección «Un solo ecosistema», los puentes y el bloque del grupo en Corporativo, en los espacios reservados (`data-grupo`). Logo completo del grupo en `assets/grupo/`.
@@ -118,5 +132,5 @@ Se envió el 19 nov con la planilla en Excel. Los puntos 1 a 9 están en la plan
 - **Shopify, revisión del 24 nov:** apps instaladas: solo Messaging, de Shopify (sin riesgo). Canal Google & YouTube conectado con la cuenta personal de la administradora anterior y sin acceso: no se toca hasta la migración (se desconecta entonces, porque CTH deja de vender por Shopify). Canal Facebook & Instagram: activo desde jul 2023, con el píxel de Meta conectado; la app pide permisos nuevos sobre datos de clientes y pedidos, que no se aceptaron. Falta ver en Meta Business Suite quién administra la página de CTH, el píxel y el catálogo (espera a que Jenny inicie sesión en Meta). Falta también el aviso «Acción necesaria» de Shop, y borrar los teléfonos que Genesis ya no use en las notificaciones a empleados. La verificación en dos pasos de la cuenta tiene un cambio pendiente que Jenny maneja fuera de este repositorio.
 - **Desborde a 320 px:** en el inicio y en Unidad la página se sale 4 px a lo ancho en teléfonos muy angostos (320 px). No viene del grupo; ya estaba. Revisar si Jenny lo pide.
 - **Envío del formulario de Corporativo:** pendiente. Hoy no envía nada. Se define al migrar, junto con la evaluación de seguridad. (El de pacientes no necesita servidor: abre WhatsApp o el correo.)
-- **Una dirección por producto para el SEO:** hoy la ficha es `producto.html?p=<id>`. Al migrar, generar una página estática por producto, con su propia dirección y su título (D1). Los 13 productos del 4 dic se cruzan entonces con las direcciones de Shopify del inventario SEO.
+- **Una dirección por producto para el SEO:** hoy la ficha es `producto.html?p=<id>`. Al migrar, generar una página estática por producto, con su propia dirección y su título (D1). Los 74 productos del catálogo (18 subfamilias) se cruzan entonces con las direcciones de Shopify del inventario SEO.
 - En el teléfono, el detalle de una especialidad en Unidad se abre debajo de todos los botones, no debajo del tocado (como antes). Mejorarlo si Jenny lo pide.

@@ -1,0 +1,26 @@
+# trabajo/ — Fotos de producto con IA (desde el 7 dic 2026)
+
+Material de trabajo para las fotos de los productos que vende CTH (por ahora, Covalon). No es parte de la web: ninguna página enlaza aquí. El repositorio es público, así que aquí no van datos internos.
+
+## Qué hay
+
+| Ruta | Qué es |
+|---|---|
+| `marcas/covalon.json` | Perfil de marca de Covalon: colores, tono, palabras prohibidas, estilo visual, lo que se evita y las decisiones de Jenny. Se lee y se aplica en cada foto de Covalon. |
+| `2026-12-07-producto-colactive-plus-ag/` | ColActive PLUS Ag: foto real (`referencia-original.png`), prompts de cada versión con su revisión (`prompts.md`) y los resultados. |
+
+Cada pieza nueva va en su propia carpeta `AAAA-MM-DD-producto-<nombre>/` con la foto real, `prompts.md` y los resultados.
+
+## Cómo se trabaja
+
+- **Herramienta:** plugin Creative Architect de Claude Code. **Proveedor:** Magnific (cuenta de Jenny), conectado en Claude Code.
+- **Siempre con la foto real como referencia.** Nunca se genera el producto solo desde texto: el modelo inventa la etiqueta.
+- **Costo antes de gastar:** Jenny quiere saber el costo de cada generación antes de aprobarla. Referencia (7 dic): Google Nano Banana 2.1 a 2k, 65 créditos por imagen; GPT 2.6, 135 (mejor con texto y manos).
+- **Revisión contra la foto real** antes de entregar: azul y blanco de la caja, todo el texto de la etiqueta letra por letra (incluidas las líneas pequeñas), proporciones, sombras de una sola luz, manos sin defectos.
+- Si algo falla, se cambia la línea del prompt que falló; no se repite igual.
+
+## Historial
+
+- **7 dic 2026 · ColActive PLUS Ag**
+  - v1 (`colactive-bodegon-editorial-v1.png`): bodegón editorial con travertino y lino. **Descartada por Jenny:** parecía un producto de baño. Además, las líneas pequeñas en francés y español salieron con palabras inventadas.
+  - v2 (`colactive-hospital-v2.png`): ambiente hospitalario amable, mesa médica de acero, manos con guantes mostrando el apósito, fondo clínico desenfocado. Etiqueta completa y bien escrita. Detalle: el apósito sale algo más cálido que en la foto real.

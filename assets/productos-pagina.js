@@ -136,6 +136,20 @@
   var partes = [RAIZ, { t: marca.nombre, href: url(marca.id) }].concat(una ? [{ t: fam.nombre }] : [{ t: fam.nombre, href: url(marca.id, fam.id) }, { t: sub.nombre }]);
   var volver = una ? { t: marca.nombre, href: url(marca.id) } : { t: fam.nombre, href: url(marca.id, fam.id) };
   var desc = sub.descripcion ? esc(sub.descripcion) : '[Descripción según la ficha del fabricante]';
+  // «Ver más» (Jenny, 7 dic): se ve la primera oración; el resto se abre con el botón. Los avisos
+  // («No se usa…», «Medicamento:…») se ven siempre.
+  var descHtml = '<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #514C4C;">' + desc + '</p>';
+  if (sub.descripcion) {
+    var oraciones = sub.descripcion.match(/[^.]+(?:\.(?=\s|$)|$)/g).map(function (o) { return o.trim(); }).filter(Boolean);
+    var avisos = oraciones.filter(function (o) { return /^(No se usa|Medicamento:)/.test(o); });
+    var resto = oraciones.slice(1).filter(function (o) { return avisos.indexOf(o) < 0; });
+    if (resto.length) {
+      descHtml = '<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #514C4C;">' + esc(oraciones[0]) +
+        ' <span class="desc-mas" hidden>' + esc(resto.join(' ')) + '</span>' +
+        ' <button type="button" class="ver-mas" aria-expanded="false" style="border: 0; background: none; padding: 0; font: inherit; font-weight: 700; color: #167E89; text-decoration: underline; cursor: pointer;">Ver más</button></p>' +
+        (avisos.length ? '<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #514C4C;">' + esc(avisos.join(' ')) + '</p>' : '');
+    }
+  }
   var btn = 'display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 0 20px; border-radius: 999px; font-weight: 700; font-size: 16px; text-decoration: none; box-sizing: border-box; font-family: Roboto, Arial, sans-serif; cursor: pointer;';
   var btnCant = 'width: 42px; height: 42px; border-radius: 999px; border: 1px solid #C9D9DE; background: #FFFFFF; color: #013451; font-size: 21px; font-family: Roboto, Arial, sans-serif; cursor: pointer; display: flex; align-items: center; justify-content: center;';
   var icoChat = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.5 7.4L3 20.5l1.6-5.3A8.4 8.4 0 1 1 21 11.5z"></path></svg>';
@@ -165,7 +179,7 @@
     var nombre = grupo + ' · ' + p.nombre;
     return '<div style="display: flex; flex-wrap: wrap; gap: 18px 32px; padding-top: 16px;">' +
         '<div style="flex: 1 1 280px; min-width: 0; display: flex; flex-direction: column; gap: 10px;">' +
-          '<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #514C4C;">' + desc + '</p>' +
+          descHtml +
           '<p style="margin: 0; font-size: 15px; color: #013451;"><strong>Presentación:</strong> ' + esc(p.nombre) + ', por unidad</p>' +
           '<p style="margin: 0; font-size: 22px; font-weight: 700; color: #013451;">' + (p.precio != null ? usd(p.precio) + ' <span style="font-size: 15px; font-weight: 400; color: #514C4C;">por unidad</span>' : 'Consultar precio') + '</p>' +
           '<p style="margin: 0; font-size: 13px; color: #514C4C;">Código ' + esc(p.codigo) + '</p>' +
@@ -208,6 +222,12 @@
       var d = it.querySelector('.prod-det'); d.innerHTML = detalle(p); d.hidden = false;
       it.setAttribute('data-n', '1');
       if (it.scrollIntoView) it.scrollIntoView({ block: 'nearest' });
+      return;
+    }
+    var vm = t.closest('.ver-mas');
+    if (vm) {
+      var mas = it.querySelector('.desc-mas'), ab = mas.hidden;
+      mas.hidden = !ab; vm.textContent = ab ? 'Ver menos' : 'Ver más'; vm.setAttribute('aria-expanded', ab ? 'true' : 'false');
       return;
     }
     var n = parseInt(it.getAttribute('data-n'), 10) || 1;

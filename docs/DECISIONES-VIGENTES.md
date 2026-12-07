@@ -4,7 +4,7 @@ Solo se agregan decisiones. Si una cambia, se marca la anterior como superada co
 
 ## Enfoque (30 oct 2026)
 
-- Tres frentes: pacientes (B2C), instituciones (aseguradoras, hospitales, clínicas, cirujanos y empresas) y productos con asesoría, sin precios.
+- Tres frentes: pacientes (B2C), instituciones (aseguradoras, hospitales, clínicas, cirujanos y empresas) y productos con asesoría, ~~sin precios~~ (reemplazado el 4 dic para los productos: ver «Carrito con precios y pedido por WhatsApp»).
 - Tres pilares para pacientes: **tratamos** heridas, **prevenimos** complicaciones (antes y después de una cirugía, pacientes en cama, personas con diabetes) y **cuidamos la piel** (área nueva, Próximamente).
 - Lema: «Cuidamos tu piel, curamos tu herida».
 - CTH es **organizador** de la Cumbre Internacional para el Cuidado Avanzado de Heridas y Piel (no patrocinador).
@@ -166,7 +166,7 @@ Decisiones cerradas. No se vuelven a preguntar.
 ## Shopify (24 nov 2026, Jenny)
 
 - **Se conserva la cuenta y la tienda de Shopify de CTH** (no se migra a otra tienda ni a otra cuenta), por el historial, los pagos y el SEO. El detalle de seguridad de la cuenta no va en este repositorio (es público).
-- **Al publicar la web nueva, CTH deja de vender en línea por Shopify.** Todas las compras se atienden por WhatsApp, como ya prevé la web (sin precios ni venta en línea, 11 nov). Respuesta del equipo de CTH a la pregunta de Jenny. Las direcciones de productos y colecciones se tratan según `docs/MIGRACION-CTH.md`.
+- **Al publicar la web nueva, CTH deja de vender en línea por Shopify.** Todas las compras se atienden por WhatsApp, como ya prevé la web (desde el 4 dic, con precio y pedido por WhatsApp; la web no cobra). Respuesta del equipo de CTH a la pregunta de Jenny. Las direcciones de productos y colecciones se tratan según `docs/MIGRACION-CTH.md`.
 - **No se usa WordPress** (se reconfirma la decisión del 30 oct ante la consulta del equipo).
 
 ## Carrito con precios y pedido por WhatsApp (4 dic 2026, Jenny)
@@ -195,3 +195,18 @@ Reemplaza, solo para los productos, «la web no vende ni muestra precios» (11 n
 - **Botones del producto:** «Agregar al pedido», «Consultar disponibilidad» y «Consulta con un especialista».
 - **Fotos:** las de las listas de CTH, una por subfamilia, y el logo de Covalon en la tarjeta de la marca.
 - `producto.html` (ficha del 19 nov) ya no se usa: lleva al catálogo. Se retira al migrar.
+
+## Fotos de producto con IA (7 dic 2026, Jenny)
+
+- **Dónde:** carpeta `trabajo/` de este repositorio (perfil de marca, foto real, prompts y resultados). No es parte de la web.
+- **Proveedor:** Magnific, con la foto real del producto siempre como referencia. Antes de cada generación se le dice a Jenny el costo y ella aprueba.
+- **Estilo para Covalon:** ambiente hospitalario amable y luminoso (mesa médica de acero, muebles médicos desenfocados, luz de día cálida), con manos con guantes de examen mostrando el producto y sin caras. La caja y el apósito son lo principal. Reemplaza el bodegón de piedra y lino del mismo día, que parecía un producto de baño.
+- **Se evita:** heridas, sangre, piel lastimada, pacientes, caras, jeringas o bisturís en foco, quirófano oscuro, fondo blanco plano y ambientes de baño o spa.
+- **La etiqueta se revisa letra por letra** contra la foto real antes de usar una imagen.
+
+## Descripciones de productos y «Ver más» (7 dic 2026, Jenny)
+
+- **Cada subfamilia lleva la descripción del fabricante:** qué es, qué hace y para qué heridas está indicado, tal como lo declara Covalon o Platsul, traducido sin agregar nada. No se publican cifras de laboratorio (por ejemplo «elimina el 99,99 %»).
+- **Reglas de lenguaje del sitio también en estas descripciones:** «úlceras vasculares» (también donde el fabricante dice «venosas» o «varicosas») y «úlceras por presión» (en lugar de «escaras»).
+- **Platsul se publica con precio y pedido:** tiene permiso sanitario en Venezuela y se puede comercializar (Jenny). Sus descripciones terminan con «Medicamento: úsalo según la indicación de tu médico» (por confirmar, ver `PENDIENTES.md`).
+- **«Ver más»:** al abrir un producto se ve la primera oración de la descripción; el resto se abre con «Ver más». Las contraindicaciones y avisos («No se usa…», «Medicamento:…») se ven siempre. Así el precio queda en la primera pantalla del teléfono.
