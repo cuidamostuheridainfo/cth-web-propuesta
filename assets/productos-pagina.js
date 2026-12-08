@@ -89,12 +89,16 @@
   }
   // Foto de la subfamilia y, si hay más (campo fotos), miniaturas que la cambian (8 dic).
   function galeria(s, alt) {
-    var lista = [s.foto].concat(s.fotos || []).filter(Boolean);
+    // 2.ª foto: la de la presentación (8 dic). Cambia al abrir un producto que tenga foto.
+    var conFoto = s.productos.filter(function (x) { return x.foto; });
+    var pres = conFoto.filter(function (x) { return x.codigo === s.fotoPresentacion; })[0] || conFoto[0];
+    var lista = [s.foto].concat(pres ? [pres.foto] : [], s.fotos || []).filter(Boolean);
+    var iPres = pres ? 1 : -1;
     if (lista.length < 2) return '<div style="flex: 0 0 140px; max-width: 140px;">' + foto(s.foto, alt, 140) + '</div>';
     return '<div class="galeria" style="flex: 0 0 200px; max-width: 200px; display: flex; flex-direction: column; gap: 10px;">' +
       '<div class="galeria-principal">' + foto(lista[0], alt, 200, '', true) + '</div>' +
       '<div style="display: flex; gap: 8px;">' + lista.map(function (src, i) {
-        return '<button type="button" class="galeria-mini" data-src="' + esc(src) + '" aria-label="Ver foto ' + (i + 1) + ' de ' + lista.length + '" aria-pressed="' + (i ? 'false' : 'true') + '" style="flex: 1 1 0; height: 56px; padding: 0; border-radius: 10px; border: 2px solid ' + (i ? '#C9D9DE' : '#167E89') + '; background: #F4F8F9; overflow: hidden; cursor: pointer;">' +
+        return '<button type="button" class="galeria-mini' + (i === iPres ? ' galeria-pres' : '') + '" data-src="' + esc(src) + '" aria-label="Ver foto ' + (i + 1) + ' de ' + lista.length + '" aria-pressed="' + (i ? 'false' : 'true') + '" style="flex: 1 1 0; height: 56px; padding: 0; border-radius: 10px; border: 2px solid ' + (i ? '#C9D9DE' : '#167E89') + '; background: #F4F8F9; overflow: hidden; cursor: pointer;">' +
           '<img src="' + esc(src) + '" alt="" loading="lazy" style="width: 100%; height: 100%; object-fit: ' + (/-ambiente\./i.test(src) ? 'cover' : 'contain') + '; display: block;"></button>';
       }).join('') + '</div></div>';
   }
@@ -258,15 +262,25 @@
     var d = it.querySelector('.prod-det'); d.hidden = true; d.innerHTML = '';
   }
   var gal = cat.querySelector('.galeria');
-  if (gal) gal.addEventListener('click', function (e) {
-    var b = e.target.closest ? e.target.closest('.galeria-mini') : null;
-    if (!b) return;
+  function verFoto(b) {
     gal.querySelector('.galeria-principal').innerHTML = foto(b.getAttribute('data-src'), grupo, 200, '', true);
     gal.querySelectorAll('.galeria-mini').forEach(function (x) {
       var on = x === b;
       x.setAttribute('aria-pressed', on ? 'true' : 'false');
       x.style.borderColor = on ? '#167E89' : '#C9D9DE';
     });
+  }
+  // Al abrir un producto con foto propia, la 2.ª miniatura pasa a ser la de su presentación y se muestra.
+  function fotoDePresentacion(p) {
+    var b = gal && p.foto ? gal.querySelector('.galeria-pres') : null;
+    if (!b) return;
+    b.setAttribute('data-src', p.foto);
+    b.querySelector('img').src = p.foto;
+    verFoto(b);
+  }
+  if (gal) gal.addEventListener('click', function (e) {
+    var b = e.target.closest ? e.target.closest('.galeria-mini') : null;
+    if (b) verFoto(b);
   });
   var lista = document.getElementById('lista-productos');
   lista.addEventListener('click', function (e) {
@@ -283,6 +297,7 @@
       it.querySelector('.prod-abrir').setAttribute('aria-expanded', 'true');
       it.querySelector('.prod-cta').textContent = 'Cerrar ▴';
       var d = it.querySelector('.prod-det'); d.innerHTML = detalle(p); d.hidden = false;
+      fotoDePresentacion(p);
       it.setAttribute('data-n', '1');
       if (it.scrollIntoView) it.scrollIntoView({ block: 'nearest' });
       return;
