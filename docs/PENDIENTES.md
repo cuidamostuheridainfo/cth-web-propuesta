@@ -31,6 +31,14 @@
   - **Inventario SEO:** decidir D4 y D6 con las visitas reales.
   - Datos generales (16 meses): 2.710 clics, 296.000 impresiones, posición media 12,2.
 
+## Shorts de YouTube en «Aprende» (8 dic)
+
+- **Lista de reproducción «Web»:** que Social Media la cree en el canal de CTH y pase su enlace; se pone su ID en `LISTA_WEB` de `.github/workflows/shorts-youtube.yml`. Mientras tanto salen todos los Shorts menos `jratgTBm6Ls` (portada con una úlcera avanzada).
+- **Primera corrida de la tarea en GitHub:** después del commit, lanzarla a mano (Actions › «Shorts de YouTube» › Run workflow) y comprobar que termina bien y que GitHub Pages publica cuando la tarea hace un commit. Si la organización no deja escribir a las tareas: Settings › Actions › General › Workflow permissions › «Read and write».
+- **Los títulos vienen de YouTube tal cual** (con emojis y, a veces, «lesiones por presión»). Si se quieren con las reglas de lenguaje del sitio, se corrigen en YouTube.
+- **El canal no publica desde el 27 sep.** La sección se mantiene al día solo si Social Media sigue subiendo los Shorts.
+- **Al migrar a Cloudflare:** cambiar la tarea por una función que lea la lista, sin commits, y permitir `i.ytimg.com` en la CSP.
+
 ## Mejoras del análisis de la web de 2027 (7 dic)
 
 Del artículo de Graticle («Way too early 2027 web design predictions»; agencia de diseño, predicciones sin datos).
@@ -145,7 +153,7 @@ Se envió el 19 nov con la planilla en Excel. Los puntos 1 a 9 están en la plan
 - **Casos reales (7 dic):** la Dra. Milagros los está editando, más cortos y sin datos clínicos innecesarios. El caso de la portada será el de una paciente del terremoto de La Guaira.
 - **Video de inicio (Jenny, 19 nov):** reemplaza al video actual de la Unidad. Debe mostrar las dos sedes (San Bernardino y Altamira) y la unidad móvil. En los textos de la web se sigue diciendo «atención domiciliaria» (decisión del 30 oct). Necesita la autorización de las personas que aparecen.
 - **Videos de casos clínicos reales (Jenny, 19 nov):** pueden ser varios, para «Historias reales». Cada caso necesita título y resumen validados por la Dra. Milagros Jaimes, el consentimiento escrito del paciente y aviso antes de mostrar imágenes sensibles. Con varios videos, la sección cambia de diseño (hoy tiene un caso y un testimonio).
-- **Aprende con videos de Instagram (Jenny, 19 nov):** la sección «Aprende sobre el cuidado de heridas» usará videos ya publicados en Instagram. Falta la lista de videos (enlaces) y un título para cada uno; decidir si reemplazan o se suman a los artículos del blog actual (cuyas rutas se conservan por SEO) y si los videos se incrustan desde Instagram o se suben a la web.
+- ~~**Aprende con videos de Instagram (Jenny, 19 nov):** la sección «Aprende sobre el cuidado de heridas» usará videos ya publicados en Instagram. Falta la lista de videos (enlaces) y un título para cada uno; decidir si reemplazan o se suman a los artículos del blog actual (cuyas rutas se conservan por SEO) y si los videos se incrustan desde Instagram o se suben a la web.~~ **Reemplazado el 8 dic:** los videos de «Aprende» son los Shorts de YouTube y se actualizan solos (ver «Shorts de YouTube en Aprende»). Sigue abierto: los artículos del blog quedan debajo y sus rutas se conservan.
 - Archivo fuente del diseño aprobado (Figma, Canva u otro) o manual de marca, para confirmar colores y tipografía.
 - Logo en SVG, en color y en blanco.
 - Si OH Laboratorio se presenta como aliado (hoy solo aparece en la dirección de Altamira, como referencia).

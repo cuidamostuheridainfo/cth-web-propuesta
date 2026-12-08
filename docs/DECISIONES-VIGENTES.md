@@ -211,6 +211,13 @@ Reemplaza, solo para los productos, «la web no vende ni muestra precios» (11 n
 - **Platsul se publica con precio y pedido:** tiene permiso sanitario en Venezuela y se puede comercializar (Jenny). Sus descripciones terminan con «Medicamento: úsalo según la indicación de tu médico» (por confirmar, ver `PENDIENTES.md`).
 - **«Ver más»:** al abrir un producto se ve la primera oración de la descripción; el resto se abre con «Ver más». Las contraindicaciones y avisos («No se usa…», «Medicamento:…») se ven siempre. Así el precio queda en la primera pantalla del teléfono.
 
+## Shorts de YouTube en «Aprende» (8 dic 2026, Jenny)
+
+- **Los videos de «Aprende» son los Shorts del canal de YouTube de CTH** (@Cuidamostuherida). Reemplaza la idea del 19 nov de usar videos de Instagram. Social Media sube a YouTube los Shorts que publica en Instagram.
+- **Se actualiza solo, sin trabajo manual:** al publicar un Short, aparece en la web. En la propuesta lo hace una tarea programada de GitHub cada hora (única excepción a «Jenny decide los commits», solo para `assets/shorts.js`); en el sitio final, una función de Cloudflare Pages que lee la misma lista. YouTube publica la lista sin clave: no hay nada que renovar.
+- **Solo los Shorts de la lista de reproducción «Web» del canal,** que arma Social Media; así deciden qué va a la web sin tocar el código. Mientras esa lista no exista, se muestran todos los Shorts del canal menos los que tengan imágenes sensibles en la portada (hoy, uno: una úlcera avanzada).
+- **Cómo se ven:** «Videos cortos» arriba de los artículos, tarjetas verticales con la portada y el título de YouTube, en una fila que se desliza; seis a la vista en computadora. Cada tarjeta abre el Short en YouTube en otra pestaña: la página no carga el reproductor (mismo criterio de la Cumbre). Los artículos se mantienen debajo.
+
 ## Video, SEO y Search Console (7 dic 2026, tarde, Jenny)
 
 - **Video del inicio en pausa:** no se reproduce solo; arranca cuando la persona toca «Ver el video» y no se descarga antes. Sigue arrancando sin sonido, con «Activar sonido» (30 oct). Cuando llegue el video nuevo (dos sedes y unidad móvil), aplica igual.

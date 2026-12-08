@@ -1,0 +1,43 @@
+# Actualiza los Shorts de YouTube de la sección Aprende (assets/shorts.js).
+# Corre cada hora y hace commit solo si la lista cambió. También se puede
+# lanzar a mano desde la pestaña Actions («Run workflow»).
+name: Shorts de YouTube
+
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: shorts-youtube
+  cancel-in-progress: false
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    env:
+      CANAL: UC2JZ2Y65wNYozIfnQ9vyWOQ
+      # ID de la lista de reproducción «Web» del canal. Mientras esté vacío se usan
+      # todos los Shorts del canal menos los de EXCLUIR.
+      LISTA_WEB: ""
+      # Shorts que no van en la web mientras no exista la lista «Web»
+      # (jratgTBm6Ls: la portada muestra una úlcera avanzada).
+      EXCLUIR: "jratgTBm6Ls"
+    steps:
+      - uses: actions/checkout@v4
+      - name: Leer la lista de YouTube
+        run: python3 .github/scripts/actualizar_shorts.py
+      - name: Guardar si cambió
+        run: |
+          if [ -z "$(git status --porcelain -- assets/shorts.js)" ]; then
+            echo "Sin cambios"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/shorts.js
+          git commit -m "Shorts de YouTube actualizados (automático)"
+          git push
