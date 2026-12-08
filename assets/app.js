@@ -97,9 +97,20 @@
   }
 
   function doctorCard(d) {
-    var card = node('div', 'flex: 1 1 260px; padding: 20px; border-radius: 14px; background: #FFFFFF; display: flex; gap: 16px; align-items: flex-start;');
-    card.appendChild(node('div', 'width: 64px; height: 64px; border-radius: 999px; background: #D4E7EE; display: flex; align-items: center; justify-content: center; font-size: 11px; color: #013451; flex: 0 0 auto;', d.foto ? null : '[Foto]'));
-    var info = node('div', 'flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 6px;');
+    var card = node('div', 'flex: 1 1 260px; min-width: 0; box-sizing: border-box; padding: 20px; border-radius: 14px; background: #FFFFFF; display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-start;');
+    var fotoBox = 'width: 84px; height: 112px; border-radius: 12px; background: #D4E7EE; flex: 0 0 auto;';
+    if (d.foto) {
+      var img = node('img', fotoBox + ' object-fit: cover; display: block;');
+      img.src = d.foto;
+      img.alt = 'Foto de ' + d.nombre;
+      img.width = 84;
+      img.height = 112;
+      img.loading = 'lazy';
+      card.appendChild(img);
+    } else {
+      card.appendChild(node('div', fotoBox + ' display: flex; align-items: center; justify-content: center; font-size: 11px; color: #013451;', '[Foto]'));
+    }
+    var info = node('div', 'flex: 1 1 170px; min-width: 0; display: flex; flex-direction: column; gap: 6px; overflow-wrap: break-word;');
     info.appendChild(node('h3', 'margin: 0; font-size: 18px; line-height: 1.3; font-weight: 700; color: #013451;', d.nombre));
     info.appendChild(node('span', 'font-size: 14px; font-weight: 700; color: #167E89;', d.especialidad));
     if (d.areas && d.areas.length) {
@@ -145,7 +156,7 @@
       var docs = (EQ.especialistas || []).filter(function (d) { return d.en && d.en.indexOf(id) !== -1; });
       var wrap = node('div', 'display: flex; flex-wrap: wrap; gap: 14px;');
       if (docs.length) docs.forEach(function (d) { wrap.appendChild(doctorCard(d)); });
-      else wrap.appendChild(doctorCard({ nombre: '[Nombre del especialista]', especialidad: sp.nombre, credenciales: '[Credenciales: universidad y número de colegiado]', horario: '[Días y horario de consulta · sede]' }));
+      else wrap.appendChild(doctorCard({ nombre: '[Nombre del especialista]', especialidad: sp.nombre, credenciales: '[Credenciales: universidad y número de colegiado]', horario: '[Días y horario de consulta]' }));
       panel.appendChild(wrap);
       var row = node('div', 'display: flex; flex-wrap: wrap; align-items: center; gap: 20px;');
       var cta = node('a', CTA_STYLE + ' background: #84B953;', 'Agenda tu consulta');

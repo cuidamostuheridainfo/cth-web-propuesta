@@ -18,7 +18,10 @@
   especialistas: cada persona una sola vez.
     - en: códigos de las especialidades donde aparece. «heridas» es la
       tarjeta «Cuidado de heridas».
+    - foto (opcional): retrato vertical 3:4 en assets/equipo/ (360 × 480 px).
+      Sin foto se ve el espacio «[Foto]».
     - credenciales y horario: entre corchetes mientras CTH no los envíe.
+      El horario no lleva sede: la sede se acuerda cuando la persona agenda (8 dic).
     - Lo que se publique aquí lo autoriza CTH. Las afirmaciones clínicas
       las valida la Dra. Milagros Jaimes.
 
@@ -60,6 +63,7 @@ window.CTH_EQUIPO = {
   especialistas: [
     {
       nombre: 'Dra. Milagros Jaimes',
+      foto: 'assets/equipo/jaimes.jpg',
       especialidad: 'Medicina física y rehabilitación (fisiatra) · Manejo avanzado de heridas',
       en: ['heridas', 'mg', 'mf'],
       areas: [
@@ -68,18 +72,20 @@ window.CTH_EQUIPO = {
         'Tratamiento de patologías osteomioarticulares y neurológicas.'
       ],
       credenciales: '[Universidad y número de colegiado]',
-      horario: '[Días y horario de consulta · sede]'
+      horario: 'Consulta: los lunes, de 8:00 a. m. a 5:00 p. m.'
     },
     {
       nombre: 'Dr. Pedro Hinojosa',
+      foto: 'assets/equipo/hinojosa.jpg',
       especialidad: 'Cirugía general',
       en: ['heridas', 'cg'],
       areas: ['Manejo avanzado de heridas crónicas y quirúrgicas.'],
       credenciales: '[Universidad y número de colegiado]',
-      horario: '[Días y horario de consulta · sede]'
+      horario: 'Consulta: los martes, de 8:00 a. m. a 12:00 p. m.'
     },
     {
       nombre: 'Dra. Risnel Cedeño',
+      foto: 'assets/equipo/cedeno.jpg',
       especialidad: 'Cirugía cardiovascular',
       en: ['heridas', 'cc'],
       areas: [
@@ -87,7 +93,7 @@ window.CTH_EQUIPO = {
         'Tratamiento de escleroterapia.'
       ],
       credenciales: '[Universidad y número de colegiado]',
-      horario: '[Días y horario de consulta · sede]'
+      horario: 'Consulta: los miércoles, de 8:00 a. m. a 5:00 p. m.'
     },
     {
       nombre: 'Dr. Jesús Lozada',
@@ -98,7 +104,7 @@ window.CTH_EQUIPO = {
         'Estética facial: toxina botulínica, ácido hialurónico y PRP (plasma rico en plaquetas).'
       ],
       credenciales: '[Universidad y número de colegiado]',
-      horario: '[Días y horario de consulta · sede]'
+      horario: '[Días y horario de consulta]'
     },
     {
       nombre: 'Dra. Marianela Rojas',
@@ -109,7 +115,7 @@ window.CTH_EQUIPO = {
         'Diagnóstico y manejo de enfermedades infecciosas y sistémicas.'
       ],
       credenciales: '[Universidad y número de colegiado]',
-      horario: '[Días y horario de consulta · sede]'
+      horario: '[Días y horario de consulta]'
     },
     {
       nombre: 'Dra. Julia Mendoza',
@@ -117,7 +123,7 @@ window.CTH_EQUIPO = {
       en: ['mi'],
       areas: ['Control y seguimiento de patologías crónicas y metabólicas.'],
       credenciales: '[Universidad y número de colegiado]',
-      horario: '[Días y horario de consulta · sede]'
+      horario: '[Días y horario de consulta]'
     },
     {
       nombre: 'Dra. Lenys Peña',
@@ -128,15 +134,16 @@ window.CTH_EQUIPO = {
         'Tratamiento de patologías osteomioarticulares y funcionales.'
       ],
       credenciales: '[Universidad y número de colegiado]',
-      horario: '[Días y horario de consulta · sede]'
+      horario: '[Días y horario de consulta]'
     },
     {
       nombre: 'Lic. Zerimar Fernández',
+      foto: 'assets/equipo/fernandez.jpg',
       especialidad: 'Nutrición clínica',
       en: ['nc'],
       areas: ['Consulta nutricional y planes de alimentación especializados.'],
       credenciales: '[Universidad y número de colegiado]',
-      horario: '[Días y horario de consulta · sede]'
+      horario: 'Consulta: los martes, de 1:00 p. m. a 5:00 p. m.'
     },
     {
       nombre: 'Dr. José Gregorio Barrio',
@@ -144,7 +151,7 @@ window.CTH_EQUIPO = {
       en: ['to'],
       areas: ['Lesiones del sistema musculoesquelético y ortopedia general.'],
       credenciales: '[Universidad y número de colegiado]',
-      horario: '[Días y horario de consulta · sede]'
+      horario: '[Días y horario de consulta]'
     }
   ]
 };

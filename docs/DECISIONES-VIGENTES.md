@@ -211,6 +211,11 @@ Reemplaza, solo para los productos, «la web no vende ni muestra precios» (11 n
 - **Platsul se publica con precio y pedido:** tiene permiso sanitario en Venezuela y se puede comercializar (Jenny). Sus descripciones terminan con «Medicamento: úsalo según la indicación de tu médico» (por confirmar, ver `PENDIENTES.md`).
 - **«Ver más»:** al abrir un producto se ve la primera oración de la descripción; el resto se abre con «Ver más». Las contraindicaciones y avisos («No se usa…», «Medicamento:…») se ven siempre. Así el precio queda en la primera pantalla del teléfono.
 
+## Fotos y horarios de los especialistas (8 dic 2026, Jenny)
+
+- **Fotos:** el retrato de cada especialista sale de la pieza que hizo CTH (recorte vertical 3:4, sin los textos), en `assets/equipo/`. En la tarjeta va en un recuadro vertical; en el teléfono, arriba del texto.
+- **Horario sin sede:** se publican el día y la hora de consulta de cada especialista; la sede no, porque se acuerda cuando la persona agenda.
+
 ## Shorts de YouTube en «Aprende» (8 dic 2026, Jenny)
 
 - **Los videos de «Aprende» son los Shorts del canal de YouTube de CTH** (@Cuidamostuherida). Reemplaza la idea del 19 nov de usar videos de Instagram. Social Media sube a YouTube los Shorts que publica en Instagram.

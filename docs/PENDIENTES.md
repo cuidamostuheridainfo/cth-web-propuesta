@@ -64,7 +64,7 @@ Del artículo de Graticle («Way too early 2027 web design predictions»; agenci
 
 Se envió el 19 nov con la planilla en Excel. Los puntos 1 a 9 están en la planilla (entre paréntesis, la fila) y se cierran cuando llegue la respuesta. El punto 10 no está en la planilla y sigue abierto.
 
-1. **Especialistas** (filas 34 a 36): universidad, número de colegiado, días y horario de consulta y sede de cada uno de los nueve; fotos; autorización para publicar sus nombres.
+1. **Especialistas** (filas 34 a 36): universidad, número de colegiado, días y horario de consulta y sede de cada uno de los nueve; fotos; autorización para publicar sus nombres. **8 dic:** llegaron las piezas de cuatro (Dra. Milagros Jaimes, Dr. Pedro Hinojosa, Dra. Risnel Cedeño y Lic. Zerimar Fernández): fotos y días y horarios cargados; la sede no se publica (se acuerda al agendar). El equipo está haciendo las piezas que faltan: Jenny confirma con la Dra. Milagros cuáles son y quiénes siguen en el equipo (Jenny habla de seis especialistas; la web tiene nueve). Las piezas traen servicios con otra redacción; se mantienen los textos del 11 nov salvo que Jenny diga lo contrario.
 2. **Dermatóloga** (fila 24): CTH sigue conversando con ella. Nombre y datos cuando se confirme.
 3. **Estética facial del Dr. Lozada** (fila 27) (toxina botulínica, ácido hialurónico y PRP): ¿se ofrece hoy o empieza con el área de piel? Hoy aparece como activa en Unidad y como «Lo que tendremos» en Cuidamos tu piel.
 4. **Láser** (filas 22 y 25): cómo y desde cuándo se usa en la prevención (antes y después de una cirugía); tratamientos y beneficios en cosmetología y antienvejecimiento.
