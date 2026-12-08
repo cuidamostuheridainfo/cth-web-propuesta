@@ -204,8 +204,8 @@
           '<div id="det-' + i + '" class="prod-det" hidden style="padding: 0 18px 18px; border-top: 1px solid #E3ECEF;"></div>' +
         '</div>';
       }).join('') +
-    '</div>' +
-    '<p style="margin: 0; font-size: 14px; line-height: 1.5; color: #514C4C;">Precios por unidad en dólares. Envías tu pedido por WhatsApp y te confirmamos la disponibilidad, el pago y la entrega.</p>';
+    '</div>';
+  // El aviso «Precios por unidad en dólares…» va una sola vez, fijo en productos.html, debajo del catálogo.
 
   var abierto = null;
   function detalle(p) {
