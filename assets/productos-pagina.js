@@ -158,20 +158,39 @@
   var descHtml = '<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #514C4C;">' + desc + '</p>';
   var pStyle = 'margin: 0; font-size: 15px; line-height: 1.6; color: #514C4C;';
   if (sub.descripcion && sub.descripcion.indexOf('\n') >= 0) {
-    // Descripción por párrafos (8 dic): la primera línea se ve; las demás se abren con «Ver más».
-    // Una línea que empieza con un rótulo corto y punto («Usos.») lleva el rótulo en negrita.
+    // Descripción por líneas (8 dic). La primera línea se ve; las demás se abren con «Ver más».
+    //   «# Título»       → subtítulo de sección
+    //   «* Rótulo. Texto» → punto de una lista (el rótulo en negrita)
+    //   «! Texto»        → aviso que se ve siempre (contraindicaciones)
+    //   «Rótulo. Texto»  → párrafo con el rótulo en negrita («Usos.»)
     var lineas = sub.descripcion.split('\n').map(function (l) { return l.trim(); }).filter(Boolean);
-    var parrafo = function (l) {
-      var m = l.match(/^([^.]{1,30})\.\s+(.*)$/);
-      return m && lineas.indexOf(l) > 0
-        ? '<p style="' + pStyle + '"><strong style="color: #013451;">' + esc(m[1]) + '.</strong> ' + esc(m[2]) + '</p>'
-        : '<p style="' + pStyle + '">' + esc(l) + '</p>';
+    var rotulo = function (l) {
+      var m = l.match(/^([^.]{1,40})\.\s+(.*)$/);
+      return m ? '<strong style="color: #013451;">' + esc(m[1]) + '.</strong> ' + esc(m[2]) : esc(l);
     };
-    descHtml = '<div style="display: flex; flex-direction: column; gap: 8px;">' + parrafo(lineas[0]) +
-      (lineas.length > 1
-        ? '<div class="desc-mas" hidden><div style="display: flex; flex-direction: column; gap: 8px;">' + lineas.slice(1).map(parrafo).join('') + '</div></div>' +
+    var bloques = function (ls) {
+      var h = '', lista = [];
+      var cierra = function () {
+        if (lista.length) h += '<ul style="' + pStyle + ' padding-left: 20px; display: flex; flex-direction: column; gap: 4px;">' + lista.join('') + '</ul>';
+        lista = [];
+      };
+      ls.forEach(function (l) {
+        if (/^\*\s+/.test(l)) { lista.push('<li>' + rotulo(l.replace(/^\*\s+/, '')) + '</li>'); return; }
+        cierra();
+        if (/^#\s+/.test(l)) h += '<p style="' + pStyle + ' margin-top: 6px; font-weight: 700; color: #013451;">' + esc(l.replace(/^#\s+/, '')) + '</p>';
+        else h += '<p style="' + pStyle + '">' + rotulo(l) + '</p>';
+      });
+      cierra();
+      return h;
+    };
+    var avisosL = lineas.filter(function (l) { return /^!\s+/.test(l); }).map(function (l) { return l.replace(/^!\s+/, ''); });
+    var cuerpo = lineas.filter(function (l) { return !/^!\s+/.test(l); });
+    descHtml = '<div style="display: flex; flex-direction: column; gap: 8px;">' + '<p style="' + pStyle + '">' + esc(cuerpo[0]) + '</p>' +
+      (cuerpo.length > 1
+        ? '<div class="desc-mas" hidden><div style="display: flex; flex-direction: column; gap: 8px;">' + bloques(cuerpo.slice(1)) + '</div></div>' +
           '<p style="' + pStyle + '"><button type="button" class="ver-mas" aria-expanded="false" style="border: 0; background: none; padding: 0; font: inherit; font-weight: 700; color: #167E89; text-decoration: underline; cursor: pointer;">Ver más</button></p>'
-        : '') + '</div>';
+        : '') +
+      (avisosL.length ? '<p style="' + pStyle + '">' + esc(avisosL.join(' ')) + '</p>' : '') + '</div>';
   } else if (sub.descripcion) {
     var oraciones = sub.descripcion.match(/[^.]+(?:\.(?=\s|$)|$)/g).map(function (o) { return o.trim(); }).filter(Boolean);
     var avisos = oraciones.filter(function (o) { return /^(No se usa|Medicamento:)/.test(o); });

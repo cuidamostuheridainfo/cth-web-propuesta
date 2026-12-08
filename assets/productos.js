@@ -195,12 +195,24 @@ window.CTH_CATALOGO = {
             nombre: 'Sin plata',
             // Nombre como en Shopify (Jenny, 8 dic).
             titulo: 'ColActive® PLUS',
-            subtitulo: 'Apósito de matriz de colágeno y alginato',
-            // Fotos (8 dic): la de ambiente hecha con IA (trabajo/2026-12-08-producto-colactive-plus/) y,
-            // como miniaturas, el apósito solo y el sobre de la ficha de Shopify de CTH.
-            foto: 'assets/productos/colactive-plus-sin-plata-ambiente.jpg',
-            fotos: ['assets/productos/colactive-plus-sin-plata-aposito.jpg', 'assets/productos/colactive-plus-sin-plata-sobre.jpg'],
-            descripcion: 'Apósito de colágeno con EDTA, alginato y carboximetilcelulosa (CMC), para heridas de espesor total y parcial. Absorbe hasta 20 veces su peso en agua y mantiene un ambiente húmedo en la herida. Indicado en úlceras por presión, diabéticas y vasculares (también las de origen mixto), zonas donantes y de injerto, abrasiones, heridas traumáticas que cierran por segunda intención, heridas quirúrgicas dehiscentes y quemaduras de primer y segundo grado. No se usa en quemaduras de tercer grado ni en personas con alergia al colágeno de pescado.',
+            subtitulo: 'Apósito de colágeno sin plata',
+            // Fotos (8 dic): principal, el apósito solo de la ficha de Shopify de CTH (pedido de Jenny);
+            // miniaturas, la de ambiente hecha con IA (trabajo/2026-12-08-producto-colactive-plus/) y el sobre.
+            foto: 'assets/productos/colactive-plus-sin-plata-aposito.jpg',
+            fotos: ['assets/productos/colactive-plus-sin-plata-ambiente.jpg', 'assets/productos/colactive-plus-sin-plata-sobre.jpg'],
+            // Texto de Jenny (8 dic), con las reglas de lenguaje del sitio. Formato por líneas: ver productos-pagina.js.
+            // El aviso «!» es la contraindicación del fabricante, que se conserva y se ve siempre.
+            descripcion: 'ColActive® PLUS es un apósito de colágeno de fácil aplicación que protege la herida y favorece la cicatrización de heridas crónicas o de difícil evolución. Su fórmula es sin plata. La versión ColActive® PLUS Ag incorpora cloruro de plata para aportar acción antimicrobiana.\n' +
+              '# Beneficios\n' +
+              '* Colágeno. Ayuda a crear condiciones favorables para la reparación del tejido.\n' +
+              '* EDTA. Ayuda a controlar la actividad de ciertas enzimas que pueden interferir con la cicatrización.\n' +
+              '* Alginato de sodio. Absorbe el líquido de la herida y forma un gel protector.\n' +
+              '* Carboximetilcelulosa (CMC). Ayuda a mantener la humedad adecuada en el lecho de la herida.\n' +
+              '# Indicaciones\n' +
+              'Se utiliza en heridas de espesor parcial o total, como úlceras por presión, úlceras vasculares y úlceras del pie diabético. También se emplea en zonas donantes e injertos de piel, abrasiones, heridas traumáticas que cicatrizan abiertas, heridas quirúrgicas que se han abierto y quemaduras de primer y segundo grado.\n' +
+              '# Aplicación\n' +
+              'El apósito puede recortarse al tamaño de la herida y colocarse sobre el lecho previamente limpio. Se retira con facilidad, sin adherirse a la herida.\n' +
+              '! No se usa en quemaduras de tercer grado ni en personas con alergia al colágeno de pescado.',
             productos: [
               { codigo: '5550220', nombre: '5 cm × 5 cm', precio: 14.89, existencia: 'disponible' },
               { codigo: '5550440', nombre: '10 cm × 10 cm', precio: 30.00, existencia: 'disponible' }
