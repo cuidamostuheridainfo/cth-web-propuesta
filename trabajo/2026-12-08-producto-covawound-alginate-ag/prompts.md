@@ -15,3 +15,10 @@ Realistic top-down close-up in a bright, friendly hospital treatment room. A pat
 - **Edición v2** (`covawound-alginate-ag-pierna-v2-edicion.png`), pedido de Jenny: quitar las dos manos de arriba y dejar las dos de abajo. Las manos salieron bien, pero la edición **dañó la etiqueta** («Siiver», «Parpement… aree», «Fiata»).
 - **Final** (`covawound-alginate-ag-pierna-final.png`): la edición v2 con la caja de la v1 superpuesta (las dos imágenes coinciden píxel a píxel en esa zona; borde difuminado de 10 px). Dos manos, etiqueta correcta. En la web: `assets/productos/covawound-alginate-con-plata-ambiente.jpg` (800 px).
 - **Lección:** al editar una imagen con texto, el modelo vuelve a dibujar las letras. Revisar siempre la etiqueta después de cada edición, no solo después de generar.
+
+## Versión sin plata (CovaWound Alginate), 8 dic
+
+- **Pedido de Jenny:** usar la misma foto de la pierna para la versión sin plata. Como la foto muestra la caja Ag y el apósito gris, se editó (65 créditos, aprobado): apósito blanco (#EFEADC, de la foto real) y, en la bandeja, el sobre de CovaWound Alginate de la ficha de Shopify (`referencia-sobre-sin-plata.png`).
+- **Base:** la edición con dos manos (`covawound-alginate-ag-pierna-v2-edicion.png`).
+- **Resultado** (`covawound-alginate-sin-plata-pierna-edicion.png`): dos manos, apósito blanco, sin herida. En el sobre: «CovaWound™ Alginate», «Alginate Dressing / Pansement d'Alginate / Apósito de Alginato», «15cm x 20cm», «REF 3001520», «STERILE R» y «covalon TECHNOLOGIES LTD.» correctos. La letra pequeña (lote, fecha, «Manufactured for…») salió con palabras inventadas.
+- **Final** (`covawound-alginate-sin-plata-pierna-final.png`): la letra pequeña inventada se difuminó para que no se lea; el resto del sobre queda nítido. En la web: `assets/productos/covawound-alginate-sin-plata-ambiente.jpg`.

@@ -112,11 +112,12 @@ window.CTH_CATALOGO = {
             // Nombre como en Shopify y texto de Jenny (8 dic), con las reglas de lenguaje del sitio.
             titulo: 'CovaWound™ Alginate',
             subtitulo: 'Apósito de alginato de calcio sin plata',
-            // Fotos de la ficha de Shopify de CTH (8 dic): 1.ª fija, el sobre con el apósito; 2.ª, la de la
-            // presentación (lámina o cuerda); 3.ª, el detalle de las fibras. Shopify no tiene una foto por medida.
-            foto: 'assets/productos/covawound-alginate-sin-plata-sobre.jpg',
+            // Fotos (8 dic): 1.ª fija, la de ambiente hecha con IA (misma escena que la versión Ag, con el apósito
+            // blanco y el sobre sin plata; trabajo/2026-12-08-producto-covawound-alginate-ag/); 2.ª, la de la
+            // presentación (lámina o cuerda, de Shopify); 3.ª, el sobre con el apósito (Shopify).
+            foto: 'assets/productos/covawound-alginate-sin-plata-ambiente.jpg',
             fotoPresentacion: '3001010',
-            fotos: ['assets/productos/covawound-alginate-sin-plata-detalle.jpg'],
+            fotos: ['assets/productos/covawound-alginate-sin-plata-sobre.jpg'],
             descripcion: 'Apósito de alginato de calcio sin plata para heridas con exudado moderado a abundante.\n' +
               'CovaWound™ Alginate absorbe el líquido que libera la herida. Al entrar en contacto con ese líquido, las fibras de alginato de calcio forman un gel suave que cubre y protege el lecho de la herida. Así, el apósito ayuda a manejar el exceso de líquido y a conservar la humedad que favorece la cicatrización.\n' +
               '# Beneficios\n' +
