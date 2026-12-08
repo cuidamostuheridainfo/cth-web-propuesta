@@ -141,7 +141,7 @@
     document.title = fam.nombre + ' · Productos · CTH · Propuesta para revisión';
     cat.innerHTML = cabecera([RAIZ, { t: marca.nombre, href: url(marca.id) }, { t: fam.nombre }], fam.nombre, 'Elige el tipo de producto.', { t: marca.nombre, href: url(marca.id) }) +
       rejilla(fam.subfamilias.map(function (s) {
-        return tarjeta(url(marca.id, fam.id, s.id), s.foto, s.nombre, plural(s.productos.length, 'producto', 'productos'), precioDesde(s));
+        return tarjeta(url(marca.id, fam.id, s.id), s.fotoTarjeta || s.foto, s.nombre, plural(s.productos.length, 'producto', 'productos'), precioDesde(s));
       }).join(''));
     return;
   }

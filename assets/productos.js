@@ -7,7 +7,8 @@
    Una foto de ambiente (producto en escena, no recortado) se nombra «…-ambiente.jpg»: llena todo el recuadro
    en lugar de verse pequeña al centro (8 dic).
    Opcionales en la subfamilia (8 dic): titulo y subtitulo (reemplazan «Familia Subfamilia» en la página del
-   producto y en el pedido) y fotos (fotos adicionales, se ven como miniaturas debajo de la principal).
+   producto y en el pedido), fotos (fotos adicionales, se ven como miniaturas debajo de la principal) y
+   fotoTarjeta (otra foto para la tarjeta de la subfamilia en la página de la familia).
    Precio público final por unidad, en USD, redondeado a dos decimales. Venta por unidad, no por caja.
    La existencia se guarda pero NO se muestra (Jenny, 4 dic): todos los productos se pueden pedir y CTH confirma la
    disponibilidad por WhatsApp. Al llegar una lista nueva, se actualizan aquí el precio y la existencia por código.
@@ -199,6 +200,8 @@ window.CTH_CATALOGO = {
             // Fotos (8 dic): principal, el apósito solo de la ficha de Shopify de CTH (pedido de Jenny);
             // miniaturas, la de ambiente hecha con IA (trabajo/2026-12-08-producto-colactive-plus/) y el sobre.
             foto: 'assets/productos/colactive-plus-sin-plata-aposito.jpg',
+            // En la tarjeta de la familia (ColActive® PLUS) va la foto de ambiente, como la de plata (Jenny, 8 dic).
+            fotoTarjeta: 'assets/productos/colactive-plus-sin-plata-ambiente.jpg',
             fotos: ['assets/productos/colactive-plus-sin-plata-ambiente.jpg', 'assets/productos/colactive-plus-sin-plata-sobre.jpg'],
             // Texto de Jenny (8 dic), con las reglas de lenguaje del sitio. Formato por líneas: ver productos-pagina.js.
             // El aviso «!» es la contraindicación del fabricante, que se conserva y se ve siempre.
