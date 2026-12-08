@@ -203,7 +203,7 @@ Reemplaza, solo para los productos, «la web no vende ni muestra precios» (11 n
 - **Estilo para Covalon:** ambiente hospitalario amable y luminoso (mesa médica de acero, muebles médicos desenfocados, luz de día cálida), con manos con guantes de examen mostrando el producto y sin caras. La caja y el apósito son lo principal. Reemplaza el bodegón de piedra y lino del mismo día, que parecía un producto de baño.
 - **Se evita:** heridas, sangre, piel lastimada, pacientes, caras, jeringas o bisturís en foco, quirófano oscuro, fondo blanco plano y ambientes de baño o spa.
 - **La etiqueta se revisa letra por letra** contra la foto real antes de usar una imagen.
-- **8 dic (Jenny):** la v2 de ColActive® PLUS con plata reemplaza en el catálogo la foto de la lista (subfamilia y familia). Las fotos del catálogo llevan las esquinas redondeadas (12 px).
+- **8 dic (Jenny):** la v2 de ColActive® PLUS con plata reemplaza en el catálogo la foto de la lista (subfamilia y familia). Las fotos del catálogo llevan las esquinas redondeadas (12 px). Las fotos de ambiente (producto en escena) se nombran «…-ambiente.jpg» y llenan todo el recuadro, para que se vean la caja y el apósito.
 
 ## Descripciones de productos y «Ver más» (7 dic 2026, Jenny)
 

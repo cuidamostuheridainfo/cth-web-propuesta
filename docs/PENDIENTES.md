@@ -54,7 +54,7 @@ Del artículo de Graticle («Way too early 2027 web design predictions»; agenci
 
 ## Fotos de producto con IA (7 dic)
 
-- ~~**ColActive PLUS Ag v2**: Jenny decide si se usa así.~~ **8 dic:** se usa así en el catálogo, como foto de ColActive® PLUS con plata y de la familia ColActive® PLUS (`assets/productos/colactive-plus-con-plata-ia.jpg`, 800 px, con las esquinas redondeadas).
+- ~~**ColActive PLUS Ag v2**: Jenny decide si se usa así.~~ **8 dic:** se usa así en el catálogo, como foto de ColActive® PLUS con plata y de la familia ColActive® PLUS (`assets/productos/colactive-plus-con-plata-ambiente.jpg`, 800 px, recortada alrededor de la caja y el apósito; llena el recuadro).
 - **Texto pequeño de la etiqueta:** en la foto real las líneas en francés y español están cortadas. El prompt asume «Pansement de Matrice Collagène à l'Argent» y «Apósito Matriz de Colágeno con Plata»: confirmarlo con la caja.
 - **Permiso para publicar** fotos hechas con IA a partir de las fotos y la marca de Covalon (va con el punto de las fotos y el logo de Covalon, arriba).
 - **La carpeta `trabajo/` está en el repositorio público** desde `a58d58a` (7 dic), sin enlace desde ninguna página. Jenny la deja así; si cambia de idea, se saca del repositorio (queda en el historial).

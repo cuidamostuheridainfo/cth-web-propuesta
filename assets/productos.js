@@ -4,6 +4,8 @@
    Fuente: las listas de CTH del 4 dic 2026 («PRECIOS_PLATSUL_CTH» y «PRECIOS_VENTAS_CTH»): 74 productos.
    7 dic 2026: lista de Covalon con los 22 precios que faltaban; el resto, sin cambios. Ya no queda ningún «Consultar precio».
    Cada subfamilia es un título de la lista (por ejemplo «CovaWound Hydrocolloid Con borde»), y su foto es la de la lista.
+   Una foto de ambiente (producto en escena, no recortado) se nombra «…-ambiente.jpg»: llena todo el recuadro
+   en lugar de verse pequeña al centro (8 dic).
    Precio público final por unidad, en USD, redondeado a dos decimales. Venta por unidad, no por caja.
    La existencia se guarda pero NO se muestra (Jenny, 4 dic): todos los productos se pueden pedir y CTH confirma la
    disponibilidad por WhatsApp. Al llegar una lista nueva, se actualizan aquí el precio y la existencia por código.
@@ -184,7 +186,7 @@ window.CTH_CATALOGO = {
       {
         id: 'colactive-plus',
         nombre: 'ColActive® PLUS',
-        foto: 'assets/productos/colactive-plus-con-plata-ia.jpg',
+        foto: 'assets/productos/colactive-plus-con-plata-ambiente.jpg',
         subfamilias: [
           {
             id: 'sin-plata',
@@ -199,7 +201,7 @@ window.CTH_CATALOGO = {
           {
             id: 'con-plata',
             nombre: 'Con plata',
-            foto: 'assets/productos/colactive-plus-con-plata-ia.jpg',
+            foto: 'assets/productos/colactive-plus-con-plata-ambiente.jpg',
             descripcion: 'Apósito antimicrobiano diseñado para ayudar a mantener un ambiente húmedo en la superficie de la herida y apoyar el proceso de cicatrización.',
             productos: [
               { codigo: '5551220', nombre: '5 cm × 5 cm', precio: 16.52, existencia: 'disponible' },
