@@ -31,7 +31,7 @@
     (m.familias || []).forEach(function (f) {
       var una = (f.subfamilias || []).length === 1;
       (f.subfamilias || []).forEach(function (s) {
-        var grupo = f.nombre + (una ? '' : ' ' + s.nombre);
+        var grupo = s.titulo || (f.nombre + (una ? '' : ' ' + s.nombre));
         (s.productos || []).forEach(function (x) {
           INDICE[x.codigo] = {
             codigo: x.codigo, grupo: grupo, presentacion: x.nombre, precio: x.precio,

@@ -8,10 +8,11 @@
 - **Actualización de precios y existencia:** quién envía la lista nueva y cada cuánto. Al llegar, se actualiza `assets/productos.js` por código.
 - **Descripciones del fabricante:** cargadas el 7 dic en las 18 subfamilias. Queda por revisar:
   - **Platsul-A aerosol:** texto corto (solo componentes y acción). Completarlo con la caja o el prospecto que llega a Venezuela (la presentación de CTH es de 50 ml; la información encontrada es de la de 100 ml de Argentina).
-  - **ColActive® PLUS con plata:** conserva su texto anterior, sin la contraindicación que sí lleva el de sin plata (quemaduras de tercer grado y alergia al colágeno de pescado). Jenny decide si se agrega.
+  - **ColActive® PLUS con plata:** desde el 8 dic lleva el texto de Jenny (qué es, usos, beneficios y uso), con las reglas de lenguaje. Sigue sin la contraindicación; sin la contraindicación que sí lleva el de sin plata (quemaduras de tercer grado y alergia al colágeno de pescado). Jenny decide si se agrega.
   - **Silicone y Silicone Lite:** el nivel de exudado sale de los íconos de la página de Covalon, no de un texto.
   - **Hydrocolloid con borde y delgado:** Covalon no los describe aparte; llevan el texto general del hidrocoloide.
   - **«Medicamento: úsalo según la indicación de tu médico»** en los tres de Platsul: lo agregamos nosotras, no viene de la ficha. Jenny decide si se queda.
+- **«Reduce el dolor»:** lo dice la foto de beneficios de ColActive® PLUS Ag (de la ficha de Shopify de CTH, 8 dic); no está en el texto del fabricante ni en el de Jenny. Confirmar con la Dra. Milagros si se mantiene.
 - **Fotos de las listas y logo de Covalon:** confirmar con CTH que se pueden publicar (Jenny ya lo pidió el 7 dic).
 - **Quién atiende los pedidos** que llegan por WhatsApp con `WEB-PEDIDO` (Carmen atiende hoy las compras de Shopify).
 - **Botones del producto:** «Agregar al pedido», «Consultar disponibilidad» y «Consulta con un especialista». La existencia no se muestra.

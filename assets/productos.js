@@ -6,6 +6,8 @@
    Cada subfamilia es un título de la lista (por ejemplo «CovaWound Hydrocolloid Con borde»), y su foto es la de la lista.
    Una foto de ambiente (producto en escena, no recortado) se nombra «…-ambiente.jpg»: llena todo el recuadro
    en lugar de verse pequeña al centro (8 dic).
+   Opcionales en la subfamilia (8 dic): titulo y subtitulo (reemplazan «Familia Subfamilia» en la página del
+   producto y en el pedido) y fotos (fotos adicionales, se ven como miniaturas debajo de la principal).
    Precio público final por unidad, en USD, redondeado a dos decimales. Venta por unidad, no por caja.
    La existencia se guarda pero NO se muestra (Jenny, 4 dic): todos los productos se pueden pedir y CTH confirma la
    disponibilidad por WhatsApp. Al llegar una lista nueva, se actualizan aquí el precio y la existencia por código.
@@ -201,8 +203,18 @@ window.CTH_CATALOGO = {
           {
             id: 'con-plata',
             nombre: 'Con plata',
+            // Nombre como en Shopify (Jenny, 8 dic): título y, debajo, en letra más pequeña, el subtítulo.
+            titulo: 'ColActive® PLUS Ag',
+            subtitulo: '5 en 1: apósito de matriz de colágeno, alginato y plata',
             foto: 'assets/productos/colactive-plus-con-plata-ambiente.jpg',
-            descripcion: 'Apósito antimicrobiano diseñado para ayudar a mantener un ambiente húmedo en la superficie de la herida y apoyar el proceso de cicatrización.',
+            // Fotos adicionales (8 dic): las de la ficha de Shopify de CTH. Se ven como miniaturas.
+            fotos: ['assets/productos/colactive-plus-con-plata-aposito.jpg', 'assets/productos/colactive-plus-con-plata-beneficios.jpg'],
+            // Texto de Jenny (8 dic), con las reglas de lenguaje del sitio. Cada línea (\n) es un párrafo;
+            // «Usos.», «Beneficios.» y «Fácil de usar.» se ven en negrita.
+            descripcion: 'ColActive® PLUS Ag es un apósito de colágeno con plata que ayuda a la cicatrización de heridas complejas o de difícil evolución.\n' +
+              'Usos. Úlceras vasculares, úlceras por presión, úlceras del pie diabético y heridas quirúrgicas o traumáticas.\n' +
+              'Beneficios. Absorbe el exceso de líquido, mantiene un ambiente húmedo favorable para la cicatrización y aporta acción antimicrobiana.\n' +
+              'Fácil de usar. Se puede recortar al tamaño de la herida y se retira con facilidad.',
             productos: [
               { codigo: '5551220', nombre: '5 cm × 5 cm', precio: 16.52, existencia: 'disponible' },
               { codigo: '5551440', nombre: '10 cm × 10 cm', precio: 33.05, existencia: 'disponible' }
