@@ -1,6 +1,6 @@
 # PENDIENTES — Rediseño web de CTH
 
-Última actualización: 7 dic 2026, tarde.
+Última actualización: 8 dic 2026, tarde.
 
 ## Productos y pedido (4 dic)
 
@@ -8,10 +8,12 @@
 - **Actualización de precios y existencia:** quién envía la lista nueva y cada cuánto. Al llegar, se actualiza `assets/productos.js` por código.
 - **Descripciones del fabricante:** cargadas el 7 dic en las 18 subfamilias. Queda por revisar:
   - **Platsul-A aerosol:** texto corto (solo componentes y acción). Completarlo con la caja o el prospecto que llega a Venezuela (la presentación de CTH es de 50 ml; la información encontrada es de la de 100 ml de Argentina).
-  - **ColActive® PLUS con plata:** desde el 8 dic lleva el texto de Jenny (qué es, usos, beneficios y uso), con las reglas de lenguaje. Sigue sin la contraindicación; sin la contraindicación que sí lleva el de sin plata (quemaduras de tercer grado y alergia al colágeno de pescado). Jenny decide si se agrega.
+  - **ColActive® PLUS con plata:** desde el 8 dic lleva el texto de Jenny, con las reglas de lenguaje. No lleva la contraindicación que sí lleva el de sin plata (quemaduras de tercer grado y alergia al colágeno de pescado). Jenny decide si se agrega.
   - **Silicone y Silicone Lite:** el nivel de exudado sale de los íconos de la página de Covalon, no de un texto.
   - **Hydrocolloid con borde y delgado:** Covalon no los describe aparte; llevan el texto general del hidrocoloide.
   - **«Medicamento: úsalo según la indicación de tu médico»** en los tres de Platsul: lo agregamos nosotras, no viene de la ficha. Jenny decide si se queda.
+- **Catálogo producto por producto (8 dic):** hechos ColActive® PLUS Ag, ColActive® PLUS, CovaWound™ Alginate Ag y CovaWound™ Alginate (nombre de Shopify, texto de Jenny, galería). Faltan: CovaWound™ Silicone (cuatro), Foam (dos), Super Absorbent, Hydrocolloid (tres), IV Clear™, SurgiClear™ y los tres de Platsul. Por cada uno: texto de Jenny, fotos de su ficha de Shopify y, si Jenny quiere, una foto con IA (65 créditos cada una, con su aprobación).
+- **Productos de Covalon que no están en las listas de CTH:** CovaGuard™ (desinfectante) y CovaView™ IV tienen ficha en Shopify y algunas visitas. Si CTH los vende, pedir código, presentación y precio.
 - **«Reduce el dolor»:** lo dice la foto de beneficios de ColActive® PLUS Ag (de la ficha de Shopify de CTH, 8 dic); no está en el texto del fabricante ni en el de Jenny. Confirmar con la Dra. Milagros si se mantiene.
 - **Fotos de las listas y logo de Covalon:** confirmar con CTH que se pueden publicar (Jenny ya lo pidió el 7 dic).
 - **Quién atiende los pedidos** que llegan por WhatsApp con `WEB-PEDIDO` (Carmen atiende hoy las compras de Shopify).
@@ -26,16 +28,20 @@
 - ~~**Verificar Search Console.**~~ **Hecho el 7 dic:** propiedad de dominio `cuidamostuherida.com` verificada en la cuenta de Jenny, con un TXT nuevo en el DNS (cuenta de GoDaddy de Greg; no se tocó ningún otro registro). El TXT no se borra: la verificación depende de él.
 - **Agregar la cuenta de CTH como usuario** de la propiedad, con permiso «Completo», de respaldo. La propiedad sin verificar del 24 nov en la cuenta de CTH puede quedarse.
 - **Otro TXT de verificación de Google** en el DNS (empieza por `bCZRo9S5`), de una cuenta que no conocemos (quizás la de la administradora anterior). No se tocó. Revisar en Search Console (Ajustes → Usuarios y permisos) quién más es propietario.
-- Con la exportación de 16 meses (Rendimiento → Resultados de búsqueda → Exportar):
-  - **Preguntas frecuentes:** ajustar `preguntas-frecuentes.html` a lo que la gente busca, con respuesta directa en la primera oración (método de la Cumbre del 3 dic).
-  - **Datos para Google:** ficha de CTH (dos sedes, horario, WhatsApp, preguntas). Los especialistas y sus credenciales entran cuando lleguen. Se publica al migrar.
-  - **Inventario SEO:** decidir D4 y D6 con las visitas reales.
-  - Datos generales (16 meses): 2.710 clics, 296.000 impresiones, posición media 12,2.
+- ~~**Exportar los 16 meses.**~~ **Hecho el 8 dic** (Excel fuera del repositorio: `Documents\CTH WEB\linea-base-search-console`). Hallazgos en `ESTADO.md` (8 dic). **Decisiones de Jenny que siguen abiertas**, con la recomendación:
+  1. **D4, artículos repetidos:** unir con 301 `diferencias-aposito-gasa` (29.678 impresiones, 5 clics: le quita visibilidad a la otra) y `cual-es-la-diferencia-entre-una-gasa-y-un-aposito` (1 clic) en `diferencia-entre-aposito-y-gasa` (547 clics); y `apositos-de-colageno-aceleran-curacion` (1 clic) en `colageno-acelera-cicatrizacion` (6 clics).
+  2. **D6, casos clínicos:** los 11 suman 27 clics en 16 meses (4 sin datos; el que más, «úlcera venosa en MID», 9). El tráfico no justifica conservarlos: 301 a «Historias reales», salvo que los casos nuevos de la Dra. Milagros tengan página propia.
+  3. **Minoristas con visitas** (el inventario los dejaba en 410 «salvo que Search Console muestre visitas»): spray Walgreens 86 clics, solución salina 56, suturas mariposa 55, entre otros; búsquedas genéricas y en buena parte de otros países. ¿410 o 301 al catálogo o a un artículo?
+  4. **Preguntas frecuentes:** la gente pregunta por productos y cuidados (qué es un apósito, gasa o apósito, para qué sirve ColActive, alginato de plata, solución salina, quemaduras, cicatriz de cesárea), no por servicios. Propuesta: la página de preguntas frecuentes, de servicios (para empezar a posicionarlos); productos, en la descripción de cada subfamilia; cuidados, en los artículos que se conservan. Lo clínico, con la Dra. Milagros.
+- **Faltan en el inventario SEO** cuatro direcciones con clics: `covawound-silicone-aposito-autoadherente-espuma-de-silicona-sin-borde` (31), `covalon-covawound-foam-aposito` (18), `covalon-covaview-aposito-para-iv` (16) y `/collections/all` (12). Agregadas al inventario el 8 dic como «Por decidir».
+- **Datos para Google:** ficha de CTH (dos sedes, horario, WhatsApp, preguntas) y **datos de producto** (precio y disponibilidad), porque los fragmentos de productos traen el 35 % de los clics. Los especialistas y sus credenciales entran cuando lleguen. Se publica al migrar.
+- Datos generales (16 meses): 2.710 clics, 296.000 impresiones, posición media 12,2.
 
 ## Shorts de YouTube en «Aprende» (8 dic)
 
 - **Lista de reproducción «Web»:** que Social Media la cree en el canal de CTH y pase su enlace; se pone su ID en `LISTA_WEB` de `.github/workflows/shorts-youtube.yml`. Mientras tanto salen todos los Shorts menos `jratgTBm6Ls` (portada con una úlcera avanzada).
-- **Primera corrida de la tarea en GitHub:** después del commit, lanzarla a mano (Actions › «Shorts de YouTube» › Run workflow) y comprobar que termina bien y que GitHub Pages publica cuando la tarea hace un commit. Si la organización no deja escribir a las tareas: Settings › Actions › General › Workflow permissions › «Read and write».
+- **Primera corrida de la tarea:** hecha el 8 dic, terminó bien sin commit (la lista estaba al día). Falta comprobar, con el primer Short nuevo, que la tarea puede escribir y que GitHub Pages publica su commit. Si da error de permisos: Settings › Actions › General › Workflow permissions › «Read and write».
+- **Mensaje a Social Media:** enviado el 8 dic (crear la lista «Web» pública y subir a YouTube los Shorts de Instagram). Esperando el enlace de la lista.
 - **Los títulos vienen de YouTube tal cual** (con emojis y, a veces, «lesiones por presión»). Si se quieren con las reglas de lenguaje del sitio, se corrigen en YouTube.
 - **El canal no publica desde el 27 sep.** La sección se mantiene al día solo si Social Media sigue subiendo los Shorts.
 - **Al migrar a Cloudflare:** cambiar la tarea por una función que lea la lista, sin commits, y permitir `i.ytimg.com` en la CSP.
@@ -163,7 +169,7 @@ Se envió el 19 nov con la planilla en Excel. Los puntos 1 a 9 están en la plan
 
 - **Migración de CTH a Cloudflare Pages** (después de la Cumbre): proyecto propio en la cuenta del grupo, protegiendo el SEO (mapa de 301 en `_redirects`, como el que dejó preparado la Cumbre en `docs/preparado-migracion/`) y el correo de cuidamostuherida.com.
 - **Seguridad de los datos médicos de CTH e IRIS:** evaluarla por separado antes de migrar.
-- **Shopify y la migración (24 nov):** decidido: al publicar la web nueva, CTH deja de vender en línea por Shopify y las compras van por WhatsApp; la cuenta se conserva. Antes de cambiar el dominio, cerrar los pedidos y pagos pendientes. Inventario SEO y propuesta de 301 en `docs/MIGRACION-CTH.md` y `docs/seo/inventario-shopify.tsv` (faltan D1 y D3 a D6, Search Console y datos del administrador de Shopify).
+- **Shopify y la migración (24 nov):** decidido: al publicar la web nueva, CTH deja de vender en línea por Shopify y las compras van por WhatsApp; la cuenta se conserva. Antes de cambiar el dominio, cerrar los pedidos y pagos pendientes. Inventario SEO y propuesta de 301 en `docs/MIGRACION-CTH.md` y `docs/seo/inventario-shopify.tsv` (faltan D1 y D3 a D6 —D4 y D6 con datos de Search Console desde el 8 dic— y los datos del administrador de Shopify).
 - **Shopify, revisión del 24 nov:** apps instaladas: solo Messaging, de Shopify (sin riesgo). Canal Google & YouTube conectado con la cuenta personal de la administradora anterior y sin acceso: no se toca hasta la migración (se desconecta entonces, porque CTH deja de vender por Shopify). Canal Facebook & Instagram: activo desde jul 2023, con el píxel de Meta conectado; la app pide permisos nuevos sobre datos de clientes y pedidos, que no se aceptaron. Falta ver en Meta Business Suite quién administra la página de CTH, el píxel y el catálogo (espera a que Jenny inicie sesión en Meta). Falta también el aviso «Acción necesaria» de Shop, y borrar los teléfonos que Genesis ya no use en las notificaciones a empleados. La verificación en dos pasos de la cuenta tiene un cambio pendiente que Jenny maneja fuera de este repositorio.
 - **Desborde a 320 px:** en el inicio y en Unidad la página se sale 4 px a lo ancho en teléfonos muy angostos (320 px). No viene del grupo; ya estaba. Revisar si Jenny lo pide.
 - **Envío del formulario de Corporativo:** pendiente. Hoy no envía nada. Se define al migrar, junto con la evaluación de seguridad. (El de pacientes no necesita servidor: abre WhatsApp o el correo.)
