@@ -184,7 +184,7 @@ window.CTH_CATALOGO = {
       {
         id: 'colactive-plus',
         nombre: 'ColActive® PLUS',
-        foto: 'assets/productos/colactive-plus-con-plata.png',
+        foto: 'assets/productos/colactive-plus-con-plata-ia.jpg',
         subfamilias: [
           {
             id: 'sin-plata',
@@ -199,7 +199,7 @@ window.CTH_CATALOGO = {
           {
             id: 'con-plata',
             nombre: 'Con plata',
-            foto: 'assets/productos/colactive-plus-con-plata.png',
+            foto: 'assets/productos/colactive-plus-con-plata-ia.jpg',
             descripcion: 'Apósito antimicrobiano diseñado para ayudar a mantener un ambiente húmedo en la superficie de la herida y apoyar el proceso de cicatrización.',
             productos: [
               { codigo: '5551220', nombre: '5 cm × 5 cm', precio: 16.52, existencia: 'disponible' },

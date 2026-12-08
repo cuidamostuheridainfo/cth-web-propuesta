@@ -79,7 +79,7 @@
   function foto(src, alt, alto, clase) {
     var base = 'height: ' + alto + 'px; border-radius: 16px; background: #F4F8F9; display: flex; align-items: center; justify-content: center; overflow: hidden;';
     if (!src) return '<div class="' + (clase || '') + '" style="' + base + ' font-size: 13px; color: #514C4C;">[Fotografía del producto]</div>';
-    return '<div class="' + (clase || '') + '" style="' + base + '"><img src="' + esc(src) + '" alt="' + esc(alt) + '" loading="lazy" style="max-width: 82%; max-height: 82%; object-fit: contain; display: block;"></div>';
+    return '<div class="' + (clase || '') + '" style="' + base + '"><img src="' + esc(src) + '" alt="' + esc(alt) + '" loading="lazy" style="max-width: 82%; max-height: 82%; object-fit: contain; display: block; border-radius: 12px;"></div>';
   }
   function tarjeta(href, img, nombre, detalle, precio) {
     return '<a href="' + href + '" class="prod-card" style="display: flex; flex-direction: column; gap: 12px; padding: 14px; border-radius: 18px; border: 1px solid #C9D9DE; background: #FFFFFF; color: #013451; text-decoration: none;">' +
