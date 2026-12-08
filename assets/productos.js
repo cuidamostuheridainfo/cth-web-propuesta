@@ -193,7 +193,13 @@ window.CTH_CATALOGO = {
           {
             id: 'sin-plata',
             nombre: 'Sin plata',
-            foto: 'assets/productos/colactive-plus-sin-plata.png',
+            // Nombre como en Shopify (Jenny, 8 dic).
+            titulo: 'ColActive® PLUS',
+            subtitulo: 'Apósito de matriz de colágeno y alginato',
+            // Fotos (8 dic): la de ambiente hecha con IA (trabajo/2026-12-08-producto-colactive-plus/) y,
+            // como miniaturas, el apósito solo y el sobre de la ficha de Shopify de CTH.
+            foto: 'assets/productos/colactive-plus-sin-plata-ambiente.jpg',
+            fotos: ['assets/productos/colactive-plus-sin-plata-aposito.jpg', 'assets/productos/colactive-plus-sin-plata-sobre.jpg'],
             descripcion: 'Apósito de colágeno con EDTA, alginato y carboximetilcelulosa (CMC), para heridas de espesor total y parcial. Absorbe hasta 20 veces su peso en agua y mantiene un ambiente húmedo en la herida. Indicado en úlceras por presión, diabéticas y vasculares (también las de origen mixto), zonas donantes y de injerto, abrasiones, heridas traumáticas que cierran por segunda intención, heridas quirúrgicas dehiscentes y quemaduras de primer y segundo grado. No se usa en quemaduras de tercer grado ni en personas con alergia al colágeno de pescado.',
             productos: [
               { codigo: '5550220', nombre: '5 cm × 5 cm', precio: 14.89, existencia: 'disponible' },
