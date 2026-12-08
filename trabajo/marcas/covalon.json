@@ -2,19 +2,55 @@
   "nombre": "Covalon",
   "categoria": "apósitos cicatrizantes avanzados para heridas que no sanan (p. ej. ColActive PLUS Ag, matriz de colágeno con plata)",
   "tono": "cercano, empático y resolutivo; habla de tú a quien tiene una herida que no sana y no sabe qué hacer: 'nosotros te ayudamos'",
-  "palabrasProhibidas": ["garantizado", "cura milagrosa"],
-  "frasesPreferidas": ["ayuda a reparar", "tratamiento eficaz", "disminuye complicaciones", "te ayudamos"],
+  "palabrasProhibidas": [
+    "garantizado",
+    "cura milagrosa"
+  ],
+  "frasesPreferidas": [
+    "ayuda a reparar",
+    "tratamiento eficaz",
+    "disminuye complicaciones",
+    "te ayudamos"
+  ],
   "idioma": "es-VE",
   "visual": {
     "colores": [
-      { "nombre": "azul Covalon", "hex": "#0081DF", "rol": "primario" },
-      { "nombre": "blanco empaque", "hex": "#FDFDFD", "rol": "fondo" },
-      { "nombre": "azul marino casi negro (letras)", "hex": "#0F1F3D", "rol": "texto", "nota": "aproximado, tomado de la foto" },
-      { "nombre": "gris arena (apósito de colágeno)", "hex": "#B3A394", "rol": "acento" }
+      {
+        "nombre": "azul Covalon",
+        "hex": "#0081DF",
+        "rol": "primario"
+      },
+      {
+        "nombre": "blanco empaque",
+        "hex": "#FDFDFD",
+        "rol": "fondo"
+      },
+      {
+        "nombre": "azul marino casi negro (letras)",
+        "hex": "#0F1F3D",
+        "rol": "texto",
+        "nota": "aproximado, tomado de la foto"
+      },
+      {
+        "nombre": "gris arena (apósito de colágeno)",
+        "hex": "#B3A394",
+        "rol": "acento"
+      }
     ],
     "estilo": "fotografía de producto con volumen y profundidad real: caja y apósito nítidos como protagonistas, fondo desenfocado; ambiente clínico amable y luminoso (mesa médica de acero, muebles médicos desenfocados, luz de día cálida), manos con guantes de examen mostrando el producto, sin caras; ni fondo blanco plano de catálogo ni ambiente de baño o spa",
-    "evitar": ["fondo blanco plano sin profundidad", "ambientes de baño o spa (piedra, lino, toallas) que lo hagan parecer producto de higiene", "quirófano oscuro o dramático, luz dura", "jeringas, bisturís o instrumental quirúrgico en foco", "heridas, sangre o piel lastimada", "caras o pacientes", "render 3D artificial"]
+    "evitar": [
+      "fondo blanco plano sin profundidad",
+      "ambientes de baño o spa (piedra, lino, toallas) que lo hagan parecer producto de higiene",
+      "quirófano oscuro o dramático, luz dura",
+      "jeringas, bisturís o instrumental quirúrgico en foco",
+      "heridas, sangre o piel lastimada",
+      "caras o pacientes",
+      "render 3D artificial"
+    ]
   },
-  "decisiones": ["2026-12-07: Jenny descarta el bodegón de travertino y lino (parecía producto de baño) y elige un ambiente hospitalario amable con manos enguantadas."],
+  "decisiones": [
+    "2026-12-07: Jenny descarta el bodegón de travertino y lino (parecía producto de baño) y elige un ambiente hospitalario amable con manos enguantadas.",
+    "2026-12-08: Jenny pide fotos del producto en uso (CovaWound Alginate Ag sobre una pierna, vista desde arriba). Se permite mostrar la pierna del paciente, sin cara y sin herida a la vista: el apósito ya cubre la herida."
+  ],
   "origenColores": "Muestreados el 2026-12-07 de la foto del producto (trabajo/2026-12-07-producto-colactive-plus-ag/referencia-original.png). Si Covalon tiene un manual de marca, sus hex oficiales mandan."
 }

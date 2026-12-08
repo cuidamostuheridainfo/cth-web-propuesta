@@ -120,8 +120,22 @@ window.CTH_CATALOGO = {
           {
             id: 'alginate-con-plata',
             nombre: 'Alginate con plata',
-            foto: 'assets/productos/covawound-alginate-con-plata.png',
-            descripcion: 'Apósito de fibras de alginato de calcio con plata, en lámina para heridas abiertas o en cuerda para rellenar cavidades. Al contacto con el exudado o la sangre forma un gel que crea un ambiente húmedo, y los iones de plata ayudan a proteger frente a diversos microorganismos. Para heridas superficiales o profundas con exudado moderado a abundante, como úlceras por presión, vasculares de pierna y diabéticas, y heridas posoperatorias.',
+            // Nombre como en Shopify y texto de Jenny (8 dic), con las reglas de lenguaje del sitio.
+            titulo: 'CovaWound™ Alginate Ag',
+            subtitulo: 'Apósito de alginato de calcio con plata',
+            // Fotos (8 dic): principal, la de ambiente hecha con IA (trabajo/2026-12-08-producto-covawound-alginate-ag/);
+            // miniaturas, de la ficha de Shopify de CTH: caja de 10 × 10 con el apósito, apósito solo y cuerda.
+            foto: 'assets/productos/covawound-alginate-con-plata-ambiente.jpg',
+            fotos: ['assets/productos/covawound-alginate-con-plata-caja.jpg', 'assets/productos/covawound-alginate-con-plata-aposito.jpg', 'assets/productos/covawound-alginate-con-plata-cuerda.jpg'],
+            descripcion: 'Apósito de alginato de calcio con plata para heridas con exudado moderado a abundante.\n' +
+              'Su característica principal es que las fibras de alginato de calcio absorben el líquido de la herida y se convierten en un gel suave. Este gel protege el lecho de la herida y ayuda a mantener un ambiente húmedo favorable para la cicatrización.\n' +
+              '# Características y beneficios\n' +
+              '* Absorción de exudado. Diseñado para heridas que liberan cantidades moderadas o abundantes de líquido.\n' +
+              '* Acción antimicrobiana. Los iones de plata incorporados en las fibras ayudan a inhibir el crecimiento de microorganismos.\n' +
+              '* Fácil de adaptar. El apósito es suave y se puede recortar al tamaño y la forma de la herida.\n' +
+              '* Retiro suave. El gel facilita la retirada del apósito y ayuda a reducir la incomodidad durante el cambio.\n' +
+              '# Usos\n' +
+              'Se utiliza en heridas superficiales o profundas con exudado moderado a abundante, como úlceras por presión, úlceras vasculares o del pie diabético, además de heridas quirúrgicas o traumáticas, sitios donantes de injertos de piel y determinadas quemaduras.',
             productos: [
               { codigo: '3100230', nombre: 'Cuerda · 2 cm × 30 cm', precio: 18.40, existencia: 'disponible' },
               { codigo: '3100505', nombre: '5 cm × 5 cm', precio: 10.65, existencia: 'baja' },
