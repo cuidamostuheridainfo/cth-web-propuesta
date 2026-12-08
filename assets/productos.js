@@ -109,14 +109,31 @@ window.CTH_CATALOGO = {
           {
             id: 'alginate-sin-plata',
             nombre: 'Alginate sin plata',
-            foto: 'assets/productos/covawound-alginate-sin-plata.png',
-            descripcion: 'Apósito primario de alginato, en lámina para heridas abiertas o en cuerda para cavidades. Al contacto con el exudado forma un gel suave que se adapta a la herida. Para heridas con exudado moderado a abundante, como quemaduras de espesor parcial, zonas donantes, úlceras de pierna, por presión, vasculares y diabéticas, heridas cavitadas, incisiones quirúrgicas y heridas traumáticas.',
+            // Nombre como en Shopify y texto de Jenny (8 dic), con las reglas de lenguaje del sitio.
+            titulo: 'CovaWound™ Alginate',
+            subtitulo: 'Apósito de alginato de calcio sin plata',
+            // Fotos de la ficha de Shopify de CTH (8 dic): 1.ª fija, el sobre con el apósito; 2.ª, la de la
+            // presentación (lámina o cuerda); 3.ª, el detalle de las fibras. Shopify no tiene una foto por medida.
+            foto: 'assets/productos/covawound-alginate-sin-plata-sobre.jpg',
+            fotoPresentacion: '3001010',
+            fotos: ['assets/productos/covawound-alginate-sin-plata-detalle.jpg'],
+            descripcion: 'Apósito de alginato de calcio sin plata para heridas con exudado moderado a abundante.\n' +
+              'CovaWound™ Alginate absorbe el líquido que libera la herida. Al entrar en contacto con ese líquido, las fibras de alginato de calcio forman un gel suave que cubre y protege el lecho de la herida. Así, el apósito ayuda a manejar el exceso de líquido y a conservar la humedad que favorece la cicatrización.\n' +
+              '# Beneficios\n' +
+              '* Absorbe el exceso de exudado. Está diseñado para heridas superficiales o profundas que liberan cantidades moderadas o abundantes de líquido.\n' +
+              '* Forma un gel protector. Las fibras secas se transforman en un gel suave al absorber el exudado y crean una cubierta sobre la herida.\n' +
+              '* Mantiene un ambiente húmedo. La formación del gel ayuda a conservar la humedad en el lecho de la herida mientras el apósito absorbe el exceso de líquido.\n' +
+              '* Facilita el cambio de apósito. El gel ayuda a limitar la adherencia al lecho de la herida y puede reducir la incomodidad durante la retirada.\n' +
+              '* Se adapta al tamaño de la herida. El material es suave y se puede recortar para ajustarlo a la forma y las dimensiones de la herida.\n' +
+              '# Usos\n' +
+              'Se utiliza en úlceras por presión, úlceras vasculares y del pie diabético, así como en heridas postoperatorias o traumáticas, zonas donantes de piel y determinadas quemaduras, cuando presentan exudado moderado a abundante.\n' +
+              'Diferencia con CovaWound™ Alginate Ag. CovaWound™ Alginate es la versión sin plata, enfocada en la absorción del exudado y la formación de un gel protector. La versión Alginate Ag incorpora plata para aportar acción antimicrobiana.',
             productos: [
-              { codigo: '3000230', nombre: 'Cuerda · 2 cm × 30 cm', precio: 5.57, existencia: 'agotado' },
-              { codigo: '3000505', nombre: '5 cm × 5 cm', precio: 3.63, existencia: 'disponible' },
-              { codigo: '3001010', nombre: '10 cm × 10 cm', precio: 4.12, existencia: 'disponible' },
-              { codigo: '3001020', nombre: '10 cm × 20 cm', precio: 7.94, existencia: 'disponible' },
-              { codigo: '3001520', nombre: '15 cm × 20 cm', precio: 13.31, existencia: 'disponible' }
+              { codigo: '3000230', foto: 'assets/productos/covawound-alginate-sin-plata-cuerda.jpg', nombre: 'Cuerda · 2 cm × 30 cm', precio: 5.57, existencia: 'agotado' },
+              { codigo: '3000505', foto: 'assets/productos/covawound-alginate-sin-plata-lamina.jpg', nombre: '5 cm × 5 cm', precio: 3.63, existencia: 'disponible' },
+              { codigo: '3001010', foto: 'assets/productos/covawound-alginate-sin-plata-lamina.jpg', nombre: '10 cm × 10 cm', precio: 4.12, existencia: 'disponible' },
+              { codigo: '3001020', foto: 'assets/productos/covawound-alginate-sin-plata-lamina.jpg', nombre: '10 cm × 20 cm', precio: 7.94, existencia: 'disponible' },
+              { codigo: '3001520', foto: 'assets/productos/covawound-alginate-sin-plata-lamina.jpg', nombre: '15 cm × 20 cm', precio: 13.31, existencia: 'disponible' }
             ]
           },
           {
