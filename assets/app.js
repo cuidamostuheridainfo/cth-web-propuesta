@@ -201,6 +201,9 @@
   function openFromHash() {
     var m = MOD_HASH[window.location.hash];
     if (m) set({ openMod: m });
+    // Preguntas frecuentes: abrir la pregunta a la que lleva el enlace
+    var q = window.location.hash.length > 1 && document.getElementById(window.location.hash.slice(1));
+    if (q && q.tagName === 'DETAILS') q.open = true;
   }
   window.addEventListener('hashchange', openFromHash);
   [1, 2, 3].forEach(function (i) {
