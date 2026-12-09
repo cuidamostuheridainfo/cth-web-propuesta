@@ -40,8 +40,9 @@
 
 ## Shorts de YouTube en «Aprende» (8 dic)
 
-- ~~**Lista de reproducción «Web».**~~ **Hecho el 9 dic:** Social Media la creó (`PLaPXRoqKKLoQ`, pública, del canal de CTH) y su ID está en `LISTA_WEB`. Trae cuatro Shorts, todos ya visibles en la web; salen los otros tres que se mostraban (`HXsay8y9SsI`, `BdNmikHXK9w` y `pMiFZZbto0I`). Para que uno aparezca, Social Media lo agrega a la lista.
-- **Primera corrida de la tarea:** hecha el 8 dic, terminó bien sin commit (la lista estaba al día). Falta comprobar, con el primer Short nuevo, que la tarea puede escribir y que GitHub Pages publica su commit. Si da error de permisos: Settings › Actions › General › Workflow permissions › «Read and write».
+- ~~**Lista de reproducción «Web».**~~ **Hecho el 9 dic:** Social Media la creó (`PLaPXRoqKKLoQ`, del canal de CTH), su ID está en `LISTA_WEB` y la tarea ya la lee (corrida 4, a mano). Trae los mismos siete Shorts que ya se mostraban. Para que uno aparezca, Social Media lo agrega a la lista.
+- **Falta comprobar** que la tarea puede guardar un cambio: las cuatro corridas terminaron «sin cambios». Se verá con el primer Short nuevo en la lista. Si da error de permisos: Settings › Actions › General › Workflow permissions › «Read and write».
+- **La tarea no corre cada hora** (revisado el 9 dic): GitHub la ejecutó sola dos veces en un día. Un Short nuevo puede tardar unas 12 horas o más; para verlo antes, Actions › «Shorts de YouTube» › Run workflow.
 - ~~**Mensaje a Social Media.**~~ Enviado el 8 dic; respondido el 9 dic con la lista.
 - **Los títulos vienen de YouTube tal cual** (con emojis y, a veces, «lesiones por presión»). Si se quieren con las reglas de lenguaje del sitio, se corrigen en YouTube.
 - **El canal no publica desde el 27 sep.** La sección se mantiene al día solo si Social Media sigue subiendo los Shorts.
@@ -119,7 +120,7 @@ Se envió el 19 nov con la planilla en Excel. Los puntos 1 a 9 están en la plan
 |---|---|
 | Todas | Beneficios de cada servicio (validar con la Dra. Milagros Jaimes) y fotos propias |
 | Unidad | Enlaces de Google Maps de las dos sedes; credenciales, días y fotos de los especialistas |
-| Atención domiciliaria | Qué servicios se hacen a domicilio; zonas de cobertura en Caracas; foto de una visita |
+| Atención domiciliaria | Zonas de cobertura en Caracas; foto de una visita (textos completos desde el 9 dic) |
 | Telemedicina | Plataforma y requisitos para conectarse; foto |
 | Fisiatría | Sede del equipo láser; si hay sesiones a domicilio o por telemedicina; foto de una sesión |
 | Prevención de complicaciones | Otros casos en los que aplica la prevención; uso del láser y de la ecografía en la prevención; foto |
