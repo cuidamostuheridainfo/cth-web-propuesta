@@ -38,9 +38,9 @@ Reglas vigentes (no se reabren): se conservan las rutas del blog `/blogs/aprenda
 
 Exportación de 16 meses (fuera del repositorio: `Documents\CTH WEB\linea-base-search-console`). Cambia esto en el mapa:
 
-- **D4:** los datos piden unir. `diferencias-aposito-gasa` tiene 29.678 impresiones y 5 clics, y le quita visibilidad a `diferencia-entre-aposito-y-gasa` (547 clics); `cual-es-la-diferencia-entre-una-gasa-y-un-aposito`, 1 clic. En colágeno, `colageno-acelera-cicatrizacion` 6 clics y `apositos-de-colageno-aceleran-curacion` 1. Propuesta: 301 de los menores al mayor. Decide Jenny.
+- **D4.** **Cerrado el 9 dic (Jenny).** Colágeno: `apositos-de-colageno-aceleran-curacion` se une con 301 a `colageno-acelera-cicatrizacion`. `diferencias-aposito-gasa` («¿Qué es un apósito?») **se conserva como artículo propio** y se reescribe para responder en la primera frase: sus búsquedas son «que es un aposito» (15.539 impresiones, posición 5,7), no la diferencia con la gasa. `cual-es-la-diferencia-entre-una-gasa-y-un-aposito` (titulado «¿Qué compone a un apósito?») se une con 301 a ese artículo. `diferencia-entre-aposito-y-gasa` se conserva. Antes de unir, se pasa al principal lo útil que le falte.
 - **D6: decidido (9 dic).** Los 11 casos clínicos (27 clics en 16 meses) no se retiran: se editan y se suman los nuevos de la Dra. Milagros. Por confirmar al recibirlos: cada caso que se vuelva a publicar conserva su dirección actual.
-- **Minoristas:** varios tienen visitas (spray Walgreens 86 clics, solución salina 56, suturas mariposa 55…), por búsquedas genéricas y de otros países. Decide Jenny entre 410 y 301.
+- **Minoristas: decidido (9 dic).** CTH ya no ofrece los 16 productos: 410 al migrar. Suman unos 440 clics en 16 meses.
 - **Cuatro direcciones con clics fuera del mapa del sitio**, agregadas al inventario (`Por decidir`).
 - **Fragmentos de productos:** 958 de los 2.702 clics vienen de los resultados con precio de Shopify. Las páginas de producto del sitio nuevo deben llevar datos estructurados de producto (precio y disponibilidad) para no perderlos.
 
