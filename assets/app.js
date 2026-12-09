@@ -222,6 +222,41 @@
     btn.addEventListener('click', function () { setOpen(!nav.classList.contains('is-open')); });
     nav.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', function () { setOpen(false); }); });
   });
+  // Carrusel de fotos (<div data-carrusel>): flechas y puntos; en el teléfono también se desliza. No se mueve solo.
+  document.querySelectorAll('[data-carrusel]').forEach(function (caja) {
+    var pista = caja.querySelector('[data-car-pista]');
+    var n = pista ? pista.children.length : 0;
+    if (n < 2) return;
+    pista.tabIndex = 0;
+    var suave = !(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+    var actual = 0;
+    function ir(i) { pista.scrollTo({ left: i * pista.clientWidth, behavior: suave ? 'smooth' : 'auto' }); }
+    function boton(clase, texto, etiqueta, fn) {
+      var b = node('button', null, texto);
+      b.type = 'button'; b.className = clase; b.setAttribute('aria-label', etiqueta);
+      b.addEventListener('click', fn);
+      return b;
+    }
+    var fila = node('div'); fila.className = 'car-controles';
+    var antes = boton('car-flecha', '←', 'Foto anterior', function () { ir(actual - 1); });
+    var despues = boton('car-flecha', '→', 'Foto siguiente', function () { ir(actual + 1); });
+    var puntos = [];
+    fila.appendChild(antes);
+    for (var i = 0; i < n; i++) (function (k) {
+      var p = boton('car-punto', '', 'Foto ' + (k + 1) + ' de ' + n, function () { ir(k); });
+      puntos.push(p); fila.appendChild(p);
+    })(i);
+    fila.appendChild(despues);
+    caja.appendChild(fila);
+    function marcar() {
+      actual = Math.max(0, Math.min(n - 1, Math.round(pista.scrollLeft / (pista.clientWidth || 1))));
+      puntos.forEach(function (p, k) { p.setAttribute('aria-current', String(k === actual)); });
+      antes.disabled = actual === 0;
+      despues.disabled = actual === n - 1;
+    }
+    pista.addEventListener('scroll', marcar, { passive: true });
+    marcar();
+  });
   // Tarjetas fijas de una especialidad, por ejemplo <div data-equipo="mf"> en fisiatria.html
   document.querySelectorAll('[data-equipo]').forEach(function (box) {
     var id = box.getAttribute('data-equipo');

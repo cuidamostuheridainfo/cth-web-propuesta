@@ -76,6 +76,16 @@ summary::-webkit-details-marker{display:none}
 .mod-sub-l{font-size:15px;font-weight:700;color:#167E89;margin-top:auto}
 @media (min-width: 900px){.mod-grid{grid-template-columns:repeat(3,1fr)}.mod-panel{order:10;grid-column:1 / -1}}
 @media (prefers-reduced-motion: reduce){.mod-card{transition:none}.mod-card:hover,.mod-card.is-active{transform:none}}
+.carrusel{flex:1 1 300px;min-width:0;max-width:560px}
+.car-pista{display:flex;margin:0;padding:0;list-style:none;overflow-x:auto;scroll-snap-type:x mandatory;border-radius:24px;scrollbar-width:none}.car-pista::-webkit-scrollbar{display:none}
+.car-pista:focus-visible{outline:3px solid #00A0D0;outline-offset:3px}
+.car-pista li{flex:0 0 100%;min-width:0;scroll-snap-align:start;scroll-snap-stop:always}
+.car-pista figure{margin:0;position:relative}.car-pista img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
+.car-pista figcaption{position:absolute;left:14px;bottom:14px;padding:4px 12px;border-radius:999px;background:rgba(1,52,81,.78);color:#FFFFFF;font-size:12px}
+.car-controles{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:12px}
+.car-flecha{width:44px;height:44px;border-radius:999px;border:2px solid #013451;background:#FFFFFF;color:#013451;font-size:20px;line-height:1;cursor:pointer}.car-flecha:disabled{opacity:.35;cursor:default}
+.car-punto{width:28px;height:44px;padding:0;border:0;background:none;cursor:pointer;display:flex;align-items:center;justify-content:center}.car-punto::before{content:"";width:12px;height:12px;border-radius:999px;background:#B7CDD5}.car-punto[aria-current="true"]::before{background:#013451}
+.car-flecha:focus-visible,.car-punto:focus-visible{outline:3px solid #00A0D0;outline-offset:2px;border-radius:999px}
 </style>
 <link rel="stylesheet" href="assets/grupo.css">
 </head>
@@ -117,7 +127,13 @@ summary::-webkit-details-marker{display:none}
 <a href="cita.html" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 30px; border-radius: 999px; background: #D9EBC6; color: #013451; font-weight: 700; font-size: 17px; text-decoration: none;">Prefiero que me contacten</a>
 </div>
 </div>
-<div style="flex: 1 1 300px; min-width: 0; max-width: 560px; height: 380px; border-radius: 24px; background: #D4E7EE; display: flex; align-items: center; justify-content: center; text-align: center; padding: 24px; box-sizing: border-box; font-size: 15px; color: #013451;">[Foto de una visita a domicilio]</div>
+<!-- CARRUSEL DE FOTOS: para agregar una (por ejemplo, la unidad móvil) se copia un <li>. Las fotos reales van sin «Imagen ilustrativa». -->
+<div class="carrusel" data-carrusel role="region" aria-roledescription="carrusel" aria-label="Fotos de la atención a domicilio">
+<ul class="car-pista" data-car-pista>
+<li><figure><img src="assets/visita-domicilio-brazo.jpg" alt="Un médico con bata de Cuidamos Tu Herida coloca un apósito en el brazo de una señora, en su casa" width="1350" height="900"><figcaption>Imagen ilustrativa</figcaption></figure></li>
+<li><figure><img src="assets/visita-domicilio-talon.jpg" alt="Un médico con guantes coloca un apósito en el talón de un adulto mayor, en su casa" width="1350" height="900" loading="lazy"><figcaption>Imagen ilustrativa</figcaption></figure></li>
+</ul>
+</div>
 </div>
 </div>
 </section>

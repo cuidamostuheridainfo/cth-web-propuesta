@@ -30,4 +30,5 @@ Cada pieza nueva va en su propia carpeta `AAAA-MM-DD-producto-<nombre>/` con la 
   - v1 (`colactive-plus-hospital-v1.png`): misma receta que la Ag v2, con el apósito blanco de la foto real (#DCDCDA). Etiqueta completa y bien escrita. Va en el catálogo como foto principal.
 - **8 dic 2026 · CovaWound Alginate Ag**
   - Primera foto en uso: vista desde arriba, apósito ya puesto sobre la pierna (sin herida a la vista, decisión de Jenny), caja y sobre en la mesa de acero. v1 salió con cuatro manos; la edición para dejar dos dañó la etiqueta; la final combina la edición con la caja de la v1. Revisar la etiqueta después de cada edición.
-
+- **9 dic 2026 · Visitas a domicilio** (`2026-12-09-visita-domicilio-talon/` y `2026-12-09-visita-domicilio-brazo/`)
+  - Dos fotos para el carrusel de «Atención domiciliaria», con GPT 2.6 (135 créditos cada generación). Lecciones: para el talón, el médico levanta el pie; contar los dedos en la imagen ampliada; el logo de la bata se coloca con el archivo real.

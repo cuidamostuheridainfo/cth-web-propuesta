@@ -120,7 +120,7 @@ Se envió el 19 nov con la planilla en Excel. Los puntos 1 a 9 están en la plan
 |---|---|
 | Todas | Beneficios de cada servicio (validar con la Dra. Milagros Jaimes) y fotos propias |
 | Unidad | Enlaces de Google Maps de las dos sedes; credenciales, días y fotos de los especialistas |
-| Atención domiciliaria | Zonas de cobertura en Caracas; foto de una visita (textos completos desde el 9 dic) |
+| Atención domiciliaria | Zonas de cobertura en Caracas; foto real de la unidad móvil para el carrusel |
 | Telemedicina | Plataforma y requisitos para conectarse; foto |
 | Fisiatría | Sede del equipo láser; si hay sesiones a domicilio o por telemedicina; foto de una sesión |
 | Prevención de complicaciones | Otros casos en los que aplica la prevención; uso del láser y de la ecografía en la prevención; foto |
