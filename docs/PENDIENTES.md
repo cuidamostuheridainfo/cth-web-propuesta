@@ -1,6 +1,6 @@
 # PENDIENTES — Rediseño web de CTH
 
-Última actualización: 8 dic 2026, tarde.
+Última actualización: 9 dic 2026.
 
 ## Productos y pedido (4 dic)
 
@@ -30,18 +30,18 @@
 - **Otro TXT de verificación de Google** en el DNS (empieza por `bCZRo9S5`), de una cuenta que no conocemos (quizás la de la administradora anterior). No se tocó. Revisar en Search Console (Ajustes → Usuarios y permisos) quién más es propietario.
 - ~~**Exportar los 16 meses.**~~ **Hecho el 8 dic** (Excel fuera del repositorio: `Documents\CTH WEB\linea-base-search-console`). Hallazgos en `ESTADO.md` (8 dic). **Decisiones de Jenny que siguen abiertas**, con la recomendación:
   1. **D4, artículos repetidos:** unir con 301 `diferencias-aposito-gasa` (29.678 impresiones, 5 clics: le quita visibilidad a la otra) y `cual-es-la-diferencia-entre-una-gasa-y-un-aposito` (1 clic) en `diferencia-entre-aposito-y-gasa` (547 clics); y `apositos-de-colageno-aceleran-curacion` (1 clic) en `colageno-acelera-cicatrizacion` (6 clics).
-  2. **D6, casos clínicos:** los 11 suman 27 clics en 16 meses (4 sin datos; el que más, «úlcera venosa en MID», 9). El tráfico no justifica conservarlos: 301 a «Historias reales», salvo que los casos nuevos de la Dra. Milagros tengan página propia.
+  2. ~~**D6, casos clínicos.**~~ **Decidido el 9 dic:** no se retiran. Se editan y se suman los nuevos que enviará la Dra. Milagros (ver «Material y autorizaciones»). Por confirmar al recibirlos: cada caso que se vuelva a publicar conserva su dirección actual.
   3. **Minoristas con visitas** (el inventario los dejaba en 410 «salvo que Search Console muestre visitas»): spray Walgreens 86 clics, solución salina 56, suturas mariposa 55, entre otros; búsquedas genéricas y en buena parte de otros países. ¿410 o 301 al catálogo o a un artículo?
-  4. **Preguntas frecuentes:** la gente pregunta por productos y cuidados (qué es un apósito, gasa o apósito, para qué sirve ColActive, alginato de plata, solución salina, quemaduras, cicatriz de cesárea), no por servicios. Propuesta: la página de preguntas frecuentes, de servicios (para empezar a posicionarlos); productos, en la descripción de cada subfamilia; cuidados, en los artículos que se conservan. Lo clínico, con la Dra. Milagros.
+  4. ~~**Preguntas frecuentes.**~~ **Decidido el 9 dic:** se reparten en tres: servicios, en la página de preguntas frecuentes; productos, en la descripción de cada subfamilia; cuidados, en los artículos que se conservan, con validación de la Dra. Milagros. Falta escribirlas.
 - **Faltan en el inventario SEO** cuatro direcciones con clics: `covawound-silicone-aposito-autoadherente-espuma-de-silicona-sin-borde` (31), `covalon-covawound-foam-aposito` (18), `covalon-covaview-aposito-para-iv` (16) y `/collections/all` (12). Agregadas al inventario el 8 dic como «Por decidir».
 - **Datos para Google:** ficha de CTH (dos sedes, horario, WhatsApp, preguntas) y **datos de producto** (precio y disponibilidad), porque los fragmentos de productos traen el 35 % de los clics. Los especialistas y sus credenciales entran cuando lleguen. Se publica al migrar.
 - Datos generales (16 meses): 2.710 clics, 296.000 impresiones, posición media 12,2.
 
 ## Shorts de YouTube en «Aprende» (8 dic)
 
-- **Lista de reproducción «Web»:** que Social Media la cree en el canal de CTH y pase su enlace; se pone su ID en `LISTA_WEB` de `.github/workflows/shorts-youtube.yml`. Mientras tanto salen todos los Shorts menos `jratgTBm6Ls` (portada con una úlcera avanzada).
+- ~~**Lista de reproducción «Web».**~~ **Hecho el 9 dic:** Social Media la creó (`PLaPXRoqKKLoQ`, pública, del canal de CTH) y su ID está en `LISTA_WEB`. Trae cuatro Shorts, todos ya visibles en la web; salen los otros tres que se mostraban (`HXsay8y9SsI`, `BdNmikHXK9w` y `pMiFZZbto0I`). Para que uno aparezca, Social Media lo agrega a la lista.
 - **Primera corrida de la tarea:** hecha el 8 dic, terminó bien sin commit (la lista estaba al día). Falta comprobar, con el primer Short nuevo, que la tarea puede escribir y que GitHub Pages publica su commit. Si da error de permisos: Settings › Actions › General › Workflow permissions › «Read and write».
-- **Mensaje a Social Media:** enviado el 8 dic (crear la lista «Web» pública y subir a YouTube los Shorts de Instagram). Esperando el enlace de la lista.
+- ~~**Mensaje a Social Media.**~~ Enviado el 8 dic; respondido el 9 dic con la lista.
 - **Los títulos vienen de YouTube tal cual** (con emojis y, a veces, «lesiones por presión»). Si se quieren con las reglas de lenguaje del sitio, se corrigen en YouTube.
 - **El canal no publica desde el 27 sep.** La sección se mantiene al día solo si Social Media sigue subiendo los Shorts.
 - **Al migrar a Cloudflare:** cambiar la tarea por una función que lea la lista, sin commits, y permitir `i.ytimg.com` en la CSP.
@@ -157,7 +157,7 @@ Se envió el 19 nov con la planilla en Excel. Los puntos 1 a 9 están en la plan
 
 - Autorización de las personas que aparecen en el video y en las fotos (paciente y equipo).
 - Fotos de hospitales, clínicas, empresas o reuniones con aseguradoras para Corporativo.
-- **Casos reales (7 dic):** la Dra. Milagros los está editando, más cortos y sin datos clínicos innecesarios. El caso de la portada será el de una paciente del terremoto de La Guaira.
+- **Casos reales (7 dic):** la Dra. Milagros los está editando, más cortos y sin datos clínicos innecesarios. El caso de la portada será el de una paciente del terremoto de La Guaira. **9 dic:** los 11 casos del sitio actual se editan, no se retiran, y la Dra. Milagros enviará otros nuevos.
 - **Video de inicio (Jenny, 19 nov):** reemplaza al video actual de la Unidad. Debe mostrar las dos sedes (San Bernardino y Altamira) y la unidad móvil. En los textos de la web se sigue diciendo «atención domiciliaria» (decisión del 30 oct). Necesita la autorización de las personas que aparecen.
 - **Videos de casos clínicos reales (Jenny, 19 nov):** pueden ser varios, para «Historias reales». Cada caso necesita título y resumen validados por la Dra. Milagros Jaimes, el consentimiento escrito del paciente y aviso antes de mostrar imágenes sensibles. Con varios videos, la sección cambia de diseño (hoy tiene un caso y un testimonio).
 - ~~**Aprende con videos de Instagram (Jenny, 19 nov):** la sección «Aprende sobre el cuidado de heridas» usará videos ya publicados en Instagram. Falta la lista de videos (enlaces) y un título para cada uno; decidir si reemplazan o se suman a los artículos del blog actual (cuyas rutas se conservan por SEO) y si los videos se incrustan desde Instagram o se suben a la web.~~ **Reemplazado el 8 dic:** los videos de «Aprende» son los Shorts de YouTube y se actualizan solos (ver «Shorts de YouTube en Aprende»). Sigue abierto: los artículos del blog quedan debajo y sus rutas se conservan.

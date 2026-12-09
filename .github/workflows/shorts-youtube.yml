@@ -20,10 +20,10 @@ jobs:
     runs-on: ubuntu-latest
     env:
       CANAL: UC2JZ2Y65wNYozIfnQ9vyWOQ
-      # ID de la lista de reproducción «Web» del canal. Mientras esté vacío se usan
-      # todos los Shorts del canal menos los de EXCLUIR.
-      LISTA_WEB: ""
-      # Shorts que no van en la web mientras no exista la lista «Web»
+      # ID de la lista de reproducción «Web» del canal (creada por Social Media el 9 dic).
+      # Si se deja vacío se usan todos los Shorts del canal menos los de EXCLUIR.
+      LISTA_WEB: "PLaPXRoqKKLoQ"
+      # Shorts que no van en la web aunque alguien los agregue a la lista
       # (jratgTBm6Ls: la portada muestra una úlcera avanzada).
       EXCLUIR: "jratgTBm6Ls"
     steps:

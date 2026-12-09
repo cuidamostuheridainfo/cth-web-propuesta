@@ -239,3 +239,9 @@ Reemplaza, solo para los productos, «la web no vende ni muestra precios» (11 n
 - **SEO, datos para Google y preguntas frecuentes se preparan ya**, antes de la migración, con los datos de Search Console, como en la Cumbre. No tocan el sitio actual de Shopify.
 - **Search Console de CTH en la cuenta de Jenny** (la de la Cumbre y Ethical Shields AI), para no manejar tantas cuentas. Al verificar, la cuenta de CTH se agrega como usuario con permiso «Completo», de respaldo.
 - **Acceso al DNS de cuidamostuherida.com:** Jenny tiene acceso delegado «Domains Only» a la cuenta de GoDaddy de Greg, donde está el dominio (7 dic). Sin acceso a compras.
+
+## Casos clínicos, preguntas frecuentes y lista «Web» (9 dic 2026, Jenny)
+
+- **Casos clínicos (D6):** los 11 casos del sitio actual no se retiran. Se editan y se suman los nuevos que enviará la Dra. Milagros Jaimes.
+- **Preguntas frecuentes, repartidas en tres:** servicios, en la página de preguntas frecuentes; productos, en la descripción de cada subfamilia del catálogo; cuidados, en los artículos que se conservan, con validación de la Dra. Milagros.
+- **Lista «Web» de YouTube:** existe desde el 9 dic (`PLaPXRoqKKLoQ`). Desde ahora solo salen en «Aprende» los Shorts que Social Media agregue a esa lista.
