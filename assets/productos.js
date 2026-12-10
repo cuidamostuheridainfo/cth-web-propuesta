@@ -51,12 +51,28 @@ window.CTH_CATALOGO = {
           {
             id: 'silicone-con-borde',
             nombre: 'Silicone con borde',
-            foto: 'assets/productos/covawound-silicone-con-borde.png',
-            descripcion: 'Apósito de espuma de silicona suave, absorbente y autoadherente, con borde: el adhesivo de silicona no se pega al lecho de la herida. Incluye formatos para talón y sacro. Para heridas con exudado moderado a abundante, como úlceras por presión, de pierna y de pie, quemaduras superficiales y de espesor parcial, y heridas traumáticas y quirúrgicas.',
+            // Nombre como en Shopify; texto preparado con la descripción del fabricante y la ficha de Shopify, aprobado por
+            // Jenny (10 dic). Sin «alivia el dolor» ni «acelera la cicatrización» (por confirmar con la Dra. Milagros).
+            titulo: 'CovaWound™ Silicone con borde',
+            subtitulo: 'Apósito autoadhesivo de suave espuma de silicona',
+            // Fotos de la ficha de Shopify (10 dic): 1.ª fija, en uso en el talón; 2.ª, la de la presentación;
+            // 3.ª, en uso; 4.ª, detalle de la cara de silicona. No va la de la caja: es la de 10 × 10 cm, que no está en la lista.
+            foto: 'assets/productos/covawound-silicone-con-borde-ambiente.jpg',
+            fotoPresentacion: '1012530',
+            fotos: ['assets/productos/covawound-silicone-con-borde-en-uso-ambiente.jpg', 'assets/productos/covawound-silicone-con-borde-detalle.jpg'],
+            descripcion: 'Apósito de espuma con borde adhesivo de silicona para heridas con exudado moderado a abundante.\n' +
+              '# Beneficios\n' +
+              '* Absorbe el exudado. La espuma retiene el líquido de la herida y ayuda a evitar que la piel de alrededor se macere.\n' +
+              '* Retiro suave. El adhesivo de silicona no se pega al lecho de la herida y se retira sin dañar el tejido nuevo.\n' +
+              '* Protege la herida. La capa exterior es una barrera contra los líquidos y la contaminación externa.\n' +
+              '* Se fija solo. El borde adhesivo facilita la colocación.\n' +
+              '* Formatos para talón y sacro. Se adaptan a dos zonas donde son frecuentes las úlceras por presión.\n' +
+              '# Usos\n' +
+              'Úlceras por presión, de pierna y de pie, zonas donantes de piel, quemaduras superficiales y de espesor parcial, y heridas traumáticas y quirúrgicas.',
             productos: [
-              { codigo: '1012026', nombre: 'Talón · 20 cm × 26,5 cm', precio: 31.47, existencia: 'disponible' },
-              { codigo: '1012530', nombre: '25 cm × 30 cm', precio: 72.63, existencia: 'disponible' },
-              { codigo: '1051517', nombre: 'Sacro · 15 cm × 17 cm', precio: 33.89, existencia: 'disponible' }
+              { codigo: '1012026', foto: 'assets/productos/covawound-silicone-con-borde-talon.jpg', nombre: 'Talón · 20 cm × 26,5 cm', precio: 31.47, existencia: 'disponible' },
+              { codigo: '1012530', foto: 'assets/productos/covawound-silicone-con-borde-aposito.jpg', nombre: '25 cm × 30 cm', precio: 72.63, existencia: 'disponible' },
+              { codigo: '1051517', foto: 'assets/productos/covawound-silicone-con-borde-sacro.jpg', nombre: 'Sacro · 15 cm × 17 cm', precio: 33.89, existencia: 'disponible' }
             ]
           },
           {
