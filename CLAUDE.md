@@ -34,6 +34,8 @@ Al terminar cada sesión: actualizar `ESTADO.md`, `PENDIENTES.md` y `DECISIONES-
 | Fotos de producto con IA (Covalon; desde el 7 dic) | Este repositorio: `trabajo/` (leer `trabajo/README.md`). Perfil de marca en `trabajo/marcas/covalon.json`; cada pieza en su carpeta con la foto real, `prompts.md` y los resultados. No es parte de la web |
 | Exportación de Search Console (16 meses, 8 dic; datos internos, no va al repositorio) | `C:\Users\Jenny Lopez\Documents\CTH WEB\linea-base-search-console` |
 | Canal de YouTube de CTH (Shorts de «Aprende») | https://www.youtube.com/@Cuidamostuherida (`UC2JZ2Y65wNYozIfnQ9vyWOQ`) |
+| Textos por validar con la Dra. Milagros (9 dic) | Docs de Claude: «CTH — Preguntas frecuentes para revisar» (https://claude.ai/artifact/4pu71gSXBqzqUMFiCdVA4F) y «CTH — Artículo ¿Qué es un apósito? (borrador)» (https://claude.ai/artifact/JJBbthPspHbeZynMxDJjVU) |
+| Tabulador de consultas de CTH (precios de los servicios) | Drive, documento de la Dra. Milagros del 11 ago. Los montos no van en este repositorio ni en la web |
 | Sitio actual | cuidamostuherida.com (Shopify) |
 | Sitio final | Cloudflare Pages, proyecto propio de CTH en la cuenta del grupo. Se migra después de la Cumbre |
 
@@ -51,7 +53,7 @@ Al terminar cada sesión: actualizar `ESTADO.md`, `PENDIENTES.md` y `DECISIONES-
 - **Tono:** «tú» para pacientes; «usted» para instituciones queda pendiente de confirmar.
 - **Accesibilidad:** cada animación respeta «reducir movimiento»; contraste mínimo AA (ver identidad visual en el documento de diseño).
 - **Cambios:** se edita el HTML de este repositorio, se prueba en escritorio y en teléfono (390 px), y se sube a `main`. GitHub Pages publica solo en 1 o 2 minutos.
-- **Commits:** Jenny decide cuándo. Mensajes en español. **Única excepción (8 dic):** la tarea programada «Shorts de YouTube» (`.github/workflows/shorts-youtube.yml`) hace commits sola, cada hora y solo si cambió la lista, en `assets/shorts.js`. Por eso, **antes de subir cambios, traer primero lo del repositorio** (pull): si no, GitHub rechaza la subida.
+- **Commits:** Jenny decide cuándo. Mensajes en español. **Única excepción (8 dic):** la tarea programada «Shorts de YouTube» (`.github/workflows/shorts-youtube.yml`) hace commits sola, solo si cambió la lista (está programada cada hora, pero GitHub la corre mucho menos), en `assets/shorts.js`. Por eso, **antes de subir cambios, traer primero lo del repositorio** (pull): si no, GitHub rechaza la subida.
 - **Ethical Shields Group:** las piezas comunes (encabezado del grupo, pie, sección del ecosistema y puentes) siguen la regla del grupo del 19 nov (ver paso 6 del ritual). En CTH, el encabezado y el pie del grupo se ven siempre (pedido de Jenny el 19 nov; decisión cerrada el 20 nov, no se vuelve a preguntar); la sección del ecosistema, los puentes y el bloque del grupo en Corporativo siguen reservados e invisibles hasta la migración a Cloudflare Pages. Todo cambio en CTH que afecte a las otras marcas se anota en el «Registro de cambios» del plan común.
 
 ## Estructura del código

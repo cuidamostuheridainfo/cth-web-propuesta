@@ -16,9 +16,9 @@ Reglas vigentes (no se reabren): se conservan las rutas del blog `/blogs/aprenda
 | Blog y artículos | 1 + 32 | Se conservan con la misma ruta (decidido). Hay que crear las 33 páginas en el sitio nuevo |
 | Productos con ficha en la propuesta | 5 | Se conservan (D1) |
 | Productos Covalon y Platsul sin ficha | 11 | Dependen del catálogo (D1, D3) |
-| Productos de minoristas | 16 | 410 (retirados el 30 oct), salvo que Search Console muestre visitas o enlaces |
+| Productos de minoristas | 16 | 410 (decidido el 9 dic: CTH ya no los ofrece) |
 | Colecciones | 25 | 20 con 301 (19 a `/productos` y `frontpage` a la portada) y 5 de minoristas con 410 |
-| Páginas | 20 | 9 con 301 a su equivalente; 11 casos clínicos por decidir (D6) |
+| Páginas | 20 | 9 con 301 a su equivalente; 11 casos clínicos se conservan, editados (D6, 9 dic) |
 
 ## Decisiones que hacen falta
 
@@ -27,14 +27,14 @@ Reglas vigentes (no se reabren): se conservan las rutas del blog `/blogs/aprenda
   - B: ruta nueva y 301 desde la de Shopify.
 - **D2. La tienda de Shopify después de la migración: decidido (24 nov).** Al publicar la web nueva, **CTH deja de vender en línea por Shopify** y todas las compras se atienden por WhatsApp. La cuenta y la tienda se conservan por el historial y los pagos (decisión del mismo día). No hace falta un subdominio para la tienda: los productos, las colecciones y «¿Cómo comprar?» siguen el inventario (catálogo nuevo o 410). Antes de cambiar el dominio, cerrar los pedidos y pagos pendientes.
 - **D3. Catálogo completo.** Hay 11 productos de Covalon y Platsul sin ficha. Depende de la planilla (fila 11): con ficha, se conservan; sin ficha, 301 a `/productos`. (7 dic: el catálogo ya tiene todos los productos de Covalon y Platsul de las listas de CTH, por subfamilia; D3 se resuelve junto con D1.)
-- **D4. Artículos con el mismo tema.** Tres artículos sobre la diferencia entre gasa y apósito, y dos sobre colágeno y cicatrización. Con Search Console se decide si se unen (301 al que tenga más visitas) o se quedan los dos.
+- **D4. Artículos con el mismo tema.** Tres artículos sobre la diferencia entre gasa y apósito, y dos sobre colágeno y cicatrización. Con Search Console se decide si se unen (301 al que tenga más visitas) o se quedan los dos. **Cerrado el 9 dic:** ver «Datos de Search Console».
 - **D5. Página de privacidad.** El sitio nuevo no la tiene: el enlace del pie va a `#inicio`. Shopify tiene `/pages/privacy` y `/policies/privacy-policy`. Hace falta la página y el texto vigente de CTH.
-- **D6. Casos clínicos (11 páginas).** Ejemplos: «Úlcera por presión sacra grado IV» y «Quemadura de tercer grado». Opciones:
+- **D6. Casos clínicos (11 páginas).** Ejemplos: «Úlcera por presión sacra grado IV» y «Quemadura de tercer grado». **Cerrado el 9 dic:** se editan y se conservan. Opciones que se vieron:
   - conservarlos como páginas propias, con la validación de la Dra. Milagros y el consentimiento de cada paciente;
   - 301 a «Historias reales» (para Google equivale a la portada);
   - 410.
 
-## Datos de Search Console (8 dic)
+## Datos de Search Console (8 dic) y decisiones (9 dic)
 
 Exportación de 16 meses (fuera del repositorio: `Documents\CTH WEB\linea-base-search-console`). Cambia esto en el mapa:
 

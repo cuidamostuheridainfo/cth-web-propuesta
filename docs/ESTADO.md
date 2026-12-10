@@ -1,11 +1,11 @@
 # ESTADO — Rediseño web de CTH
 
-Última actualización: 8 dic 2026, tarde (Search Console analizado, Shorts de YouTube, fotos de especialistas y cuatro productos con nombre, texto y galería).
+Última actualización: 9 dic 2026, tarde (decisiones de Search Console cerradas, preguntas frecuentes en 12, cuatro especialistas, Atención domiciliaria completa con carrusel de fotos).
 
 ## Dónde estamos
 
 - **Fase actual:** propuesta de diseño con el inicio en **cuatro módulos** y **siete landing pages**. El 11 nov entraron las primeras respuestas de CTH y el texto de la Dra. Milagros sobre el equipo y los equipos (láser, fisiatría con láser, ecografía y Doppler).
-- **Publicada en:** https://cuidamostuheridainfo.github.io/cth-web-propuesta/ (con `noindex`). Último commit publicado: `00779fb` (8 dic): CovaWound Alginate sin plata con foto en uso como principal; el cierre del 8 dic va en un commit aparte. El 8 dic hubo 12 commits (de `b67e9ef` a `00779fb`, ver `BITACORA.md`). Antes, `dffc0d7` (7 dic, video del inicio en pausa), `1cdd44d` (7 dic, los 22 precios que faltaban), `a58d58a` (7 dic, descripciones del fabricante y «Ver más»; también subió la carpeta `trabajo/`) y `50cff19` (4 dic, catálogo por niveles). El 4 dic se hizo por error en `cumbre-web` el commit `c89f1cc` con el mensaje de CTH; su contenido son documentos de la Cumbre (ver `BITACORA.md`).
+- **Publicada en:** https://cuidamostuheridainfo.github.io/cth-web-propuesta/ (con `noindex`). Último commit publicado: `76637d4` (9 dic); el cierre del 9 dic va en un commit aparte. El 9 dic hubo seis commits (de `963d1d0` a `76637d4`, ver `BITACORA.md`). El 8 dic se cerró con `47f54be`. El 8 dic hubo 12 commits (de `b67e9ef` a `00779fb`, ver `BITACORA.md`). Antes, `dffc0d7` (7 dic, video del inicio en pausa), `1cdd44d` (7 dic, los 22 precios que faltaban), `a58d58a` (7 dic, descripciones del fabricante y «Ver más»; también subió la carpeta `trabajo/`) y `50cff19` (4 dic, catálogo por niveles). El 4 dic se hizo por error en `cumbre-web` el commit `c89f1cc` con el mensaje de CTH; su contenido son documentos de la Cumbre (ver `BITACORA.md`).
 - **No se publica todavía como sitio final:** faltan contenido de CTH y las decisiones del comité.
 - **Documento de diseño completo:** Doc de Claude (enlace en `CLAUDE.md`), secciones 1 a 14. No se actualizó el 9 nov; la estructura vigente es la de este archivo y `DECISIONES-VIGENTES.md`.
 - **Propuesta del área corporativa (9 nov):** Doc de Claude «CTH Corporativo — Propuesta para desarrollar el área de servicios a empresas»: https://claude.ai/artifact/B64YgbKyJW7if5Zo7WPfvW. Es para presentarla a CTH; contiene análisis comercial interno y **no** se sube a este repositorio público.
@@ -13,6 +13,22 @@
 - **Hosting (19 nov):** el sitio final irá a Cloudflare Pages (plan gratuito), no a Netlify. Primero se migra la Cumbre; después, CTH.
 - El 9 nov se publicó la propuesta para la revisión del comité.
 - 11 nov: llegaron las respuestas a los puntos 2, 3 y parte del 4 del mensaje del 30 oct (detalle en `PENDIENTES.md`). El logo del grupo quedó elegido el 16 nov (completado). El feedback de Social Media todavía no llega.
+
+## 9 dic 2026
+
+- **Search Console, las cuatro decisiones cerradas:**
+  - artículos repetidos: se unen los de colágeno; «¿Qué es un apósito?» se conserva como artículo propio (Google lo muestra para esa búsqueda, posición 5,7);
+  - casos clínicos: no se retiran, se editan y llegan otros nuevos de la Dra. Milagros;
+  - los 16 productos de minoristas: 410 al migrar;
+  - preguntas frecuentes: repartidas en servicios, productos y cuidados.
+- **Preguntas frecuentes:** 12 en una sola lista (antes 29, repartidas en siete temas). Los enlaces de otras páginas abren la pregunta que corresponde. Por validar con la Dra. Milagros: https://claude.ai/artifact/4pu71gSXBqzqUMFiCdVA4F.
+- **Artículo «¿Qué es un apósito?»:** borrador listo, por revisar Jenny y validar la Dra. Milagros: https://claude.ai/artifact/JJBbthPspHbeZynMxDJjVU.
+- **Especialistas:** se publican solo los cuatro con ficha de CTH; con los demás no hay acuerdo todavía.
+- **Atención domiciliaria:** textos de Jenny, página más corta y carrusel con dos fotos hechas con IA («Imagen ilustrativa»). Falta la foto real de la unidad móvil y las zonas.
+- **Lista «Web» de YouTube:** conectada; trae los siete Shorts que ya se mostraban. La tarea de GitHub no corre cada hora: puede tardar unas 12 horas o más.
+- **Sitio actual (Shopify):** 47 de 112 páginas llevan al número de Medical Shields (+58 414-9172701). Jenny está pidiendo confirmación antes de corregirlo.
+- **Archivos con versión:** `app.js` y `equipo.js` se cargan con `?v=`, para que el navegador no muestre copias viejas.
+- Pruebas a 1280 y 390 px después de cada cambio: sin errores ni desborde.
 
 ## 8 dic 2026
 
@@ -22,7 +38,7 @@
   - **los fragmentos de productos traen el 35 % de los clics** (958 de 2.702): la web nueva necesita datos de producto para Google (precio y disponibilidad);
   - Venezuela trae el 44 % de los clics; 72 % desde el teléfono;
   - el Excel trae las 1.000 consultas principales (906 clics); las páginas están completas.
-  - Decisiones que salen de esto (D4, D6, minoristas con visitas y reparto de las preguntas frecuentes): en `PENDIENTES.md`, con la recomendación de cada una. Siguen abiertas.
+  - Decisiones que salen de esto (D4, D6, minoristas con visitas y reparto de las preguntas frecuentes): en `PENDIENTES.md`, con la recomendación de cada una. Cerradas el 9 dic.
 - **Shorts de YouTube en «Aprende»** (`b67e9ef`): tarjetas de los Shorts del canal de CTH (@Cuidamostuherida), actualizadas solas cada hora por una tarea programada de GitHub (única excepción a la regla de commits, solo para `assets/shorts.js`). Primera corrida a mano: terminó bien. Social Media recibió el mensaje para crear la lista «Web» y subir los Shorts de Instagram.
 - **Especialistas** (`4585c3c`): fotos (recortadas de las piezas de CTH) y días y horarios de la Dra. Milagros Jaimes, el Dr. Pedro Hinojosa, la Dra. Risnel Cedeño y la Lic. Zerimar Fernández. El horario va sin sede (se acuerda al agendar).
 - **Catálogo:** cuatro subfamilias con el nombre de Shopify (título y subtítulo), el texto de Jenny por secciones y galería de fotos: ColActive® PLUS Ag, ColActive® PLUS (sin plata), CovaWound™ Alginate Ag y CovaWound™ Alginate. Cuatro fotos con IA en Magnific (260 créditos): ColActive® PLUS sin plata en ambiente y las dos de CovaWound Alginate en uso sobre una pierna, sin herida a la vista. La galería muestra la foto de la presentación al abrir cada producto. Se corrigió el aviso de precios, que salía dos veces.
@@ -78,7 +94,7 @@
 | Página | Módulo | Código de WhatsApp |
 |---|---|---|
 | `corporativo.html` | Corporativo e instituciones (Empresas, Aseguradoras, Instituciones, Hospitales clínicas y cirujanos, cómo trabajamos, formulario de propuesta) | `WEB-CORPORATIVO` |
-| `unidad.html` | Cuidamos tu herida (sedes, qué atendemos, láser para heridas, ecografía y Doppler con jornadas, unidad multidisciplinaria con los nueve especialistas, cómo y dónde te atendemos) | `WEB-UNIDAD` (jornadas: `WEB-ECOGRAFIA`) |
+| `unidad.html` | Cuidamos tu herida (sedes, qué atendemos, láser para heridas, ecografía y Doppler con jornadas, unidad multidisciplinaria con los cuatro especialistas publicados, cómo y dónde te atendemos) | `WEB-UNIDAD` (jornadas: `WEB-ECOGRAFIA`) |
 | `atencion-domiciliaria.html` | Cuidamos tu herida | `WEB-DOMICILIO` |
 | `telemedicina.html` | Cuidamos tu herida | `WEB-TELEMEDICINA` |
 | `prevencion-de-complicaciones.html` | Prevención y cuidado de la piel (con láser y ecografía en la prevención) | `WEB-PREVENCION` |
@@ -107,9 +123,10 @@ Revisión del 11 nov: las nueve páginas sin enlaces internos rotos, sin errores
 3. Presentar a CTH la propuesta del área corporativa.
 4. Completar productos, fichas y demás contenido con las respuestas de la planilla del 19 nov. **Productos:** catálogo publicado con los 74 precios (7 dic) y las descripciones del fabricante; faltan el permiso de CTH para las fotos (Jenny ya lo pidió), quién atiende los pedidos `WEB-PEDIDO` y los tres textos por confirmar.
 4b. **Propuesta para la gerencia (4 dic):** presentarla y conseguir las respuestas de José Alberto (empresa CTH en GESPRO, tienda, enlaces, kits, clave de lectura) y las decisiones de la gerencia (formas de pago, entrega, atención, lista de precios).
-4c. **SEO, datos para Google y preguntas frecuentes (7 dic):** se preparan antes de migrar, como en la Cumbre. **Exportación de 16 meses hecha y analizada el 8 dic.** Falta que Jenny decida D4, D6, los minoristas con visitas y el reparto de las preguntas frecuentes (`PENDIENTES.md`); después se escriben las preguntas frecuentes y los datos para Google.
+4c. **SEO, datos para Google y preguntas frecuentes:** las cuatro decisiones quedaron cerradas el 9 dic y las preguntas de servicios están en la página. Siguen: cuenta de CTH como usuario en Search Console, revisar el TXT `bCZRo9S5`, los datos para Google y las preguntas de productos y cuidados.
 4d. **Catálogo producto por producto (8 dic):** nombre de Shopify, texto de Jenny y fotos. Hechos ColActive® PLUS (con y sin plata) y CovaWound™ Alginate (con y sin plata); siguen las demás subfamilias.
-5. Inventario SEO y mapa de redirecciones: **inventario hecho el 24 nov** (`docs/MIGRACION-CTH.md` y `docs/seo/inventario-shopify.tsv`, 111 direcciones con su propuesta). Faltan las decisiones D1 y D3 a D6 (D4 y D6 ya tienen datos y recomendación desde el 8 dic) y los datos del administrador de Shopify; después se arma `_redirects`.
+4e. **Páginas con beneficios vacíos (9 dic):** Atención domiciliaria completa; sigue Telemedicina y después las demás, con el mismo método (texto de Jenny y página más corta).
+5. Inventario SEO y mapa de redirecciones: **inventario hecho el 24 nov** (`docs/MIGRACION-CTH.md` y `docs/seo/inventario-shopify.tsv`, 111 direcciones con su propuesta). Faltan las decisiones D1, D3 y D5 (D4 y D6, cerradas el 9 dic) y los datos del administrador de Shopify; después se arma `_redirects`.
 6. Al migrar CTH a Cloudflare Pages (después de la Cumbre): evaluación de seguridad de los datos médicos, envío de los formularios y aplicación de las piezas del grupo.
 
 ## Fases del proyecto

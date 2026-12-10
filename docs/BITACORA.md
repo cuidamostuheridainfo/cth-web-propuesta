@@ -119,3 +119,18 @@
 - Pruebas: después de cada cambio, en un servidor local con Playwright (1280, 1024, 390 y 320 px según el caso): sin errores de JavaScript ni desborde (salvo los 4 px de 320 px que ya estaban).
 - Commits del día (Jenny): `b67e9ef`, `4585c3c`, `ca9e715`, `a11818f`, `3c2cbd2`, `004a566`, `36632d6`, `3cbb27a`, `8569f7d`, `292a1e4`, `c3e1e3f` y `00779fb`. El cierre va en un commit aparte.
 
+## 9 dic 2026
+
+- Ritual de inicio. Del grupo, nada nuevo que copiar; el Registro de cambios del plan común sigue en el 24 nov. El commit `c89f1cc` de cumbre-web ya está anotado allá (su `ESTADO.md`, 8 dic): cerrado.
+- Search Console: Jenny cerró D4, D6, minoristas y preguntas frecuentes. Corrección propia: se había recomendado unir `diferencias-aposito-gasa` por su dirección; al leerlo, su tema es «¿Qué es un apósito?», y Search Console confirmó que sale por esa búsqueda. Se conserva.
+- Lista «Web» de YouTube: ID puesto en la tarea y corrida a mano (la 4, en verde, «Sin cambios»). Al principio traía cuatro Shorts; Social Media agregó los otros tres el mismo día. Revisado el historial: GitHub corrió la tarea sola dos veces en un día, no cada hora.
+- Sitio actual: revisadas las 112 páginas de Shopify (solo lectura). El +58 414-9172701, de Medical Shields, está en 47: en 35 detrás del número correcto y en 12 artículos a la vista. No se cambió nada.
+- Preguntas frecuentes: primero 34 (siete nuevas de servicios y dos unidas), luego 35 con la de la valoración antes de una cirugía; Jenny las revisó con Codex y quedaron en 12, con ajustes: palabras que la gente busca, direcciones a la vista, prevención en pacientes de alto riesgo, aviso de los medicamentos Platsul y cuándo ir a una emergencia. La primera consulta, según el tabulador de la Dra. Milagros, sin montos.
+- Especialistas: se quitaron cinco de `assets/equipo.js` (sin acuerdo todavía) y las tres especialidades que quedaban vacías. El texto del láser con «infectología» se queda (Jenny).
+- Artículo «¿Qué es un apósito?»: borrador en un Doc, con fuentes.
+- Atención domiciliaria: textos de Jenny; sale «Para quién es» y se llena «Qué hacemos en tu casa». Carrusel nuevo (`data-carrusel` en `assets/app.js`).
+- Fotos con IA en Magnific (GPT 2.6, 405 créditos, cada una aprobada por Jenny): talón v1, descartada (pie torcido y con cuatro dedos); talón v2, en uso; brazo, en uso, con el logo de la bata reemplazado por el real. Se usó solución salina en lugar de agua oxigenada y no se puso la fecha de vencimiento.
+- El carrusel publicado mostraba una sola foto en el navegador de Jenny por una copia vieja de `app.js`: `app.js` y `equipo.js` llevan ahora `?v=`.
+- Nada de hoy se anotó en el Registro de cambios del plan común. Queda por confirmar con Jenny lo del 4 dic.
+- Pruebas con Playwright a 1280 y 390 px (el carrusel, también a 320 px): sin errores de JavaScript ni desborde.
+- Commits del día (Jenny): `963d1d0`, `927e655`, `e5f2daa`, `5bb57f2`, `47d662f` y `76637d4`. El cierre va en un commit aparte.
