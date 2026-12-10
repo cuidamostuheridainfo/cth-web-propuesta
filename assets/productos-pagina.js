@@ -85,22 +85,26 @@
       ? 'width: 100%; height: 100%; object-fit: cover; display: block;'
       : lleno ? 'width: 100%; height: 100%; object-fit: contain; display: block; background: #FFFFFF;'
       : 'max-width: 82%; max-height: 82%; object-fit: contain; display: block; border-radius: 12px;';
-    return '<div class="' + (clase || '') + '" style="' + base + '"><img src="' + esc(src) + '" alt="' + esc(alt) + '" loading="lazy" style="' + img + '"></div>';
+    // Foto hecha con IA que lo indica en su nombre («…-ilustrativa-…»): lleva el rótulo en la foto grande (10 dic).
+    var rotuloIA = lleno && /-ilustrativa-/i.test(src)
+      ? '<span style="position: absolute; left: 10px; bottom: 10px; padding: 3px 10px; border-radius: 999px; background: rgba(1,52,81,.78); color: #FFFFFF; font-size: 12px;">Imagen ilustrativa</span>' : '';
+    return '<div class="' + (clase || '') + '" style="' + base + (rotuloIA ? ' position: relative;' : '') + '"><img src="' + esc(src) + '" alt="' + esc(alt) + '" loading="lazy" style="' + img + '">' + rotuloIA + '</div>';
   }
   // Foto de la subfamilia y, si hay más (campo fotos), miniaturas que la cambian (8 dic).
-  function galeria(s, alt) {
+  // propias (10 dic): las fotos de un producto (campo fotos del producto); se ven dentro de su tarjeta al abrirlo.
+  function galeria(s, alt, propias) {
     // 2.ª foto: la de la presentación (8 dic). Cambia al abrir un producto que tenga foto.
     var conFoto = s.productos.filter(function (x) { return x.foto; });
     var pres = conFoto.filter(function (x) { return x.codigo === s.fotoPresentacion; })[0] || conFoto[0];
-    var lista = [s.foto].concat(pres ? [pres.foto] : [], s.fotos || []).filter(Boolean);
-    var iPres = pres ? 1 : -1;
-    if (lista.length < 2) return '<div style="flex: 0 0 140px; max-width: 140px;">' + foto(s.foto, alt, 140) + '</div>';
+    var lista = propias || [s.foto].concat(pres ? [pres.foto] : [], s.fotos || []).filter(Boolean);
+    var iPres = pres && !propias ? 1 : -1;
+    if (lista.length < 2 && !propias) return '<div style="flex: 0 0 140px; max-width: 140px;">' + foto(s.foto, alt, 140) + '</div>';
     return '<div class="galeria" style="flex: 0 0 200px; max-width: 200px; display: flex; flex-direction: column; gap: 10px;">' +
       '<div class="galeria-principal">' + foto(lista[0], alt, 200, '', true) + '</div>' +
-      '<div style="display: flex; gap: 8px;">' + lista.map(function (src, i) {
+      (lista.length < 2 ? '' : '<div style="display: flex; gap: 8px;">' + lista.map(function (src, i) {
         return '<button type="button" class="galeria-mini' + (i === iPres ? ' galeria-pres' : '') + '" data-src="' + esc(src) + '" aria-label="Ver foto ' + (i + 1) + ' de ' + lista.length + '" aria-pressed="' + (i ? 'false' : 'true') + '" style="flex: 1 1 0; height: 56px; padding: 0; border-radius: 10px; border: 2px solid ' + (i ? '#C9D9DE' : '#167E89') + '; background: #F4F8F9; overflow: hidden; cursor: pointer;">' +
           '<img src="' + esc(src) + '" alt="" loading="lazy" style="width: 100%; height: 100%; object-fit: ' + (/-ambiente\./i.test(src) ? 'cover' : 'contain') + '; display: block;"></button>';
-      }).join('') + '</div></div>';
+      }).join('') + '</div>') + '</div>';
   }
   function tarjeta(href, img, nombre, detalle, precio) {
     return '<a href="' + href + '" class="prod-card" style="display: flex; flex-direction: column; gap: 12px; padding: 14px; border-radius: 18px; border: 1px solid #C9D9DE; background: #FFFFFF; color: #013451; text-decoration: none;">' +
@@ -156,55 +160,72 @@
   document.title = grupo + ' · Productos · CTH · Propuesta para revisión';
   var partes = [RAIZ, { t: marca.nombre, href: url(marca.id) }].concat(una ? [{ t: fam.nombre }] : [{ t: fam.nombre, href: url(marca.id, fam.id) }, { t: sub.nombre }]);
   var volver = una ? { t: marca.nombre, href: url(marca.id) } : { t: fam.nombre, href: url(marca.id, fam.id) };
-  var desc = sub.descripcion ? esc(sub.descripcion) : '[Descripción según la ficha del fabricante]';
-  // «Ver más» (Jenny, 7 dic): se ve la primera oración; el resto se abre con el botón. Los avisos
-  // («No se usa…», «Medicamento:…») se ven siempre.
-  var descHtml = '<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #514C4C;">' + desc + '</p>';
-  var pStyle = 'margin: 0; font-size: 15px; line-height: 1.6; color: #514C4C;';
-  if (sub.descripcion && sub.descripcion.indexOf('\n') >= 0) {
-    // Descripción por líneas (8 dic). La primera línea se ve; las demás se abren con «Ver más».
-    //   «# Título»       → subtítulo de sección
-    //   «* Rótulo. Texto» → punto de una lista (el rótulo en negrita)
-    //   «! Texto»        → aviso que se ve siempre (contraindicaciones)
-    //   «Rótulo. Texto»  → párrafo con el rótulo en negrita («Usos.»)
-    var lineas = sub.descripcion.split('\n').map(function (l) { return l.trim(); }).filter(Boolean);
-    var rotulo = function (l) {
-      var m = l.match(/^([^.]{1,40})\.\s+(.*)$/);
-      return m ? '<strong style="color: #013451;">' + esc(m[1]) + '.</strong> ' + esc(m[2]) : esc(l);
-    };
-    var bloques = function (ls) {
-      var h = '', lista = [];
-      var cierra = function () {
-        if (lista.length) h += '<ul style="' + pStyle + ' padding-left: 20px; display: flex; flex-direction: column; gap: 4px;">' + lista.join('') + '</ul>';
-        lista = [];
+  // Usos por presentación (Jenny, 10 dic): si el producto lleva «usos», reemplaza el texto de la sección «# Usos»
+  // de la descripción de la subfamilia (por ejemplo, el formato para el sacro solo se usa en esa zona).
+  function textoDe(p) {
+    if (!p.usos || !sub.descripcion) return sub.descripcion;
+    var dentro = false, out = [];
+    sub.descripcion.split('\n').forEach(function (l) {
+      if (/^#\s+/.test(l)) {
+        dentro = /^#\s+Usos\s*$/.test(l);
+        out.push(l);
+        if (dentro) out.push(p.usos);
+      } else if (!dentro || /^!\s+/.test(l)) out.push(l);
+    });
+    return out.join('\n');
+  }
+  function descripcionHtml(texto) {
+    var desc = texto ? esc(texto) : '[Descripción según la ficha del fabricante]';
+    // «Ver más» (Jenny, 7 dic): se ve la primera oración; el resto se abre con el botón. Los avisos
+    // («No se usa…», «Medicamento:…») se ven siempre.
+    var descHtml = '<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #514C4C;">' + desc + '</p>';
+    var pStyle = 'margin: 0; font-size: 15px; line-height: 1.6; color: #514C4C;';
+    if (texto && texto.indexOf('\n') >= 0) {
+      // Descripción por líneas (8 dic). La primera línea se ve; las demás se abren con «Ver más».
+      //   «# Título»       → subtítulo de sección
+      //   «* Rótulo. Texto» → punto de una lista (el rótulo en negrita)
+      //   «! Texto»        → aviso que se ve siempre (contraindicaciones)
+      //   «Rótulo. Texto»  → párrafo con el rótulo en negrita («Usos.»)
+      var lineas = texto.split('\n').map(function (l) { return l.trim(); }).filter(Boolean);
+      var rotulo = function (l) {
+        var m = l.match(/^([^.]{1,40})\.\s+(.*)$/);
+        return m ? '<strong style="color: #013451;">' + esc(m[1]) + '.</strong> ' + esc(m[2]) : esc(l);
       };
-      ls.forEach(function (l) {
-        if (/^\*\s+/.test(l)) { lista.push('<li>' + rotulo(l.replace(/^\*\s+/, '')) + '</li>'); return; }
+      var bloques = function (ls) {
+        var h = '', lista = [];
+        var cierra = function () {
+          if (lista.length) h += '<ul style="' + pStyle + ' padding-left: 20px; display: flex; flex-direction: column; gap: 4px;">' + lista.join('') + '</ul>';
+          lista = [];
+        };
+        ls.forEach(function (l) {
+          if (/^\*\s+/.test(l)) { lista.push('<li>' + rotulo(l.replace(/^\*\s+/, '')) + '</li>'); return; }
+          cierra();
+          if (/^#\s+/.test(l)) h += '<p style="' + pStyle + ' margin-top: 6px; font-weight: 700; color: #013451;">' + esc(l.replace(/^#\s+/, '')) + '</p>';
+          else h += '<p style="' + pStyle + '">' + rotulo(l) + '</p>';
+        });
         cierra();
-        if (/^#\s+/.test(l)) h += '<p style="' + pStyle + ' margin-top: 6px; font-weight: 700; color: #013451;">' + esc(l.replace(/^#\s+/, '')) + '</p>';
-        else h += '<p style="' + pStyle + '">' + rotulo(l) + '</p>';
-      });
-      cierra();
-      return h;
-    };
-    var avisosL = lineas.filter(function (l) { return /^!\s+/.test(l); }).map(function (l) { return l.replace(/^!\s+/, ''); });
-    var cuerpo = lineas.filter(function (l) { return !/^!\s+/.test(l); });
-    descHtml = '<div style="display: flex; flex-direction: column; gap: 8px;">' + '<p style="' + pStyle + '">' + esc(cuerpo[0]) + '</p>' +
-      (cuerpo.length > 1
-        ? '<div class="desc-mas" hidden><div style="display: flex; flex-direction: column; gap: 8px;">' + bloques(cuerpo.slice(1)) + '</div></div>' +
-          '<p style="' + pStyle + '"><button type="button" class="ver-mas" aria-expanded="false" style="border: 0; background: none; padding: 0; font: inherit; font-weight: 700; color: #167E89; text-decoration: underline; cursor: pointer;">Ver más</button></p>'
-        : '') +
-      (avisosL.length ? '<p style="' + pStyle + '">' + esc(avisosL.join(' ')) + '</p>' : '') + '</div>';
-  } else if (sub.descripcion) {
-    var oraciones = sub.descripcion.match(/[^.]+(?:\.(?=\s|$)|$)/g).map(function (o) { return o.trim(); }).filter(Boolean);
-    var avisos = oraciones.filter(function (o) { return /^(No se usa|Medicamento:)/.test(o); });
-    var resto = oraciones.slice(1).filter(function (o) { return avisos.indexOf(o) < 0; });
-    if (resto.length) {
-      descHtml = '<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #514C4C;">' + esc(oraciones[0]) +
-        ' <span class="desc-mas" hidden>' + esc(resto.join(' ')) + '</span>' +
-        ' <button type="button" class="ver-mas" aria-expanded="false" style="border: 0; background: none; padding: 0; font: inherit; font-weight: 700; color: #167E89; text-decoration: underline; cursor: pointer;">Ver más</button></p>' +
-        (avisos.length ? '<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #514C4C;">' + esc(avisos.join(' ')) + '</p>' : '');
+        return h;
+      };
+      var avisosL = lineas.filter(function (l) { return /^!\s+/.test(l); }).map(function (l) { return l.replace(/^!\s+/, ''); });
+      var cuerpo = lineas.filter(function (l) { return !/^!\s+/.test(l); });
+      descHtml = '<div style="display: flex; flex-direction: column; gap: 8px;">' + '<p style="' + pStyle + '">' + esc(cuerpo[0]) + '</p>' +
+        (cuerpo.length > 1
+          ? '<div class="desc-mas" hidden><div style="display: flex; flex-direction: column; gap: 8px;">' + bloques(cuerpo.slice(1)) + '</div></div>' +
+            '<p style="' + pStyle + '"><button type="button" class="ver-mas" aria-expanded="false" style="border: 0; background: none; padding: 0; font: inherit; font-weight: 700; color: #167E89; text-decoration: underline; cursor: pointer;">Ver más</button></p>'
+          : '') +
+        (avisosL.length ? '<p style="' + pStyle + '">' + esc(avisosL.join(' ')) + '</p>' : '') + '</div>';
+    } else if (texto) {
+      var oraciones = texto.match(/[^.]+(?:\.(?=\s|$)|$)/g).map(function (o) { return o.trim(); }).filter(Boolean);
+      var avisos = oraciones.filter(function (o) { return /^(No se usa|Medicamento:)/.test(o); });
+      var resto = oraciones.slice(1).filter(function (o) { return avisos.indexOf(o) < 0; });
+      if (resto.length) {
+        descHtml = '<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #514C4C;">' + esc(oraciones[0]) +
+          ' <span class="desc-mas" hidden>' + esc(resto.join(' ')) + '</span>' +
+          ' <button type="button" class="ver-mas" aria-expanded="false" style="border: 0; background: none; padding: 0; font: inherit; font-weight: 700; color: #167E89; text-decoration: underline; cursor: pointer;">Ver más</button></p>' +
+          (avisos.length ? '<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #514C4C;">' + esc(avisos.join(' ')) + '</p>' : '');
+      }
     }
+    return descHtml;
   }
   var btn = 'display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 0 20px; border-radius: 999px; font-weight: 700; font-size: 16px; text-decoration: none; box-sizing: border-box; font-family: Roboto, Arial, sans-serif; cursor: pointer;';
   var btnCant = 'width: 42px; height: 42px; border-radius: 999px; border: 1px solid #C9D9DE; background: #FFFFFF; color: #013451; font-size: 21px; font-family: Roboto, Arial, sans-serif; cursor: pointer; display: flex; align-items: center; justify-content: center;';
@@ -234,8 +255,9 @@
   function detalle(p) {
     var nombre = grupo + ' · ' + p.nombre;
     return '<div style="display: flex; flex-wrap: wrap; gap: 18px 32px; padding-top: 16px;">' +
+        (p.fotos ? galeria(sub, nombre, p.fotos) : '') +
         '<div style="flex: 1 1 280px; min-width: 0; display: flex; flex-direction: column; gap: 10px;">' +
-          descHtml +
+          descripcionHtml(textoDe(p)) +
           '<p style="margin: 0; font-size: 15px; color: #013451;"><strong>Presentación:</strong> ' + esc(p.nombre) + ', por unidad</p>' +
           '<p style="margin: 0; font-size: 22px; font-weight: 700; color: #013451;">' + (p.precio != null ? usd(p.precio) + ' <span style="font-size: 15px; font-weight: 400; color: #514C4C;">por unidad</span>' : 'Consultar precio') + '</p>' +
           '<p style="margin: 0; font-size: 13px; color: #514C4C;">Código ' + esc(p.codigo) + '</p>' +
@@ -263,8 +285,9 @@
   }
   var gal = cat.querySelector('.galeria');
   function verFoto(b) {
-    gal.querySelector('.galeria-principal').innerHTML = foto(b.getAttribute('data-src'), grupo, 200, '', true);
-    gal.querySelectorAll('.galeria-mini').forEach(function (x) {
+    var g = b.closest('.galeria'); // la de arriba o la del producto abierto (10 dic)
+    g.querySelector('.galeria-principal').innerHTML = foto(b.getAttribute('data-src'), grupo, 200, '', true);
+    g.querySelectorAll('.galeria-mini').forEach(function (x) {
       var on = x === b;
       x.setAttribute('aria-pressed', on ? 'true' : 'false');
       x.style.borderColor = on ? '#167E89' : '#C9D9DE';
@@ -278,7 +301,7 @@
     b.querySelector('img').src = p.foto;
     verFoto(b);
   }
-  if (gal) gal.addEventListener('click', function (e) {
+  cat.addEventListener('click', function (e) {
     var b = e.target.closest ? e.target.closest('.galeria-mini') : null;
     if (b) verFoto(b);
   });
@@ -297,7 +320,7 @@
       it.querySelector('.prod-abrir').setAttribute('aria-expanded', 'true');
       it.querySelector('.prod-cta').textContent = 'Cerrar ▴';
       var d = it.querySelector('.prod-det'); d.innerHTML = detalle(p); d.hidden = false;
-      fotoDePresentacion(p);
+      if (!p.fotos) fotoDePresentacion(p);
       it.setAttribute('data-n', '1');
       if (it.scrollIntoView) it.scrollIntoView({ block: 'nearest' });
       return;
