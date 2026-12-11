@@ -134,3 +134,15 @@
 - Nada de hoy se anotó en el Registro de cambios del plan común. Queda por confirmar con Jenny lo del 4 dic.
 - Pruebas con Playwright a 1280 y 390 px (el carrusel, también a 320 px): sin errores de JavaScript ni desborde.
 - Commits del día (Jenny): `963d1d0`, `927e655`, `e5f2daa`, `5bb57f2`, `47d662f` y `76637d4`. El cierre va en un commit aparte.
+
+## 10 dic 2026
+
+- Ritual de inicio. Del grupo, nada nuevo que copiar; el Registro de cambios del plan común seguía en el 24 nov. No se pudo leer `cumbre-web/docs` (acceso no aprobado); no hizo falta para esta sesión.
+- Telemedicina: textos aprobados por Jenny, página más corta y foto con IA (GPT 2.6, 135 créditos; se borró una bandera que el modelo agregó). El botón «Preguntas frecuentes» abre la de telemedicina (`id="telemedicina"` nuevo en `preguntas-frecuentes.html`). Commit de Jenny `30c3c86`, que llevó también el cierre del 9 dic.
+- CovaWound Silicone con borde: texto preparado con la ficha del fabricante y la de Shopify, aprobado por Jenny; fotos de Shopify (`232f3d4`). Luego, a pedido de Jenny: usos propios para talón y sacro (campo `usos`), fotos propias por medida (campo `fotos`, dentro de la tarjeta abierta) e imagen con IA del sacro (GPT 2.6, 135 créditos, con la foto real de referencia; salió bien a la primera) (`86a727f`). Cambios de código en `assets/productos-pagina.js`.
+- Precios: Shopify cobra 30 % más que la lista de CTH en cinco productos comparados; la lista de Drive se llama «Lista de precios DISTRIBUIDOR». Jenny pregunta a CTH.
+- Silicone sin borde (fotos de medicalshields.com: la ficha de Shopify da 404), Silicone sin borde Lite (Shopify), Silicone con borde Lite (Medical Shields), Foam sin borde y con borde (Medical Shields y Shopify; se borró la fecha de vencimiento del sobre del talón), SuperAbsorbent, IV Clear® y SurgiClear® (Shopify y Medical Shields): textos aprobados por Jenny y fotos. IV Clear® y SurgiClear® llevan aviso de alergia, agregado por nosotras.
+- Respuestas de la Dra. Milagros (dos .docx): preguntas frecuentes aplicadas en la web y artículo corregido en su Doc. Se detectaron tres cambios hechos sin marcar en el texto («el especialista», sin la frase del láser, «cicatrizar»). Dos correcciones no coinciden con el fabricante y quedan en un mensaje de tres puntos para ella.
+- Pruebas con Playwright a 1280 y 390 px después de cada cambio, con los 74 productos abiertos uno por uno: sin errores ni desborde.
+- Registro de cambios del plan común: anotado el uso de fotos de medicalshields.com en CTH y las diferencias de nivel de exudado en esa web. Sigue sin confirmar lo del 4 dic.
+- Commits del día (Jenny): `30c3c86`, `232f3d4` y `86a727f`. El resto (preguntas frecuentes, catálogo y este cierre) va en un solo commit: «Telemedicina, preguntas frecuentes validadas y catálogo Covalon (10 dic)».

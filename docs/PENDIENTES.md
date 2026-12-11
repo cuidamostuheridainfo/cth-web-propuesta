@@ -1,21 +1,24 @@
 # PENDIENTES — Rediseño web de CTH
 
-Última actualización: 9 dic 2026.
+Última actualización: 10 dic 2026.
 
 ## Productos y pedido (4 dic)
 
 - ~~**22 presentaciones sin precio.**~~ **Cerrado el 7 dic:** CTH envió la lista de Covalon completa; cargados y publicados (`1cdd44d`). Los 74 productos tienen precio.
+- **Precio de la lista o de Shopify (10 dic):** el catálogo usa la «Lista de precios DISTRIBUIDOR» de CTH, y Shopify cobra 30 % más en los cinco productos comparados (por ejemplo, talón: USD 31,47 y 40,91). Jenny entiende que la lista es precio al cliente final y lo pregunta a CTH. No se cambia nada hasta la respuesta.
 - **Actualización de precios y existencia:** quién envía la lista nueva y cada cuánto. Al llegar, se actualiza `assets/productos.js` por código.
 - **Descripciones del fabricante:** cargadas el 7 dic en las 18 subfamilias. Queda por revisar:
   - **Platsul-A aerosol:** texto corto (solo componentes y acción). Completarlo con la caja o el prospecto que llega a Venezuela (la presentación de CTH es de 50 ml; la información encontrada es de la de 100 ml de Argentina).
   - **ColActive® PLUS con plata:** desde el 8 dic lleva el texto de Jenny, con las reglas de lenguaje. No lleva la contraindicación que sí lleva el de sin plata (quemaduras de tercer grado y alergia al colágeno de pescado). Jenny decide si se agrega.
-  - **Silicone y Silicone Lite:** el nivel de exudado sale de los íconos de la página de Covalon, no de un texto.
-  - **Hydrocolloid con borde y delgado:** Covalon no los describe aparte; llevan el texto general del hidrocoloide.
+  - ~~**Silicone y Silicone Lite:** el nivel de exudado sale de los íconos de la página de Covalon.~~ Cerrado el 10 dic: textos aprobados por Jenny, con el nivel de exudado de Covalon.
+  - **Hydrocolloid con borde y delgado:** Covalon no los describe aparte; llevan el texto general del hidrocoloide. **10 dic:** los tres Hydrocolloid esperan la respuesta de la Dra. Milagros (cantidad de líquido y pie diabético) antes de pasarlos al formato nuevo.
   - **«Medicamento: úsalo según la indicación de tu médico»** en los tres de Platsul: lo agregamos nosotras, no viene de la ficha. Jenny decide si se queda.
-- **Catálogo producto por producto (8 dic):** hechos ColActive® PLUS Ag, ColActive® PLUS, CovaWound™ Alginate Ag y CovaWound™ Alginate (nombre de Shopify, texto de Jenny, galería). Faltan: CovaWound™ Silicone (cuatro), Foam (dos), Super Absorbent, Hydrocolloid (tres), IV Clear™, SurgiClear™ y los tres de Platsul. Por cada uno: texto de Jenny, fotos de su ficha de Shopify y, si Jenny quiere, una foto con IA (65 créditos cada una, con su aprobación).
+- **Catálogo producto por producto (8 dic):** 13 de 19 subfamilias con nombre de Shopify, texto aprobado por Jenny y fotos: ColActive® PLUS (dos), CovaWound™ Alginate (dos), Silicone (cuatro), Foam (dos), SuperAbsorbent, IV Clear® y SurgiClear® (10 dic). Faltan: Hydrocolloid (tres, esperan a la Dra. Milagros) y Platsul (tres, esperan los prospectos). Cada foto con IA, con el costo antes y la aprobación de Jenny.
 - **Productos de Covalon que no están en las listas de CTH:** CovaGuard™ (desinfectante) y CovaView™ IV tienen ficha en Shopify y algunas visitas. Si CTH los vende, pedir código, presentación y precio.
-- **«Reduce el dolor»:** lo dice la foto de beneficios de ColActive® PLUS Ag (de la ficha de Shopify de CTH, 8 dic); no está en el texto del fabricante ni en el de Jenny. Confirmar con la Dra. Milagros si se mantiene.
-- **Fotos de las listas y logo de Covalon:** confirmar con CTH que se pueden publicar (Jenny ya lo pidió el 7 dic).
+- ~~**«Reduce el dolor»:** lo dice la foto de beneficios de ColActive® PLUS Ag (de la ficha de Shopify de CTH, 8 dic); no está en el texto del fabricante ni en el de Jenny. Confirmar con la Dra. Milagros si se mantiene.~~ **Cerrado el 10 dic:** la Dra. Milagros confirmó que los apósitos CovaWound y ColActive ayudan a aliviar el dolor, protegiendo la herida y evitando molestias al retirarlos; no son analgésicos. La foto se mantiene y el beneficio va en los textos de Covalon.
+- **Fotos de las listas y logo de Covalon:** confirmar con CTH que se pueden publicar (Jenny ya lo pidió el 7 dic). **10 dic:** incluye las fotos tomadas de las fichas de Shopify de CTH y de medicalshields.com, y las dos hechas con IA (consulta por telemedicina y apósito en el sacro).
+- **Para pedir a CTH en un solo mensaje (10 dic):** el precio (lista o Shopify, arriba); las instrucciones de uso de IV Clear® y SurgiClear® para confirmar los avisos de alergia (hoy los agregamos nosotras; productos parecidos de otras marcas no se usan en prematuros ni en bebés menores de 2 meses); fotos de Silicone con borde Lite oval y de IV Clear® sin muesca; fotos de las cajas y los prospectos de Platsul que llegan a Venezuela (crema, aerosol de 50 ml e hilos de plata), para sus textos.
+- **Web de Medical Shields (10 dic, solo aviso; no se tocó):** la ficha de Silicone con borde dice exudado «escaso a moderado» en los beneficios y «moderado a intenso» en los usos; la de Foam con borde menciona tres niveles distintos. Según Covalon: Silicone con borde, moderado a abundante; Foam con borde, leve a moderado. Corregirlo cuando se trabaje esa web.
 - **Quién atiende los pedidos** que llegan por WhatsApp con `WEB-PEDIDO` (Carmen atiende hoy las compras de Shopify).
 - **Botones del producto:** «Agregar al pedido», «Consultar disponibilidad» y «Consulta con un especialista». La existencia no se muestra.
 - **`producto.html`:** ya no se usa (lleva al catálogo); retirarlo al migrar.
@@ -33,7 +36,7 @@
   1. **D4, artículos repetidos.** **Cerrado el 9 dic (Jenny).** Colágeno: `apositos-de-colageno-aceleran-curacion` se une con 301 a `colageno-acelera-cicatrizacion`. `diferencias-aposito-gasa` («¿Qué es un apósito?») **se conserva como artículo propio** y se reescribe para responder en la primera frase: sus búsquedas son «que es un aposito» (15.539 impresiones, posición 5,7), no la diferencia con la gasa. `cual-es-la-diferencia-entre-una-gasa-y-un-aposito` (titulado «¿Qué compone a un apósito?») se une con 301 a ese artículo. `diferencia-entre-aposito-y-gasa` se conserva. Antes de unir, se pasa al principal lo útil que le falte.
   2. ~~**D6, casos clínicos.**~~ **Decidido el 9 dic:** no se retiran. Se editan y se suman los nuevos que enviará la Dra. Milagros (ver «Material y autorizaciones»). Por confirmar al recibirlos: cada caso que se vuelva a publicar conserva su dirección actual.
   3. ~~**Minoristas con visitas.**~~ **Decidido el 9 dic (Jenny):** CTH ya no ofrece los 16 productos: 410 al migrar (unos 440 clics en 16 meses que se dejan de recibir).
-  4. ~~**Preguntas frecuentes.**~~ **Decidido el 9 dic:** se reparten en tres: servicios, en la página de preguntas frecuentes; productos, en la descripción de cada subfamilia; cuidados, en los artículos que se conservan, con validación de la Dra. Milagros. **Servicios: 12 preguntas en la página (9 dic).** Faltan: validar con la Dra. Milagros la 1, 2, 5, 8, 9 y 12; y escribir las de productos y cuidados. El documento con las 12 preguntas para la Dra. Milagros: https://claude.ai/artifact/4pu71gSXBqzqUMFiCdVA4F. **Cuidados, primer artículo:** borrador de «¿Qué es un apósito?» (9 dic), por revisar Jenny y validar la Dra. Milagros: https://claude.ai/artifact/JJBbthPspHbeZynMxDJjVU. Se publica al migrar.
+  4. ~~**Preguntas frecuentes.**~~ **Decidido el 9 dic:** se reparten en tres: servicios, en la página de preguntas frecuentes; productos, en la descripción de cada subfamilia; cuidados, en los artículos que se conservan, con validación de la Dra. Milagros. **Servicios: 12 preguntas en la página (9 dic), validadas por la Dra. Milagros el 10 dic** (con sus cambios). Falta escribir las de productos y cuidados. El documento con las 12 preguntas para la Dra. Milagros: https://claude.ai/artifact/4pu71gSXBqzqUMFiCdVA4F. **Cuidados, primer artículo:** borrador de «¿Qué es un apósito?» (9 dic), corregido el 10 dic con la revisión de la Dra. Milagros; quedan dos puntos (ver «Dra. Milagros Jaimes»): https://claude.ai/artifact/JJBbthPspHbeZynMxDJjVU. Se publica al migrar.
 - **Faltan en el inventario SEO** cuatro direcciones con clics: `covawound-silicone-aposito-autoadherente-espuma-de-silicona-sin-borde` (31), `covalon-covawound-foam-aposito` (18), `covalon-covaview-aposito-para-iv` (16) y `/collections/all` (12). Agregadas al inventario el 8 dic como «Por decidir».
 - **Datos para Google:** ficha de CTH (dos sedes, horario, WhatsApp, preguntas) y **datos de producto** (precio y disponibilidad), porque los fragmentos de productos traen el 35 % de los clics. Los especialistas y sus credenciales entran cuando lleguen. Se publica al migrar.
 - Datos generales (16 meses): 2.710 clics, 296.000 impresiones, posición media 12,2.
@@ -65,7 +68,7 @@ Del artículo de Graticle («Way too early 2027 web design predictions»; agenci
 
 - ~~**ColActive PLUS Ag v2**: Jenny decide si se usa así.~~ **8 dic:** se usa así en el catálogo, como foto de ColActive® PLUS con plata y de la familia ColActive® PLUS (`assets/productos/colactive-plus-con-plata-ambiente.jpg`, 800 px, recortada alrededor de la caja y el apósito; llena el recuadro).
 - **Texto pequeño de la etiqueta:** en la foto real las líneas en francés y español están cortadas. El prompt asume «Pansement de Matrice Collagène à l'Argent» y «Apósito Matriz de Colágeno con Plata»: confirmarlo con la caja.
-- **Permiso para publicar** fotos hechas con IA a partir de las fotos y la marca de Covalon (va con el punto de las fotos y el logo de Covalon, arriba). **9 dic:** incluye las dos fotos de Atención domiciliaria, donde se ven el empaque de CovaWound Foam y la caja de CovaWound Silicone.
+- **Permiso para publicar** fotos hechas con IA a partir de las fotos y la marca de Covalon (va con el punto de las fotos y el logo de Covalon, arriba). **9 dic:** incluye las dos fotos de Atención domiciliaria, donde se ven el empaque de CovaWound Foam y la caja de CovaWound Silicone. **10 dic:** también la del apósito en el sacro (hecha con la foto real de Covalon).
 - **La carpeta `trabajo/` está en el repositorio público** desde `a58d58a` (7 dic), sin enlace desde ninguna página. Jenny la deja así; si cambia de idea, se saca del repositorio (queda en el historial).
 - **Dónde se usan:** Instagram, el catálogo de la web o ambos.
 
@@ -121,7 +124,7 @@ Se envió el 19 nov con la planilla en Excel. Los puntos 1 a 9 están en la plan
 | Todas | Beneficios de cada servicio (validar con la Dra. Milagros Jaimes) y fotos propias |
 | Unidad | Enlaces de Google Maps de las dos sedes; credenciales, días y fotos de los especialistas |
 | Atención domiciliaria | Zonas de cobertura en Caracas; foto real de la unidad móvil para el carrusel |
-| Telemedicina | Plataforma y requisitos para conectarse; foto |
+| Telemedicina | Plataforma y requisitos para conectarse (textos y foto listos el 10 dic) |
 | Fisiatría | Sede del equipo láser; si hay sesiones a domicilio o por telemedicina; foto de una sesión |
 | Prevención de complicaciones | Otros casos en los que aplica la prevención; uso del láser y de la ecografía en la prevención; foto |
 | Cuidamos tu piel | Tratamientos y beneficios del láser en cosmetología; dermatóloga; otros tratamientos de cosmetología; qué incluyen los péptidos y cómo se indican; si siguen «cicatrices y marcas» y «colágeno»; fecha de apertura; foto |
@@ -147,8 +150,11 @@ Se envió el 19 nov con la planilla en Excel. Los puntos 1 a 9 están en la plan
 
 ## Dra. Milagros Jaimes
 
-- **Validar las 12 preguntas frecuentes (9 dic)**, sobre todo las seis primeras del documento. Jenny tiene el mensaje listo.
-- **Validar el artículo «¿Qué es un apósito?»** y responder si se deja la indicación del fabricante del hidrocoloide en pie diabético (una revisión médica pide precaución). Jenny tiene el mensaje listo.
+- ~~Validar las 12 preguntas frecuentes y el artículo «¿Qué es un apósito?».~~ **Respondido el 10 dic** y aplicado (preguntas en la web; artículo en su Doc).
+- **Mensaje del 10 dic con tres puntos** (Jenny lo envía):
+  1. **Cantidad de líquido:** ella corrigió en el artículo espuma «moderado a abundante» e hidrocoloide «poco líquido»; el fabricante indica algunas espumas (Foam con borde, versiones Lite) e hidrocoloides para leve a moderado. ¿Catálogo según el fabricante o según su corrección?
+  2. **Hidrocoloide en pie diabético:** el fabricante lo incluye; una revisión médica pide precaución. ¿Se deja o se quita? (sin respuesta en su revisión).
+  3. **Apósito para el sacro:** confirmar la posición de la imagen con IA (`assets/productos/covawound-silicone-con-borde-sacro-ilustrativa-ambiente.jpg`) y el texto de uso.
 - Validar los textos de prevención, las afirmaciones clínicas de la web y los beneficios de cada landing. Sus textos del 11 nov (láser, fisiatría, ecografía) ya están validados.
 
 ## CTH — Cuidado integral de la piel

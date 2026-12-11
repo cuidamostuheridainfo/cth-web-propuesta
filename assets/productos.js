@@ -41,12 +41,25 @@ window.CTH_CATALOGO = {
           {
             id: 'silicone-sin-borde',
             nombre: 'Silicone sin borde',
-            foto: 'assets/productos/covawound-silicone-sin-borde.png',
-            descripcion: 'Apósito de espuma de silicona suave, absorbente y autoadherente: el adhesivo de silicona no se pega al lecho de la herida. Para heridas con exudado moderado a abundante, como úlceras por presión, de pierna y de pie, quemaduras superficiales y de espesor parcial, y heridas traumáticas y quirúrgicas.',
+            // Nombre y texto (10 dic, Jenny): mismo texto base en los cuatro Silicone; cambian el exudado y cómo se fija.
+            titulo: 'CovaWound™ Silicone sin borde',
+            subtitulo: 'Apósito autoadhesivo de suave espuma de silicona',
+            // Fotos de la ficha de Medical Shields (10 dic): la caja de 10 × 10 cm (REF 1001010) con el apósito, y la cara de silicona.
+            foto: 'assets/productos/covawound-silicone-sin-borde-10x10.jpg',
+            fotos: ['assets/productos/covawound-silicone-sin-borde-detalle-ambiente.jpg'],
+            descripcion: 'Apósito de espuma de silicona, sin borde, para heridas con exudado moderado a abundante.\n' +
+              '# Beneficios\n' +
+              '* Absorbe el exudado. La espuma retiene el líquido de la herida y ayuda a evitar que la piel de alrededor se macere.\n' +
+              '* Retiro suave. El adhesivo de silicona no se pega al lecho de la herida y se retira sin dañar el tejido nuevo.\n' +
+              '* Ayuda a aliviar el dolor. Protege la herida y evita molestias al retirar el apósito. No es un analgésico.\n' +
+              '* Protege la herida. La capa exterior es una barrera contra los líquidos y la contaminación externa.\n' +
+              '* Se fija solo. Se adhiere a la piel de alrededor, no a la herida.\n' +
+              '# Usos\n' +
+              'Úlceras por presión, de pierna y de pie, zonas donantes de piel, quemaduras superficiales y de espesor parcial, y heridas traumáticas y quirúrgicas.',
             productos: [
               { codigo: '1000505', nombre: '5 cm × 5 cm', precio: 6.05, existencia: 'disponible' },
               { codigo: '1000507', nombre: '5 cm × 7 cm', precio: 7.26, existencia: 'disponible' },
-              { codigo: '1001010', nombre: '10 cm × 10 cm', precio: 9.68, existencia: 'disponible' },
+              { codigo: '1001010', fotos: ['assets/productos/covawound-silicone-sin-borde-10x10.jpg'], nombre: '10 cm × 10 cm', precio: 9.68, existencia: 'disponible' },
               { codigo: '1001212', nombre: '12,5 cm × 12,5 cm', precio: 14.53, existencia: 'baja' },
               { codigo: '1001520', nombre: '15 cm × 20 cm', precio: 20.58, existencia: 'disponible' }
             ]
@@ -84,8 +97,20 @@ window.CTH_CATALOGO = {
           {
             id: 'silicone-con-borde-lite',
             nombre: 'Silicone con borde Lite',
-            foto: 'assets/productos/covawound-silicone-con-borde-lite.png',
-            descripcion: 'Versión Lite del apósito de espuma de silicona suave con borde, absorbente y autoadherente: el adhesivo de silicona no se pega al lecho de la herida. Para heridas con exudado leve a moderado, como úlceras por presión, de pierna y de pie, quemaduras superficiales y de espesor parcial, y heridas traumáticas y quirúrgicas.',
+            // Nombre y texto (10 dic, Jenny): mismo texto base en los cuatro Silicone; cambian el exudado y cómo se fija.
+            titulo: 'CovaWound™ Silicone con borde Lite',
+            subtitulo: 'Apósito autoadhesivo de suave espuma de silicona',
+            // Foto de su ficha de Medical Shields (10 dic). No va la de la caja: es la de la versión normal (REF 1011010). Falta la de la oval.
+            foto: 'assets/productos/covawound-silicone-con-borde-lite-aposito.jpg',
+            descripcion: 'Apósito de espuma con borde adhesivo de silicona, en versión Lite, para heridas con exudado leve a moderado.\n' +
+              '# Beneficios\n' +
+              '* Absorbe el exudado. La espuma retiene el líquido de la herida y ayuda a evitar que la piel de alrededor se macere.\n' +
+              '* Retiro suave. El adhesivo de silicona no se pega al lecho de la herida y se retira sin dañar el tejido nuevo.\n' +
+              '* Ayuda a aliviar el dolor. Protege la herida y evita molestias al retirar el apósito. No es un analgésico.\n' +
+              '* Protege la herida. La capa exterior es una barrera contra los líquidos y la contaminación externa.\n' +
+              '* Se fija solo. El borde adhesivo facilita la colocación.\n' +
+              '# Usos\n' +
+              'Úlceras por presión, de pierna y de pie, quemaduras superficiales y de espesor parcial, y heridas traumáticas y quirúrgicas.',
             productos: [
               { codigo: '1030505', nombre: '5 cm × 5 cm', precio: 8.23, existencia: 'agotado' },
               { codigo: '1031020', nombre: '10 cm × 20 cm', precio: 17.43, existencia: 'agotado' },
@@ -97,35 +122,73 @@ window.CTH_CATALOGO = {
           {
             id: 'silicone-sin-borde-lite',
             nombre: 'Silicone sin borde Lite',
-            foto: 'assets/productos/covawound-silicone-sin-borde-lite.png',
-            descripcion: 'Versión Lite del apósito de espuma de silicona suave, absorbente y autoadherente: el adhesivo de silicona no se pega al lecho de la herida. Para heridas con exudado leve a moderado, como úlceras por presión, de pierna y de pie, quemaduras superficiales y de espesor parcial, y heridas traumáticas y quirúrgicas.',
+            // Nombre y texto (10 dic, Jenny): mismo texto base en los cuatro Silicone; cambian el exudado y cómo se fija.
+            titulo: 'CovaWound™ Silicone sin borde Lite',
+            subtitulo: 'Apósito autoadhesivo de suave espuma de silicona',
+            // Fotos de la ficha de Shopify (10 dic). No va la de la caja: no dice «Lite» y es la de la versión normal.
+            foto: 'assets/productos/covawound-silicone-sin-borde-lite-10x20.jpg',
+            fotos: ['assets/productos/covawound-silicone-sin-borde-lite-7-5x7-5.jpg', 'assets/productos/covawound-silicone-sin-borde-lite-grosor.jpg'],
+            descripcion: 'Apósito de espuma de silicona, sin borde, en versión Lite, para heridas con exudado leve a moderado.\n' +
+              '# Beneficios\n' +
+              '* Absorbe el exudado. La espuma retiene el líquido de la herida y ayuda a evitar que la piel de alrededor se macere.\n' +
+              '* Retiro suave. El adhesivo de silicona no se pega al lecho de la herida y se retira sin dañar el tejido nuevo.\n' +
+              '* Ayuda a aliviar el dolor. Protege la herida y evita molestias al retirar el apósito. No es un analgésico.\n' +
+              '* Protege la herida. La capa exterior es una barrera contra los líquidos y la contaminación externa.\n' +
+              '* Se fija solo. Se adhiere a la piel de alrededor, no a la herida.\n' +
+              '# Usos\n' +
+              'Úlceras por presión, de pierna y de pie, zonas donantes de piel, quemaduras superficiales y de espesor parcial, y heridas traumáticas y quirúrgicas.',
             productos: [
-              { codigo: '1041020', nombre: '10 cm × 20 cm', precio: 15.01, existencia: 'disponible' },
-              { codigo: '1047575', nombre: '7,5 cm × 7,5 cm', precio: 7.99, existencia: 'disponible' }
+              { codigo: '1041020', fotos: ['assets/productos/covawound-silicone-sin-borde-lite-10x20.jpg'], nombre: '10 cm × 20 cm', precio: 15.01, existencia: 'disponible' },
+              { codigo: '1047575', fotos: ['assets/productos/covawound-silicone-sin-borde-lite-7-5x7-5.jpg', 'assets/productos/covawound-silicone-sin-borde-lite-grosor.jpg'], nombre: '7,5 cm × 7,5 cm', precio: 7.99, existencia: 'disponible' }
             ]
           },
           {
             id: 'foam-sin-borde',
             nombre: 'Foam sin borde',
-            foto: 'assets/productos/covawound-foam-sin-borde.png',
-            descripcion: 'Apósito de espuma no adherente, suave y adaptable, con una película exterior de poliuretano transpirable e impermeable. Absorbe y retiene el exudado y mantiene un ambiente húmedo en la herida. Para heridas con exudado moderado a abundante, también las rodeadas de piel sensible, como úlceras vasculares, por presión, de pierna, diabéticas y de pie, quemaduras superficiales y de espesor parcial, zonas donantes, heridas traumáticas y heridas quirúrgicas.',
+            // Nombre y texto aprobados por Jenny (10 dic), con la descripción del fabricante.
+            titulo: 'CovaWound™ Foam sin borde',
+            subtitulo: 'Apósito absorbente con suave espuma de poliuretano',
+            // Fotos (10 dic): fichas de Medical Shields y de Shopify. En el sobre del talón se borró la fecha de vencimiento (Mar-2020).
+            foto: 'assets/productos/covawound-foam-sin-borde-10x10.jpg',
+            fotos: ['assets/productos/covawound-foam-sin-borde-aposito.jpg', 'assets/productos/covawound-foam-sin-borde-talon-ambiente.jpg'],
+            descripcion: 'Apósito de espuma no adherente, sin borde, para heridas con exudado moderado a abundante.\n' +
+              '# Beneficios\n' +
+              '* Absorbe el exudado. La espuma absorbe y retiene el líquido, y mantiene un ambiente húmedo en la herida.\n' +
+              '* Ayuda a aliviar el dolor. Protege la herida y evita molestias al retirar el apósito. No es un analgésico.\n' +
+              '* Sin adhesivo. Es suave con la piel sensible que rodea la herida.\n' +
+              '* Protege la herida. La capa exterior deja pasar el vapor y protege de la contaminación externa.\n' +
+              '# Usos\n' +
+              'Úlceras vasculares, por presión, de pierna, de pie y diabéticas, quemaduras superficiales y de espesor parcial, zonas donantes de piel, y heridas traumáticas y quirúrgicas. Puede usarse bajo vendajes de compresión.',
             productos: [
               { codigo: '2000505', nombre: '5 cm × 5 cm', precio: 7.26, existencia: 'agotado' },
-              { codigo: '2001010', nombre: '10 cm × 10 cm', precio: 8.47, existencia: 'disponible' },
-              { codigo: '2001013', nombre: 'Talón · 10 cm × 13 cm', precio: 19.8, existencia: 'agotado' },
+              { codigo: '2001010', fotos: ['assets/productos/covawound-foam-sin-borde-10x10.jpg', 'assets/productos/covawound-foam-sin-borde-aposito.jpg'], nombre: '10 cm × 10 cm', precio: 8.47, existencia: 'disponible' },
+              { codigo: '2001013', fotos: ['assets/productos/covawound-foam-sin-borde-talon-ambiente.jpg', 'assets/productos/covawound-foam-sin-borde-talon-sobre.jpg'], nombre: 'Talón · 10 cm × 13 cm', precio: 19.8, existencia: 'agotado',
+                usos: 'Diseñado para heridas en el talón con exudado moderado a abundante, como las úlceras por presión.' },
               { codigo: '2001020', nombre: '10 cm × 20 cm', precio: 15.83, existencia: 'disponible' }
             ]
           },
           {
             id: 'foam-con-borde',
             nombre: 'Foam con borde',
-            foto: 'assets/productos/covawound-foam-con-borde.png',
-            descripcion: 'Apósito de espuma no adherente con borde adhesivo y una película exterior de poliuretano transpirable e impermeable. Absorbe y retiene el exudado y mantiene un ambiente húmedo en la herida. Para heridas con exudado leve a moderado, como úlceras por presión, de pierna, diabéticas y de pie, quemaduras superficiales y de espesor parcial, zonas donantes, heridas traumáticas y heridas quirúrgicas.',
+            // Nombre y texto aprobados por Jenny (10 dic), con la descripción del fabricante.
+            titulo: 'CovaWound™ Foam con borde',
+            subtitulo: 'Apósito absorbente con suave espuma de poliuretano',
+            // Fotos de la ficha de Medical Shields (10 dic). Exudado según Covalon (leve a moderado): Medical Shields dice otros niveles.
+            foto: 'assets/productos/covawound-foam-con-borde-10x10.jpg',
+            fotos: ['assets/productos/covawound-foam-con-borde-oval-ambiente.jpg'],
+            descripcion: 'Apósito de espuma no adherente, con borde adhesivo, para heridas con exudado leve a moderado.\n' +
+              '# Beneficios\n' +
+              '* Absorbe el exudado. La espuma absorbe y retiene el líquido, y mantiene un ambiente húmedo en la herida.\n' +
+              '* Ayuda a aliviar el dolor. Protege la herida y evita molestias al retirar el apósito. No es un analgésico.\n' +
+              '* Se fija solo. El borde adhesivo mantiene el apósito en su lugar.\n' +
+              '* Protege la herida. La capa exterior deja pasar el vapor y protege de la contaminación externa.\n' +
+              '# Usos\n' +
+              'Úlceras por presión, de pierna, de pie y diabéticas, quemaduras superficiales y de espesor parcial, zonas donantes de piel, y heridas traumáticas y quirúrgicas. Puede usarse bajo vendajes de compresión.',
             productos: [
               { codigo: '2010505', nombre: '5 cm × 5 cm (medida de la almohadilla)', precio: 8.47, existencia: 'baja' },
               { codigo: '2010520', nombre: '5 cm × 20 cm (medida de la almohadilla)', precio: 18.16, existencia: 'agotado' },
-              { codigo: '2011010', nombre: '10 cm × 10 cm (medida de la almohadilla)', precio: 18.16, existencia: 'baja' },
-              { codigo: '2011110', nombre: 'Oval · 14 cm × 15 cm', precio: 19.37, existencia: 'disponible' }
+              { codigo: '2011010', fotos: ['assets/productos/covawound-foam-con-borde-10x10.jpg'], nombre: '10 cm × 10 cm (medida de la almohadilla)', precio: 18.16, existencia: 'baja' },
+              { codigo: '2011110', fotos: ['assets/productos/covawound-foam-con-borde-oval-ambiente.jpg'], nombre: 'Oval · 14 cm × 15 cm', precio: 19.37, existencia: 'disponible' }
             ]
           },
           {
@@ -190,12 +253,23 @@ window.CTH_CATALOGO = {
           {
             id: 'super-absorbent',
             nombre: 'Super Absorbent',
-            foto: 'assets/productos/covawound-super-absorbent.png',
-            descripcion: 'Apósito superabsorbente: absorbe y retiene el líquido incluso bajo presión, lo que disminuye el riesgo de maceración de la herida y de la piel que la rodea. Su capa exterior repele los líquidos y evita que el exudado traspase. Para heridas con exudado moderado a abundante, como úlceras vasculares de pierna, úlceras de pie y por presión, heridas traumáticas y quirúrgicas, y quemaduras de primer y segundo grado. Puede usarse con terapia de compresión.',
+            // Nombre y texto aprobados por Jenny (10 dic), con la descripción del fabricante. «Aliviar el dolor»: la Dra. Milagros (10 dic).
+            titulo: 'CovaWound™ SuperAbsorbent',
+            subtitulo: 'Apósito superabsorbente con núcleo de polímero',
+            // Fotos de las fichas de Medical Shields y de Shopify (10 dic).
+            foto: 'assets/productos/covawound-superabsorbent-caja.jpg',
+            fotos: ['assets/productos/covawound-superabsorbent-5x7-5-en-uso-ambiente.jpg', 'assets/productos/covawound-superabsorbent-20x20.jpg'],
+            descripcion: 'Apósito superabsorbente para heridas con exudado moderado a abundante.\n' +
+              '# Beneficios\n' +
+              '* Retiene el líquido. Lo conserva incluso bajo presión, lo que disminuye el riesgo de que se maceren la herida y la piel de alrededor.\n' +
+              '* Evita que traspase. La capa exterior repele los líquidos e impide que el exudado la atraviese.\n' +
+              '* Ayuda a aliviar el dolor. Protege la herida y evita molestias al retirar el apósito. No es un analgésico.\n' +
+              '# Usos\n' +
+              'Úlceras vasculares de pierna, úlceras de pie y por presión, heridas traumáticas y quirúrgicas, y quemaduras de primer y segundo grado. Puede usarse bajo vendajes de compresión.',
             productos: [
-              { codigo: '4000575', nombre: '5 cm × 7,5 cm', precio: 8.23, existencia: 'agotado' },
+              { codigo: '4000575', fotos: ['assets/productos/covawound-superabsorbent-5x7-5.jpg', 'assets/productos/covawound-superabsorbent-5x7-5-en-uso-ambiente.jpg'], nombre: '5 cm × 7,5 cm', precio: 8.23, existencia: 'agotado' },
               { codigo: '4001010', nombre: '10 cm × 10 cm', precio: 12.00, existencia: 'disponible' },
-              { codigo: '4002020', nombre: '20 cm × 20 cm', precio: 29.05, existencia: 'disponible' }
+              { codigo: '4002020', fotos: ['assets/productos/covawound-superabsorbent-20x20.jpg'], nombre: '20 cm × 20 cm', precio: 29.05, existencia: 'disponible' }
             ]
           },
           {
@@ -309,13 +383,26 @@ window.CTH_CATALOGO = {
           {
             id: 'iv-clear',
             nombre: 'IV Clear™',
-            foto: 'assets/productos/iv-clear.png',
-            descripcion: 'Apósito transparente de silicona suave para fijar catéteres, con doble antimicrobiano (clorhexidina y plata) en toda su superficie. Sirve de barrera frente a la contaminación externa y permite ver el sitio de inserción. Para catéteres intravenosos, vías venosas centrales, PICC, catéteres epidurales y de hemodiálisis, clavos ortopédicos y otros dispositivos percutáneos.',
+            // Nombre y texto aprobados por Jenny (10 dic), con la descripción del fabricante. El aviso lo agregamos nosotras (10 dic):
+            // confirmarlo con las instrucciones de uso del fabricante.
+            titulo: 'IV Clear®',
+            subtitulo: 'Apósito antimicrobiano de silicona para catéter',
+            // Fotos de su ficha de Shopify (10 dic): todas son de la versión con muesca.
+            foto: 'assets/productos/iv-clear-caja.jpg',
+            fotos: ['assets/productos/iv-clear-con-muesca.jpg', 'assets/productos/iv-clear-con-muesca-en-uso-ambiente.jpg'],
+            descripcion: 'Apósito transparente de silicona con clorhexidina y plata, para proteger el sitio de inserción y fijar el catéter a la piel.\n' +
+              '# Beneficios\n' +
+              '* Doble antimicrobiano. Clorhexidina y plata en toda la superficie.\n' +
+              '* Transparente. Permite ver el sitio de inserción.\n' +
+              '* Suave con la piel. El adhesivo de silicona la protege en los cambios de apósito.\n' +
+              '# Usos\n' +
+              'Catéteres intravenosos, vías venosas centrales, PICC, catéteres epidurales, de hemodiálisis y de succión, y clavos ortopédicos.\n' +
+              '! No se usa si hay alergia o sensibilidad a la clorhexidina o a la plata. Lo coloca el personal de salud.',
             productos: [
               { codigo: 'TWBD1012', nombre: 'Sin muesca · 10 cm × 12 cm', precio: 19.97, existencia: 'pedido' },
-              { codigo: 'TWBD1014', nombre: 'Con muesca · 10 cm × 12 cm', precio: 23.60, existencia: 'disponible' },
+              { codigo: 'TWBD1014', fotos: ['assets/productos/iv-clear-con-muesca.jpg', 'assets/productos/iv-clear-con-muesca-en-uso-ambiente.jpg'], nombre: 'Con muesca · 10 cm × 12 cm', precio: 23.60, existencia: 'disponible' },
               { codigo: 'TWBD1016', nombre: 'Sin muesca · 6 cm × 7 cm', precio: 12.71, existencia: 'pedido' },
-              { codigo: 'TWBD1020', nombre: 'Con muesca · 6 cm × 7 cm', precio: 18.16, existencia: 'disponible' }
+              { codigo: 'TWBD1020', fotos: ['assets/productos/iv-clear-con-muesca.jpg', 'assets/productos/iv-clear-con-muesca-en-uso-ambiente.jpg'], nombre: 'Con muesca · 6 cm × 7 cm', precio: 18.16, existencia: 'disponible' }
             ]
           }
         ]
@@ -328,10 +415,23 @@ window.CTH_CATALOGO = {
           {
             id: 'surgiclear',
             nombre: 'SurgiClear™',
-            foto: 'assets/productos/surgiclear.png',
-            descripcion: 'Apósito posoperatorio transparente y transpirable de silicona, con doble antimicrobiano (clorhexidina y plata) en toda su superficie. Cubre y protege la herida que dejan dispositivos percutáneos como drenajes, tubos de tórax, clavos, fijadores y alambres ortopédicos; también sirve para cubrir y fijar apósitos primarios. Por ser transparente, permite revisar el sitio sin retirarlo.',
+            // Nombre y texto aprobados por Jenny (10 dic), con la descripción del fabricante. El aviso lo agregamos nosotras (10 dic):
+            // confirmarlo con las instrucciones de uso del fabricante.
+            titulo: 'SurgiClear®',
+            subtitulo: 'Apósito posoperatorio transparente con doble antimicrobiano',
+            // Fotos de su ficha de Shopify (10 dic). La caja es la de 4 × 7 cm. No va la foto en uso, porque muestra una herida suturada.
+            foto: 'assets/productos/surgiclear-4x7-caja.jpg',
+            fotos: ['assets/productos/surgiclear-tira.jpg'],
+            descripcion: 'Apósito transparente y transpirable de silicona que cubre y protege la herida que dejan drenajes, tubos de tórax, clavos, fijadores y alambres ortopédicos.\n' +
+              '# Beneficios\n' +
+              '* Doble antimicrobiano. Clorhexidina y plata en toda la superficie.\n' +
+              '* Transparente. Permite revisar el sitio sin retirar el apósito.\n' +
+              '* Suave con la piel. Adhesivo de silicona para pieles delicadas.\n' +
+              '# Usos\n' +
+              'Heridas que dejan drenajes, tubos de tórax, clavos, fijadores y alambres ortopédicos. También cubre y fija apósitos primarios.\n' +
+              '! No se usa si hay alergia o sensibilidad a la clorhexidina o a la plata.',
             productos: [
-              { codigo: 'TWBD1017', nombre: '4 cm × 7 cm', precio: 14.16, existencia: 'pedido' },
+              { codigo: 'TWBD1017', fotos: ['assets/productos/surgiclear-4x7-caja.jpg'], nombre: '4 cm × 7 cm', precio: 14.16, existencia: 'pedido' },
               { codigo: 'TWBD1018', nombre: '4 cm × 13 cm', precio: 18.88, existencia: 'disponible' },
               { codigo: 'TWBD1019', nombre: '10 cm × 12 cm', precio: 23.60, existencia: 'disponible' },
               { codigo: 'TWBD1022', nombre: '4 cm × 4 cm', precio: 9.44, existencia: 'pedido' },
