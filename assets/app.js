@@ -222,6 +222,19 @@
     btn.addEventListener('click', function () { setOpen(!nav.classList.contains('is-open')); });
     nav.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', function () { setOpen(false); }); });
   });
+  // «Ver cómo llegar» (<a href="#id" data-reproducir>, 14 dic 2026): sube hasta el video de esa sede y lo reproduce.
+  // Sin JavaScript, el enlace solo lleva al video.
+  document.querySelectorAll('a[data-reproducir]').forEach(function (a) {
+    a.addEventListener('click', function (ev) {
+      var fig = document.getElementById((a.getAttribute('href') || '').slice(1));
+      var v = fig && fig.querySelector('video');
+      if (!v) return;
+      ev.preventDefault();
+      var quieto = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      fig.scrollIntoView({ behavior: quieto ? 'auto' : 'smooth', block: 'center' });
+      if (v.querySelector('source') || v.getAttribute('src')) { var p = v.play(); if (p && p.catch) p.catch(function () {}); }
+    });
+  });
   // Carrusel de fotos (<div data-carrusel>): flechas y puntos; en el teléfono también se desliza. No se mueve solo.
   document.querySelectorAll('[data-carrusel]').forEach(function (caja) {
     var pista = caja.querySelector('[data-car-pista]');

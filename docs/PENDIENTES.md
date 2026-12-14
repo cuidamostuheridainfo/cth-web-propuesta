@@ -60,7 +60,8 @@ Del artículo de Graticle («Way too early 2027 web design predictions»; agenci
 - **Carga diferida de las imágenes** que están más abajo en cada página (ninguna de las 42 la tiene).
 - **Teléfono para llamar:** Jenny lo pide a CTH; no se sabe si es el mismo número del WhatsApp. Si existe, decidir dónde va (hoy la regla es un solo WhatsApp).
 - **«Abierto ahora» (personalización ligera):** aprobado por Jenny. Estado de cada sede según el horario (lunes a viernes, 8:00 a. m. a 5:00 p. m.), en las sedes y junto al WhatsApp.
-- **Video guía a cada sede (idea de Jenny):** un mapa que se acerca hasta la sede, como guía para llegar. Va con los enlaces de Google Maps de las dos sedes, que siguen pendientes.
+- **Video guía a cada sede (idea de Jenny):** un mapa que se acerca hasta la sede, como guía para llegar. ~~Va con los enlaces de Google Maps de las dos sedes.~~ 14 dic: sin enlaces a Google Maps (ver abajo).
+  - **14 dic:** CTH ya tiene un reel «Cómo llegar» de Altamira (Instagram, 31 ago, vertical, 47 s: recorrido real en carro hasta el edificio, la entrada y la puerta del consultorio) y uno de San Bernardino. Está pidiendo los dos archivos originales. Plan: unos segundos de mapa real que se acerca hasta la sede, con pin rojo, y después el video de CTH; sin IA para la llegada. Antes de publicarlo: difuminar las placas visibles, revisar si la música se puede usar fuera de Instagram y confirmar el nombre del edificio («Banco Orinoco» en el reel, «Banco del Orinoco» en la web). **Dónde va (Jenny, 14 dic):** en el encabezado de Unidad, en lugar de las dos fotos verticales; el espacio ya está hecho, con las fotos como portada provisional y «[video pendiente]». Al llegar cada archivo: comprimirlo (H.264, sin audio o con audio libre), ponerlo como `<source>` del video de su sede, usar un cuadro del propio video como portada y quitar «[video pendiente]». El mapa con el pin rojo queda como mejora opcional. En «Nuestras sedes», «Ver cómo llegar ↑» sube al video de esa sede y lo reproduce (sin enlace a Google Maps: Jenny, 14 dic).
 - **Transiciones entre páginas:** opcional, de terminación, respetando «reducir movimiento».
 - **Pruebas reales:** dependen de los casos (la Dra. Milagros los está editando; el de la portada será el de una paciente del terremoto de La Guaira) y de las fotos y credenciales del equipo.
 
@@ -80,7 +81,7 @@ Se envió el 19 nov con la planilla en Excel. Los puntos 1 a 9 están en la plan
 2. **Dermatóloga** (fila 24): CTH sigue conversando con ella. Nombre y datos cuando se confirme.
 3. **Estética facial del Dr. Lozada** (fila 27) (toxina botulínica, ácido hialurónico y PRP): ¿se ofrece hoy o empieza con el área de piel? Hoy aparece como activa en Unidad y como «Lo que tendremos» en Cuidamos tu piel. **9 dic:** su nombre y sus tratamientos ya no salen en ninguna página, hasta que haya acuerdo.
 4. **Láser** (filas 22 y 25): cómo y desde cuándo se usa en la prevención (antes y después de una cirugía); tratamientos y beneficios en cosmetología y antienvejecimiento.
-5. **Fisiatría con láser** (fila 20): en qué sede está el equipo y si alguna parte del tratamiento se hace a domicilio o por telemedicina.
+5. **Fisiatría con láser** (fila 20): ~~en qué sede está el equipo~~ (14 dic, Jenny: San Bernardino) y si alguna parte del tratamiento se hace a domicilio o por telemedicina.
 6. **Ecografía y Doppler** (filas 22 y 23): cómo se usa en la prevención; fecha de la próxima jornada.
 7. **Equipos de luminiscencia** (fila 33): la pregunta frecuente «¿Tienen equipos especiales?» los nombraba; no están en la lista de la Dra. Milagros. ¿Siguen?
 8. **Catálogo de productos** (fila 11): **respondido el 4 dic** con las listas de precios de CTH (Covalon y Platsul). Cargado en `assets/productos.js`.
@@ -122,10 +123,10 @@ Se envió el 19 nov con la planilla en Excel. Los puntos 1 a 9 están en la plan
 | Página | Falta |
 |---|---|
 | Todas | Beneficios de cada servicio (validar con la Dra. Milagros Jaimes) y fotos propias |
-| Unidad | Enlaces de Google Maps de las dos sedes; credenciales, días y fotos de los especialistas |
+| Unidad | Los dos videos «Cómo llegar» (CTH envía los originales); credenciales, días y fotos de los especialistas |
 | Atención domiciliaria | Zonas de cobertura en Caracas; foto real de la unidad móvil para el carrusel |
 | Telemedicina | Plataforma y requisitos para conectarse (textos y foto listos el 10 dic) |
-| Fisiatría | Sede del equipo láser; si hay sesiones a domicilio o por telemedicina; foto de una sesión |
+| Fisiatría | Si hay sesiones a domicilio o por telemedicina; foto de una sesión |
 | Prevención de complicaciones | Otros casos en los que aplica la prevención; uso del láser y de la ecografía en la prevención; foto |
 | Cuidamos tu piel | Tratamientos y beneficios del láser en cosmetología; dermatóloga; otros tratamientos de cosmetología; qué incluyen los péptidos y cómo se indican; si siguen «cicatrices y marcas» y «colágeno»; fecha de apertura; foto |
 | Corporativo e instituciones | Beneficios y lo que se busca lograr (Daniel lo va a enviar); condiciones con aseguradoras; modalidades para instituciones; alcance de la capacitación a hospitales y clínicas |
@@ -172,7 +173,7 @@ Se envió el 19 nov con la planilla en Excel. Los puntos 1 a 9 están en la plan
 - ~~**Aprende con videos de Instagram (Jenny, 19 nov):** la sección «Aprende sobre el cuidado de heridas» usará videos ya publicados en Instagram. Falta la lista de videos (enlaces) y un título para cada uno; decidir si reemplazan o se suman a los artículos del blog actual (cuyas rutas se conservan por SEO) y si los videos se incrustan desde Instagram o se suben a la web.~~ **Reemplazado el 8 dic:** los videos de «Aprende» son los Shorts de YouTube y se actualizan solos (ver «Shorts de YouTube en Aprende»). Sigue abierto: los artículos del blog quedan debajo y sus rutas se conservan.
 - Archivo fuente del diseño aprobado (Figma, Canva u otro) o manual de marca, para confirmar colores y tipografía.
 - Logo en SVG, en color y en blanco.
-- Si OH Laboratorio se presenta como aliado (hoy solo aparece en la dirección de Altamira, como referencia).
+- ~~Si OH Laboratorio se presenta como aliado~~ **Decidido el 14 dic:** sí, en el panel de laboratorio de Unidad (ver `DECISIONES-VIGENTES.md`).
 
 ## Técnico
 

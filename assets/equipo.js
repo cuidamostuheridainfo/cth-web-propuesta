@@ -44,17 +44,9 @@ window.CTH_EQUIPO = {
     { id: 'mf', nombre: 'Medicina física y rehabilitación', enlace: { texto: 'Conoce Fisiatría avanzada y terapia láser →', href: 'fisiatria.html' } },
     { id: 'nc', nombre: 'Nutrición clínica' },
     {
-      id: 'eco', nombre: 'Ecografía y Doppler',
+      id: 'lab', nombre: 'OH Laboratorio',
       servicio: {
-        texto: 'Diagnóstico preciso y en tiempo real para respaldar tu tratamiento médico o fisiátrico. También realizamos jornadas de ecografía.',
-        boton: 'Conoce el servicio',
-        enlace: '#ecografia'
-      }
-    },
-    {
-      id: 'lab', nombre: 'Laboratorio',
-      servicio: {
-        texto: 'Exámenes de laboratorio en nuestra sede. Escríbenos y te informamos cuáles necesitas y cómo hacerlos.',
+        texto: 'Tenemos una alianza con OH Laboratorio, en nuestra sede de Altamira, para procesar tus exámenes.',
         boton: 'Solicita más información',
         enlace: '#contacto'
       }

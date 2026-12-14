@@ -76,6 +76,19 @@ summary::-webkit-details-marker{display:none}
 .mod-sub-l{font-size:15px;font-weight:700;color:#167E89;margin-top:auto}
 @media (min-width: 900px){.mod-grid{grid-template-columns:repeat(3,1fr)}.mod-panel{order:10;grid-column:1 / -1}}
 @media (prefers-reduced-motion: reduce){.mod-card{transition:none}.mod-card:hover,.mod-card.is-active{transform:none}}
+/* Cómo llegar (14 dic): videos verticales del encabezado */
+.llegar { position: relative; overflow: hidden; border-radius: 20px; background: #013451; }
+.llegar video { width: 100%; height: 100%; object-fit: cover; display: block; }
+.llegar figcaption { position: absolute; left: 0; right: 0; top: 0; padding: 14px 16px 28px; display: flex; flex-direction: column; gap: 2px; color: #FFFFFF; font-size: 14px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; background: linear-gradient(rgba(1,52,81,0.85), rgba(1,52,81,0)); pointer-events: none; }
+.llegar figcaption strong { font-size: 20px; letter-spacing: 0; text-transform: none; }
+.llegar figcaption span { font-size: 12px; font-weight: 400; letter-spacing: 0; text-transform: none; opacity: 0.85; }
+/* Tecnología láser (14 dic): «Próximamente», fichas blancas */
+.laser-g { flex: 1 1 440px; margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 14px; }
+.laser-f { display: flex; flex-direction: column; gap: 6px; padding: 22px 24px; border-radius: 16px; background: #FFFFFF; }
+.laser-n { font-size: 17px; font-weight: 700; color: #024448; }
+.laser-d { font-size: 15px; line-height: 1.6; color: #024448; }
+.laser-l { margin: 0; padding-left: 20px; font-size: 15px; line-height: 1.7; color: #024448; }
+.laser-l a { color: #167E89; font-weight: 700; }
 </style>
 <link rel="stylesheet" href="assets/grupo.css">
 </head>
@@ -111,13 +124,18 @@ summary::-webkit-details-marker{display:none}
 <div style="flex: 1 1 480px; display: flex; flex-direction: column; gap: 20px;">
 <p style="margin: 0; align-self: flex-start; display: inline-flex; align-items: center; min-height: 34px; padding: 0 16px; border-radius: 999px; background: #024448; color: #FFFFFF; font-size: 14px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase;">Cuidamos tu herida</p>
 <h1 style="margin: 0; font-size: 44px; line-height: 1.15; font-weight: 700; color: #013451;">Unidad de Cuidado Avanzado de <em style="color: #00A0D0;">Heridas y Piel</em></h1>
-<p style="margin: 0; font-size: 19px; line-height: 1.6; color: #514C4C; max-width: 540px;">Dos sedes en Caracas, telemedicina y atención domiciliaria, con un equipo multidisciplinario y personal dedicado a darte la mejor atención. Un médico evalúa tu caso, diseña tu plan de curación y te acompaña en cada control.</p>
+<p style="margin: 0; font-size: 19px; line-height: 1.6; color: #514C4C; max-width: 540px;">Equipo multidisciplinario y personal dedicado a darte la mejor atención. Equipos de última generación.</p>
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 16px;">
 <a href="https://wa.me/584166181760?text=Hola%2C%20quiero%20agendar%20una%20cita%20(WEB-UNIDAD)" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 30px; border-radius: 999px; background: #84B953; color: #013451; font-weight: 700; font-size: 17px; text-decoration: none;">Solicitar una cita</a>
 <a href="cita.html" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 30px; border-radius: 999px; background: #D9EBC6; color: #013451; font-weight: 700; font-size: 17px; text-decoration: none;">Prefiero que me contacten</a>
 </div>
 </div>
-<div style="flex: 1 1 300px; min-width: 0; max-width: 560px; height: 420px; display: flex; gap: 12px;"><img src="assets/tira-consultorio.jpg" alt="Consultorio de la Unidad en Caracas" style="flex: 1 1 0; min-width: 0; height: 100%; object-fit: cover; border-radius: 20px; display: block;"><img src="assets/tira-equipo.jpg" alt="Especialista de la Unidad atendiendo a un paciente" style="flex: 1 1 0; min-width: 0; height: calc(100% - 36px); object-fit: cover; border-radius: 20px; display: block; margin-top: 36px;"></div>
+<!-- CÓMO LLEGAR (14 dic, Jenny): dos videos verticales de CTH, uno por sede. Se quedan en pausa y no se descargan hasta que la persona toca reproducir (preload="none").
+     Mientras llegan los archivos originales, cada video muestra una foto de la Unidad como portada y no reproduce nada. Al llegar: agregar <source src="assets/como-llegar-....mp4" type="video/mp4">, poner de portada un cuadro del propio video y quitar «[video pendiente]». -->
+<div style="flex: 1 1 300px; min-width: 0; max-width: 560px; height: 420px; display: flex; gap: 12px;">
+<figure class="llegar" id="llegar-san-bernardino" style="margin: 0; flex: 1 1 0; min-width: 0; height: 100%;"><video controls playsinline preload="none" poster="assets/tira-consultorio.jpg" aria-label="Video: cómo llegar a la sede San Bernardino"></video><figcaption>Cómo llegar<strong>San Bernardino</strong><span>[video pendiente]</span></figcaption></figure>
+<figure class="llegar" id="llegar-altamira" style="margin: 36px 0 0; flex: 1 1 0; min-width: 0; height: calc(100% - 36px);"><video controls playsinline preload="none" poster="assets/tira-equipo.jpg" aria-label="Video: cómo llegar a la sede Altamira"></video><figcaption>Cómo llegar<strong>Altamira</strong><span>[video pendiente]</span></figcaption></figure>
+</div>
 </div>
 </div>
 </section>
@@ -134,16 +152,16 @@ summary::-webkit-details-marker{display:none}
 <span style="align-self: flex-start; display: inline-flex; align-items: center; min-height: 28px; padding: 0 12px; border-radius: 999px; background: #84B953; color: #013451; font-size: 13px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase;">Sede principal</span>
 <span style="font-size: 24px; font-weight: 700;">San Bernardino</span>
 <span style="font-size: 16px; line-height: 1.6; color: #D4E7EE;">Centro Clínico Profesional Caracas, piso 13, consultorio 1308.</span>
-<a href="#sedes" style="align-self: flex-start; font-size: 15px; font-weight: 700; color: #84B953;">[Ver en el mapa]</a>
+<a href="#llegar-san-bernardino" data-reproducir style="align-self: flex-start; font-size: 15px; font-weight: 700; color: #84B953;">Ver cómo llegar ↑</a>
 </div>
 <div style="padding: 30px; border-radius: 18px; background: #FFFFFF; border: 1px solid #C9D9DE; display: flex; flex-direction: column; gap: 12px;">
 <span style="align-self: flex-start; display: inline-flex; align-items: center; min-height: 28px; padding: 0 12px; border-radius: 999px; background: #D4E7EE; color: #013451; font-size: 13px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase;">Sede</span>
 <span style="font-size: 24px; font-weight: 700;">Altamira</span>
 <span style="font-size: 16px; line-height: 1.6; color: #514C4C;">Av. Francisco de Miranda, Edificio Banco del Orinoco, dentro de OH Laboratorio, Urb. La Floresta.</span>
-<a href="#sedes" style="align-self: flex-start; font-size: 15px; font-weight: 700; color: #167E89;">[Ver en el mapa]</a>
+<a href="#llegar-altamira" data-reproducir style="align-self: flex-start; font-size: 15px; font-weight: 700; color: #167E89;">Ver cómo llegar ↑</a>
 </div>
 </div>
-<a href="preguntas-frecuentes.html#ubicacion" style="align-self: center; font-size: 16px; font-weight: 700; color: #167E89;">¿Cómo llegar? Ver preguntas frecuentes →</a>
+
 </div>
 </section>
 
@@ -152,7 +170,7 @@ summary::-webkit-details-marker{display:none}
 <div style="max-width: 1200px; margin: 0 auto; padding: 72px 24px; display: flex; flex-direction: column; gap: 32px;">
 <div style="display: flex; flex-direction: column; gap: 12px; text-align: center; align-items: center;">
 <h2 id="lesiones" style="margin: 0; font-size: 32px; line-height: 1.2; font-weight: 700;">Tratamos heridas simples y de<br><em style="color: #00A0D0;">difícil cicatrización</em></h2>
-<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #514C4C; max-width: 680px;">Cada herida es diferente. Un médico evalúa tu caso y diseña un plan de curación con apósitos de tecnología avanzada.</p>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #514C4C; max-width: 680px;">Un médico evalúa tu caso, diseña tu plan de curación con apósitos de tecnología avanzada y te acompaña en cada control.</p>
 </div>
 <div style="width: 100%; max-width: 860px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px;">
 <a href="#cita" style="display: flex; flex-direction: column; gap: 10px; padding: 26px; border-radius: 16px; border: 1px solid #C9D9DE; color: #013451; text-decoration: none;"><span style="font-size: 20px; font-weight: 700;">Pie diabético</span><span style="font-size: 15px; line-height: 1.5; color: #514C4C;">Cuidado de la herida, control de infecciones y descarga de presión para recuperar la movilidad.</span><span style="font-size: 15px; font-weight: 700; color: #167E89;">Saber más →</span></a>
@@ -166,36 +184,18 @@ summary::-webkit-details-marker{display:none}
 <!-- ETHICAL SHIELDS GROUP · PUENTE A MEDICAL SHIELDS («Productos que usamos»). Reservado e invisible: se aplica al migrar CTH a Cloudflare Pages (regla del grupo del 19 nov 2026, en cumbre-web/docs/DECISIONES-VIGENTES.md). Se presenta como criterio clínico, nunca como venta al paciente. El texto lo valida la Dra. Milagros Jaimes. -->
 <div data-grupo="puente-productos" hidden></div>
 
-<!-- TECNOLOGÍA LÁSER (texto enviado por la Dra. Milagros Jaimes, 11 nov 2026; validado). Mismo equipo que se usará en prevención y cosmetología. -->
-<section id="laser" aria-labelledby="laser-t" style="background: #024448; color: #FFFFFF;">
-<div style="max-width: 1200px; margin: 0 auto; padding: 72px 24px; display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-start;">
-<div style="flex: 1 1 340px; display: flex; flex-direction: column; gap: 16px;">
-<span style="font-size: 13px; font-weight: 700; color: #84B953; text-transform: uppercase; letter-spacing: 0.06em;">Tecnología láser</span>
-<h2 id="laser-t" style="margin: 0; font-size: 32px; line-height: 1.2; font-weight: 700; color: #FFFFFF;">Unidad de Cicatrización Avanzada con <em style="color: #46B7E0;">Tecnología Láser</em></h2>
-<p style="margin: 0; font-size: 18px; line-height: 1.6;">Aceleramos el cierre de heridas complejas con tecnología láser de última generación.</p>
-<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #D4E7EE;">El mismo equipo se usa en <a href="fisiatria.html" style="color: #FFFFFF; font-weight: 700;">fisiatría y terapia láser</a>, apoya el <a href="prevencion-de-complicaciones.html" style="color: #FFFFFF; font-weight: 700;">cuidado preventivo</a> y, próximamente, el <a href="cuidado-de-la-piel.html" style="color: #FFFFFF; font-weight: 700;">cuidado de tu piel</a>.</p>
-<a href="#cita" style="align-self: flex-start; display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border-radius: 999px; background: #84B953; color: #013451; font-weight: 700; font-size: 16px; text-decoration: none;">Agenda tu evaluación</a>
-</div>
-<ul style="flex: 1 1 440px; margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 14px;">
-<li style="display: flex; flex-direction: column; gap: 6px; padding: 22px 24px; border-radius: 16px; background: rgba(255,255,255,0.08);"><span style="font-size: 17px; font-weight: 700; color: #84B953;">¿Cómo actúa?</span><span style="font-size: 15px; line-height: 1.6;">Utilizamos láser de alta y baja potencia para reducir la inflamación, eliminar bacterias y estimular la formación de tejido sano.</span></li>
-<li style="display: flex; flex-direction: column; gap: 6px; padding: 22px 24px; border-radius: 16px; background: rgba(255,255,255,0.08);"><span style="font-size: 17px; font-weight: 700; color: #84B953;">Heridas que tratamos</span><span style="font-size: 15px; line-height: 1.6;">Úlceras por pie diabético, úlceras vasculares, heridas quirúrgicas con retraso en el cierre y úlceras por presión (escaras).</span></li>
-<li style="display: flex; flex-direction: column; gap: 6px; padding: 22px 24px; border-radius: 16px; background: rgba(255,255,255,0.08);"><span style="font-size: 17px; font-weight: 700; color: #84B953;">Ventajas</span><span style="font-size: 15px; line-height: 1.6;">Procedimiento 100% ambulatorio, sin quirófano, indoloro y respaldado por un equipo multidisciplinario (heridas, infectología, cirugía, nutrición).</span></li>
-</ul>
-</div>
-</section>
-
 <!-- ECOGRAFÍA Y DOPPLER (texto enviado por la Dra. Milagros Jaimes, 11 nov 2026; validado). Se usa en Cuidamos tu herida y en Prevención y cuidado de la piel. -->
-<section id="ecografia" aria-labelledby="eco-t" style="background: #F6F7F7;">
+<section id="ecografia" aria-labelledby="eco-t" style="background: #FFFFFF;">
 <div style="max-width: 1200px; margin: 0 auto; padding: 72px 24px; display: flex; flex-direction: column; gap: 28px;">
 <div style="display: flex; flex-direction: column; gap: 10px; text-align: center; align-items: center;">
 <span style="font-size: 13px; font-weight: 700; color: #167E89; text-transform: uppercase; letter-spacing: 0.06em;">Diagnóstico</span>
-<h2 id="eco-t" style="margin: 0; font-size: 32px; line-height: 1.2; font-weight: 700;">Servicio de Ecografía General y <em style="color: #00A0D0;">Doppler</em></h2>
-<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #514C4C; max-width: 720px;">Diagnóstico preciso y en tiempo real para respaldar tu tratamiento médico o fisiátrico.</p>
+<h2 id="eco-t" style="margin: 0; font-size: 32px; line-height: 1.2; font-weight: 700;">Servicio de Ecografía <em style="color: #00A0D0;">Doppler</em></h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #514C4C; max-width: 720px;">Diagnóstico preciso y en tiempo real para respaldar tu tratamiento médico o fisiátrico, en nuestra sede de San Bernardino.</p>
 </div>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px;">
-<div style="padding: 24px; border-radius: 16px; background: #FFFFFF; display: flex; flex-direction: column; gap: 8px;"><span style="font-size: 18px; font-weight: 700; color: #013451;">¿En qué consiste?</span><span style="font-size: 15px; line-height: 1.6; color: #514C4C;">Contamos con un equipo de ecografía de alta precisión para evaluar de forma directa y no invasiva los tejidos blandos, el sistema musculoesquelético y el flujo sanguíneo vascular.</span></div>
-<div style="padding: 24px; border-radius: 16px; background: #FFFFFF; display: flex; flex-direction: column; gap: 8px;"><span style="font-size: 18px; font-weight: 700; color: #013451;">Aplicaciones principales</span><ul style="margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 6px; font-size: 15px; line-height: 1.6; color: #514C4C;"><li>Valoración de la circulación y estado profundo en heridas complejas y pie diabético (Doppler).</li><li>Diagnóstico exacto de lesiones en tendones, ligamentos, músculos y articulaciones.</li></ul></div>
-<div style="padding: 24px; border-radius: 16px; background: #FFFFFF; display: flex; flex-direction: column; gap: 8px;"><span style="font-size: 18px; font-weight: 700; color: #013451;">Ventajas</span><span style="font-size: 15px; line-height: 1.6; color: #514C4C;">Resultados inmediatos en el consultorio, sin dolor y esenciales para que el equipo médico defina el abordaje terapéutico más acertado para tu caso.</span></div>
+<div style="padding: 24px; border-radius: 16px; background: #FFFFFF; border: 1px solid #C9D9DE; display: flex; flex-direction: column; gap: 8px;"><span style="font-size: 18px; font-weight: 700; color: #013451;">¿En qué consiste?</span><span style="font-size: 15px; line-height: 1.6; color: #514C4C;">Contamos con un equipo de ecografía de alta precisión para evaluar de forma directa y no invasiva los tejidos blandos, el sistema musculoesquelético y el flujo sanguíneo vascular.</span></div>
+<div style="padding: 24px; border-radius: 16px; background: #FFFFFF; border: 1px solid #C9D9DE; display: flex; flex-direction: column; gap: 8px;"><span style="font-size: 18px; font-weight: 700; color: #013451;">Aplicaciones principales</span><ul style="margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 6px; font-size: 15px; line-height: 1.6; color: #514C4C;"><li>Valoración de la circulación y estado profundo en heridas complejas y pie diabético (Doppler).</li><li>Diagnóstico exacto de lesiones en tendones, ligamentos, músculos y articulaciones.</li></ul></div>
+<div style="padding: 24px; border-radius: 16px; background: #FFFFFF; border: 1px solid #C9D9DE; display: flex; flex-direction: column; gap: 8px;"><span style="font-size: 18px; font-weight: 700; color: #013451;">Ventajas</span><span style="font-size: 15px; line-height: 1.6; color: #514C4C;">Resultados inmediatos en el consultorio, sin dolor y esenciales para que el equipo médico defina el abordaje terapéutico más acertado para tu caso.</span></div>
 </div>
 <div style="padding: 24px 28px; border-radius: 16px; background: #013451; color: #FFFFFF; display: flex; flex-wrap: wrap; gap: 16px 24px; align-items: center; justify-content: space-between;">
 <div style="flex: 1 1 360px; display: flex; flex-direction: column; gap: 6px;"><span style="font-size: 13px; font-weight: 700; color: #84B953; text-transform: uppercase; letter-spacing: 0.06em;">Jornadas de ecografía</span><span style="font-size: 17px; line-height: 1.5;">Realizamos jornadas de ecografía. Próximamente publicaremos nuestra nueva jornada.</span></div>
@@ -203,6 +203,25 @@ summary::-webkit-details-marker{display:none}
 </div>
 </div>
 </section>
+<!-- TECNOLOGÍA LÁSER (14 dic, Jenny): el equipo todavía no se usa; la sección va como «Próximamente».
+     Mismo formato del 11 nov (texto a la izquierda, fichas a la derecha), con fichas blancas. Textos de la Dra. Milagros (11 nov).
+     «¿Para qué sirve?»: funciones del equipo según el fabricante (Triangel, 980 + 1470 nm) que encajan con CTH; sin arañitas ni hongos (Jenny). -->
+<section id="laser" aria-labelledby="laser-t" style="background: #024448; color: #FFFFFF;">
+<div style="max-width: 1200px; margin: 0 auto; padding: 72px 24px; display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-start;">
+<div style="flex: 1 1 340px; display: flex; flex-direction: column; gap: 16px;">
+<span style="font-size: 13px; font-weight: 700; color: #84B953; text-transform: uppercase; letter-spacing: 0.06em;">Próximamente</span>
+<h2 id="laser-t" style="margin: 0; font-size: 32px; line-height: 1.2; font-weight: 700; color: #FFFFFF;">Unidad de Cicatrización Avanzada con <em style="color: #46B7E0;">Tecnología Láser</em></h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.6;">Aceleramos el cierre de heridas complejas con tecnología láser de última generación.</p>
+</div>
+<ul class="laser-g">
+<li class="laser-f"><span class="laser-n">Heridas que tratamos</span><span class="laser-d">Úlceras por pie diabético, úlceras vasculares, heridas quirúrgicas con retraso en el cierre y úlceras por presión (escaras).</span></li>
+<li class="laser-f"><span class="laser-n">¿Cómo actúa?</span><span class="laser-d">Láser de alta y baja potencia que reduce la inflamación, elimina bacterias y estimula la formación de tejido sano.</span></li>
+<li class="laser-f"><span class="laser-n">¿Para qué sirve?</span><ul class="laser-l"><li>Cicatrización de heridas</li><li><a href="fisiatria.html">Fisiatría y dolor</a></li><li>Tratamiento de várices</li><li><a href="cuidado-de-la-piel.html">Cuidado de la piel</a></li></ul></li>
+<li class="laser-f"><span class="laser-n">Ventajas</span><span class="laser-d">Procedimiento 100% ambulatorio, sin quirófano, indoloro y respaldado por un equipo multidisciplinario (heridas, infectología, cirugía, nutrición).</span></li>
+</ul>
+</div>
+</section>
+
 
 <!-- UNIDAD MULTIDISCIPLINARIA -->
 <section aria-labelledby="multi" style="background: #FFFFFF; border-left: 14px solid #84B953; border-right: 14px solid #84B953;">
@@ -278,7 +297,7 @@ summary::-webkit-details-marker{display:none}
 </div></div>
 <div data-if="c2Open" hidden><div class="step-panel" style="display: flex; flex-wrap: wrap; gap: 32px; align-items: center; justify-content: space-between;">
 <div style="display: flex; flex-direction: column; gap: 8px; flex: 1 1 320px;"><span style="font-size: 20px; font-weight: 700;">Te evaluamos</span><span style="font-size: 16px; line-height: 1.6; color: #514C4C;">Un médico revisa tu herida y tus antecedentes para definir el tratamiento. Puedes atenderte en nuestras sedes, en tu casa o por telemedicina.</span></div>
-<a href="#donde" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border-radius: 999px; color: #013451; font-weight: 700; font-size: 16px; text-decoration: none; border: 2px solid #013451;">Ver dónde te atendemos ↓</a>
+<a href="#sedes" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border-radius: 999px; color: #013451; font-weight: 700; font-size: 16px; text-decoration: none; border: 2px solid #013451;">Ver las sedes ↑</a>
 </div></div>
 <div data-if="c3Open" hidden><div class="step-panel" style="display: flex; flex-wrap: wrap; gap: 32px; align-items: center; justify-content: space-between;">
 <div style="display: flex; flex-direction: column; gap: 8px; flex: 1 1 320px;"><span style="font-size: 20px; font-weight: 700;">Recibe tu plan de cuidado</span><span style="font-size: 16px; line-height: 1.6; color: #514C4C;">El especialista define tu tratamiento y te acompaña en cada control. Para tu primera cita, trae tus informes médicos previos, la lista de medicamentos que tomas y tus exámenes recientes, si los tienes.</span></div>
@@ -288,55 +307,11 @@ summary::-webkit-details-marker{display:none}
 </div>
 </section>
 
-<!-- DÓNDE TE ATENDEMOS -->
-<section id="donde" aria-labelledby="donde-t" style="background: #FFFFFF;">
-<div style="max-width: 1200px; margin: 0 auto; padding: 72px 24px; display: flex; flex-direction: column; gap: 32px;">
-<h2 id="donde-t" style="margin: 0; font-size: 32px; font-weight: 700; text-align: center;">Dónde <em style="color: #00A0D0;">te atendemos</em></h2>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px;">
-<div style="padding: 28px; border-radius: 18px; background: #F6F7F7; display: flex; flex-direction: column; gap: 10px;">
-<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#167E89" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V7l7-4 7 4v14M10 21v-4h4v4"></path></svg>
-<span style="font-size: 21px; font-weight: 700;">En nuestras sedes</span>
-<span style="font-size: 15px; line-height: 1.5; color: #514C4C;">San Bernardino: Centro Clínico Profesional Caracas, piso 13, consultorio 1308.</span>
-<span style="font-size: 15px; line-height: 1.5; color: #514C4C;">Altamira: Av. Francisco de Miranda, Edificio Banco del Orinoco, dentro de OH Laboratorio, Urb. La Floresta.</span>
-<a href="#sedes" style="margin-top: auto; font-size: 15px; font-weight: 700; color: #167E89; text-decoration: none;">Ver las sedes ↑</a>
-</div>
-<div style="padding: 28px; border-radius: 18px; background: #F6F7F7; display: flex; flex-direction: column; gap: 10px;">
-<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#167E89" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 12 4l9 7"></path><path d="M5 10v10h14V10"></path><path d="M10 20v-6h4v6"></path></svg>
-<span style="font-size: 21px; font-weight: 700;">A domicilio</span>
-<span style="font-size: 15px; line-height: 1.5; color: #514C4C;">En Caracas, para pacientes con movilidad reducida o que prefieren atenderse en casa. En algunas zonas no aplica; en esos casos te ofrecemos telemedicina.</span>
-<a href="atencion-domiciliaria.html" style="margin-top: auto; font-size: 15px; font-weight: 700; color: #167E89; text-decoration: none;">Ver más →</a>
-</div>
-<div style="padding: 28px; border-radius: 18px; background: #F6F7F7; display: flex; flex-direction: column; gap: 10px;">
-<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#167E89" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"></rect><path d="M8 20h8M12 16v4"></path></svg>
-<span style="font-size: 21px; font-weight: 700;">Por telemedicina</span>
-<span style="font-size: 15px; line-height: 1.5; color: #514C4C;">Consulta a distancia para orientar tu caso y darle seguimiento.</span>
-<a href="telemedicina.html" style="margin-top: auto; font-size: 15px; font-weight: 700; color: #167E89; text-decoration: none;">Ver más →</a>
-</div>
-</div>
-</div>
-</section>
-
-<!-- BENEFICIOS -->
-<section aria-labelledby="benef-t" style="background: #F6F7F7;">
-<div style="max-width: 1200px; margin: 0 auto; padding: 72px 24px; display: flex; flex-direction: column; gap: 28px;">
-<h2 id="benef-t" style="margin: 0; font-size: 32px; line-height: 1.2; font-weight: 700; text-align: center;">Por qué atenderte en <em style="color: #00A0D0;">la Unidad</em></h2>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px;">
-<div style="padding: 26px; border-radius: 16px; background: #FFFFFF; display: flex; flex-direction: column; gap: 8px;"><span style="font-size: 19px; font-weight: 700;">[Beneficio 1]</span><span style="font-size: 15px; line-height: 1.5; color: #514C4C;">[Texto por definir con CTH y validar con la Dra. Milagros Jaimes]</span></div>
-<div style="padding: 26px; border-radius: 16px; background: #FFFFFF; display: flex; flex-direction: column; gap: 8px;"><span style="font-size: 19px; font-weight: 700;">[Beneficio 2]</span><span style="font-size: 15px; line-height: 1.5; color: #514C4C;">[Texto por definir con CTH y validar con la Dra. Milagros Jaimes]</span></div>
-<div style="padding: 26px; border-radius: 16px; background: #FFFFFF; display: flex; flex-direction: column; gap: 8px;"><span style="font-size: 19px; font-weight: 700;">[Beneficio 3]</span><span style="font-size: 15px; line-height: 1.5; color: #514C4C;">[Texto por definir con CTH y validar con la Dra. Milagros Jaimes]</span></div>
-</div>
-</div>
-</section>
-
 <!-- PREGUNTAS DE LA UNIDAD -->
 <section aria-labelledby="faq-u" style="background: #FFFFFF;">
 <div style="max-width: 1200px; margin: 0 auto; padding: 64px 24px; display: flex; flex-direction: column; gap: 24px; align-items: center; text-align: center;">
 <h2 id="faq-u" style="margin: 0; font-size: 28px; font-weight: 700;">¿Tienes dudas?</h2>
-<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 14px;">
-<a href="preguntas-frecuentes.html#unidad" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border-radius: 999px; border: 2px solid #013451; color: #013451; font-weight: 700; font-size: 16px; text-decoration: none;">Preguntas sobre la Unidad</a>
-<a href="preguntas-frecuentes.html#ubicacion" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border-radius: 999px; border: 2px solid #013451; color: #013451; font-weight: 700; font-size: 16px; text-decoration: none;">Ubicación y horario</a>
-<a href="preguntas-frecuentes.html#laser" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border-radius: 999px; border: 2px solid #013451; color: #013451; font-weight: 700; font-size: 16px; text-decoration: none;">Láser y ecografía</a>
-</div>
+<a href="preguntas-frecuentes.html" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border-radius: 999px; border: 2px solid #013451; color: #013451; font-weight: 700; font-size: 16px; text-decoration: none;">Ver preguntas frecuentes</a>
 </div>
 </section>
 
@@ -397,8 +372,8 @@ Solicitar una cita</a>
 <a class="wa-float" href="https://wa.me/584166181760?text=Hola%2C%20quiero%20informaci%C3%B3n%20(WEB-UNIDAD)" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp"><svg width="32" height="32" viewBox="0 0 24 24" fill="#FFFFFF" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.7 11.7 0 0 0 4.5 4c1.7.7 2.3.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"></path></svg><span class="wa-tip" aria-hidden="true">Escríbenos por WhatsApp</span></a>
 </div>
 
-<script src="assets/equipo.js?v=20261209"></script>
-<script src="assets/app.js?v=20261209"></script>
+<script src="assets/equipo.js?v=20261214b"></script>
+<script src="assets/app.js?v=20261214"></script>
 <script src="assets/grupo.js"></script>
 </body>
 </html>
