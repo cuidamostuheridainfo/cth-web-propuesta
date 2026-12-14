@@ -50,6 +50,7 @@ Al terminar cada sesión: actualizar `ESTADO.md`, `PENDIENTES.md` y `DECISIONES-
 - **Un solo WhatsApp:** todos los botones van al mismo número (+58 416-618-1760). El texto del mensaje dice qué necesita la persona («quiero agendar una cita», «quisiera el enlace para IRIS») y el código dice de qué página viene.
 - **Productos con precio y pedido por WhatsApp (4 dic):** la web muestra el precio público final por unidad, en USD, de las listas que envía CTH, y arma un pedido que se envía por WhatsApp. La web no cobra ni guarda pedidos. Los servicios siguen sin precios.
 - **Ningún dato clínico** en formularios, en el mensaje precargado de WhatsApp ni en Analytics. El código de origen es neutro (por ejemplo `WEB-INICIO`), nunca el nombre de una lesión.
+- **Títulos y subtítulos sin punto final (14 dic, norma de la RAE):** un título que va solo en su línea no lleva punto al final. Si tiene dos oraciones en la misma línea, se conserva el punto del medio; si cada oración va en su propia línea, no lleva ninguno.
 - **Tono:** «tú» para pacientes; «usted» para instituciones queda pendiente de confirmar.
 - **Accesibilidad:** cada animación respeta «reducir movimiento»; contraste mínimo AA (ver identidad visual en el documento de diseño).
 - **Cambios:** se edita el HTML de este repositorio, se prueba en escritorio y en teléfono (390 px), y se sube a `main`. GitHub Pages publica solo en 1 o 2 minutos.

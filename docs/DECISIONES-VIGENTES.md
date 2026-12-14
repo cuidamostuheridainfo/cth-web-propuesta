@@ -267,3 +267,7 @@ Reemplaza, solo para los productos, «la web no vende ni muestra precios» (11 n
 - **Cuando las fuentes no coinciden en el nivel de exudado, va el de Covalon** (por ejemplo, Foam con borde: leve a moderado).
 - **IV Clear® y SurgiClear®** llevan siempre visible: «No se usa si hay alergia o sensibilidad a la clorhexidina o a la plata»; IV Clear®, además, «Lo coloca el personal de salud». Se confirma con las instrucciones de uso del fabricante.
 - **Precios:** se mantienen los de la lista de CTH (precio al cliente final, según entiende Jenny) mientras CTH responde por la diferencia de 30 % con Shopify.
+
+## Títulos sin punto final (14 dic 2026, Jenny)
+
+- **Los títulos y subtítulos no llevan punto final** cuando van solos en su línea (norma de la RAE). Si tienen dos oraciones en la misma línea, se conserva el punto del medio; si cada oración va en su propia línea, no llevan ninguno. Aplicado en los dos títulos del inicio que lo tenían: la portada («Prevenimos y tratamos tus heridas / Cuidamos tu piel») y el cierre («Una herida que no sana afecta tu calidad de vida. No esperes más»).
