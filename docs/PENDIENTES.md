@@ -1,6 +1,6 @@
 # PENDIENTES — Rediseño web de CTH
 
-Última actualización: 10 dic 2026.
+Última actualización: 14 dic 2026.
 
 ## Productos y pedido (4 dic)
 
@@ -75,6 +75,9 @@ Del artículo de Graticle («Way too early 2027 web design predictions»; agenci
 
 ## Unidad (14 dic)
 
+- **Videos «Cómo llegar»:** CTH envía los originales de San Bernardino y Altamira (ver «Video guía a cada sede»).
+- **Láser:** cuando CTH avise que está armado, quitar «Próximamente» de la sección del láser de Unidad y revisar los textos con la Dra. Milagros (¿Para qué sirve?: várices y cuidado de la piel todavía no tienen texto validado).
+- **Avisar a la Dra. Milagros** de los dos cambios en sus textos: «ecografía Doppler» en la pregunta frecuente y el láser en «Próximamente» en Unidad.
 - **Enfermera Carmen:** Jenny pide a CTH su pieza (foto), su nombre completo y, si se publican, sus días y horario. Va en «Cuidado de heridas», con «Enfermería» y sin especialidad médica. No es la Carmen que atiende los correos de Shopify, salvo que CTH diga lo contrario.
 
 ## Para el comité (enviado el 19 nov)

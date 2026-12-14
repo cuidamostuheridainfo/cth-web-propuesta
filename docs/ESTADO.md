@@ -1,11 +1,11 @@
 # ESTADO — Rediseño web de CTH
 
-Última actualización: 10 dic 2026 (Telemedicina completa, preguntas frecuentes validadas por la Dra. Milagros, 13 de 19 subfamilias del catálogo con texto y fotos).
+Última actualización: 14 dic 2026 (Unidad revisada completa: videos «Cómo llegar», ecografía Doppler, láser «Próximamente», OH Laboratorio y página más corta; títulos sin punto final).
 
 ## Dónde estamos
 
 - **Fase actual:** propuesta de diseño con el inicio en **cuatro módulos** y **siete landing pages**. El 11 nov entraron las primeras respuestas de CTH y el texto de la Dra. Milagros sobre el equipo y los equipos (láser, fisiatría con láser, ecografía y Doppler).
-- **Publicada en:** https://cuidamostuheridainfo.github.io/cth-web-propuesta/ (con `noindex`). Último commit publicado: `86a727f` (10 dic). El 10 dic se publicaron `30c3c86` (Telemedicina, con el cierre del 9 dic), `232f3d4` y `86a727f` (CovaWound Silicone con borde); el resto del 10 dic, con este cierre, va en un solo commit: «Telemedicina, preguntas frecuentes validadas y catálogo Covalon (10 dic)». El 9 dic hubo seis commits (de `963d1d0` a `76637d4`, ver `BITACORA.md`). El 8 dic se cerró con `47f54be`. El 8 dic hubo 12 commits (de `b67e9ef` a `00779fb`, ver `BITACORA.md`). Antes, `dffc0d7` (7 dic, video del inicio en pausa), `1cdd44d` (7 dic, los 22 precios que faltaban), `a58d58a` (7 dic, descripciones del fabricante y «Ver más»; también subió la carpeta `trabajo/`) y `50cff19` (4 dic, catálogo por niveles). El 4 dic se hizo por error en `cumbre-web` el commit `c89f1cc` con el mensaje de CTH; su contenido son documentos de la Cumbre (ver `BITACORA.md`).
+- **Publicada en:** https://cuidamostuheridainfo.github.io/cth-web-propuesta/ (con `noindex`). Último commit publicado: `6c91523` (14 dic). El 14 dic hubo tres commits: `0a1586b` (títulos sin punto final), `aacb3e7` y `6c91523` (Unidad revisada); este cierre va en un commit aparte. Antes, `878544d` (10 dic). El 10 dic se publicaron `30c3c86` (Telemedicina, con el cierre del 9 dic), `232f3d4` y `86a727f` (CovaWound Silicone con borde); el resto del 10 dic, con este cierre, va en un solo commit: «Telemedicina, preguntas frecuentes validadas y catálogo Covalon (10 dic)». El 9 dic hubo seis commits (de `963d1d0` a `76637d4`, ver `BITACORA.md`). El 8 dic se cerró con `47f54be`. El 8 dic hubo 12 commits (de `b67e9ef` a `00779fb`, ver `BITACORA.md`). Antes, `dffc0d7` (7 dic, video del inicio en pausa), `1cdd44d` (7 dic, los 22 precios que faltaban), `a58d58a` (7 dic, descripciones del fabricante y «Ver más»; también subió la carpeta `trabajo/`) y `50cff19` (4 dic, catálogo por niveles). El 4 dic se hizo por error en `cumbre-web` el commit `c89f1cc` con el mensaje de CTH; su contenido son documentos de la Cumbre (ver `BITACORA.md`).
 - **No se publica todavía como sitio final:** faltan contenido de CTH y las decisiones del comité.
 - **Documento de diseño completo:** Doc de Claude (enlace en `CLAUDE.md`), secciones 1 a 14. No se actualizó el 9 nov; la estructura vigente es la de este archivo y `DECISIONES-VIGENTES.md`.
 - **Propuesta del área corporativa (9 nov):** Doc de Claude «CTH Corporativo — Propuesta para desarrollar el área de servicios a empresas»: https://claude.ai/artifact/B64YgbKyJW7if5Zo7WPfvW. Es para presentarla a CTH; contiene análisis comercial interno y **no** se sube a este repositorio público.
@@ -13,6 +13,17 @@
 - **Hosting (19 nov):** el sitio final irá a Cloudflare Pages (plan gratuito), no a Netlify. Primero se migra la Cumbre; después, CTH.
 - El 9 nov se publicó la propuesta para la revisión del comité.
 - 11 nov: llegaron las respuestas a los puntos 2, 3 y parte del 4 del mensaje del 30 oct (detalle en `PENDIENTES.md`). El logo del grupo quedó elegido el 16 nov (completado). El feedback de Social Media todavía no llega.
+
+## 14 dic 2026
+
+- **Títulos sin punto final** (norma de la RAE): los dos del inicio que lo tenían (portada y cierre). Regla nueva en `CLAUDE.md`.
+- **Unidad revisada completa,** sección por sección con Jenny. Quedó así: encabezado («Equipo multidisciplinario y personal dedicado a darte la mejor atención. Equipos de última generación.») con los dos videos «Cómo llegar», Nuestras sedes, Tratamos heridas, Ecografía Doppler, Láser (próximamente), Una unidad multidisciplinaria, Cómo te atendemos, ¿Tienes dudas? y el cierre. Salen «Dónde te atendemos» y «¿Por qué elegir la Unidad?» por redundantes. En el teléfono pasó de unos 12.200 a unos 9.900 píxeles de alto.
+- **Videos «Cómo llegar»:** en lugar de las dos fotos verticales del encabezado, uno por sede, con portada provisional y «[video pendiente]». CTH tiene los reels (Altamira, Instagram 31 ago, 47 s, recorrido real hasta la puerta del consultorio; y San Bernardino) y está pidiendo los originales. En «Nuestras sedes», «Ver cómo llegar ↑» sube al video de esa sede y lo reproduce (`assets/app.js`). Sin Google Maps ni Waze. Se descartó hacer el video con Magnific: un mapa o un edificio inventados no sirven para guiar.
+- **Láser:** el equipo (Triangel, láser de diodo 980 + 1470 nm; protocolo de várices y video de armado del fabricante, enviados por Jenny) ya está en San Bernardino, pero falta armarlo. En Unidad la sección dice «Próximamente», con Heridas que tratamos, ¿Cómo actúa?, ¿Para qué sirve? (heridas, fisiatría y dolor, várices, cuidado de la piel) y Ventajas, en fichas blancas. Fisiatría, el inicio, Prevención y la pregunta frecuente no se tocan (CTH).
+- **Ecografía Doppler** (nombre correcto): ya se hace, en San Bernardino; va antes del láser y sale de los botones de especialidades. Corregido también en Prevención y en la pregunta frecuente.
+- **OH Laboratorio:** se presenta como aliado (procesa los exámenes), en el panel de laboratorio de Unidad.
+- Las dos sedes tienen todas las especialidades; el láser y la ecografía, solo San Bernardino.
+- Pruebas a 1280 y 390 px después de cada cambio: sin errores, sin desborde y sin enlaces internos rotos.
 
 ## 10 dic 2026
 
@@ -106,7 +117,7 @@
 | Página | Módulo | Código de WhatsApp |
 |---|---|---|
 | `corporativo.html` | Corporativo e instituciones (Empresas, Aseguradoras, Instituciones, Hospitales clínicas y cirujanos, cómo trabajamos, formulario de propuesta) | `WEB-CORPORATIVO` |
-| `unidad.html` | Cuidamos tu herida (sedes, qué atendemos, láser para heridas, ecografía y Doppler con jornadas, unidad multidisciplinaria con los cuatro especialistas publicados, cómo y dónde te atendemos) | `WEB-UNIDAD` (jornadas: `WEB-ECOGRAFIA`) |
+| `unidad.html` | Cuidamos tu herida (encabezado con videos «Cómo llegar», sedes, qué atendemos, ecografía Doppler con jornadas, láser «Próximamente», unidad multidisciplinaria con los cuatro especialistas publicados y OH Laboratorio, cómo te atendemos; 14 dic) | `WEB-UNIDAD` (jornadas: `WEB-ECOGRAFIA`) |
 | `atencion-domiciliaria.html` | Cuidamos tu herida | `WEB-DOMICILIO` |
 | `telemedicina.html` | Cuidamos tu herida | `WEB-TELEMEDICINA` |
 | `prevencion-de-complicaciones.html` | Prevención y cuidado de la piel (con láser y ecografía en la prevención) | `WEB-PREVENCION` |
@@ -137,7 +148,7 @@ Revisión del 11 nov: las nueve páginas sin enlaces internos rotos, sin errores
 4b. **Propuesta para la gerencia (4 dic):** presentarla y conseguir las respuestas de José Alberto (empresa CTH en GESPRO, tienda, enlaces, kits, clave de lectura) y las decisiones de la gerencia (formas de pago, entrega, atención, lista de precios).
 4c. **SEO, datos para Google y preguntas frecuentes:** las cuatro decisiones quedaron cerradas el 9 dic y las preguntas de servicios están en la página. Siguen: cuenta de CTH como usuario en Search Console, revisar el TXT `bCZRo9S5`, los datos para Google y las preguntas de productos y cuidados.
 4d. **Catálogo producto por producto (8 dic):** nombre de Shopify, texto aprobado por Jenny y fotos. Hechas 13 de 19 subfamilias (10 dic). Siguen los tres Hydrocolloid (cuando responda la Dra. Milagros) y los tres Platsul (con los prospectos de Venezuela).
-4e. **Páginas con beneficios vacíos (9 dic):** Atención domiciliaria y Telemedicina completas (10 dic). Siguen Unidad, Prevención de complicaciones, Cuidamos tu piel y Corporativo, con el mismo método (texto aprobado por Jenny y página más corta).
+4e. **Páginas con beneficios vacíos (9 dic):** Atención domiciliaria y Telemedicina completas (10 dic); Unidad revisada completa (14 dic, sin sección de beneficios). Siguen Prevención de complicaciones, Cuidamos tu piel y Corporativo, revisándolas sección por sección con Jenny, con capturas.
 5. Inventario SEO y mapa de redirecciones: **inventario hecho el 24 nov** (`docs/MIGRACION-CTH.md` y `docs/seo/inventario-shopify.tsv`, 111 direcciones con su propuesta). Faltan las decisiones D1, D3 y D5 (D4 y D6, cerradas el 9 dic) y los datos del administrador de Shopify; después se arma `_redirects`.
 6. Al migrar CTH a Cloudflare Pages (después de la Cumbre): evaluación de seguridad de los datos médicos, envío de los formularios y aplicación de las piezas del grupo.
 

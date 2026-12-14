@@ -146,3 +146,15 @@
 - Pruebas con Playwright a 1280 y 390 px después de cada cambio, con los 74 productos abiertos uno por uno: sin errores ni desborde.
 - Registro de cambios del plan común: anotado el uso de fotos de medicalshields.com en CTH y las diferencias de nivel de exudado en esa web. Sigue sin confirmar lo del 4 dic.
 - Commits del día (Jenny): `30c3c86`, `232f3d4` y `86a727f`. El resto (preguntas frecuentes, catálogo y este cierre) va en un solo commit: «Telemedicina, preguntas frecuentes validadas y catálogo Covalon (10 dic)».
+
+## 14 dic 2026
+
+- Ritual de inicio (11 dic). Del grupo, nada nuevo: `cumbre-web` sin commits después del 8 dic (copia local, solo lectura; no se pudo actualizar) y el Registro de cambios del plan común termina en la entrada del 10 dic. Al revisar el repositorio, git dejó un archivo de bloqueo; se renombró a `.git/stale-maintenance-lock-11dic` (se puede borrar). Nada de hoy afecta a las otras marcas: no hay entrada nueva en el Registro.
+- Títulos sin punto final (consulta de un tercero a Jenny; norma de la RAE). Commit de Jenny `0a1586b`.
+- Unidad, sección por sección, con capturas a 1280 y 390 px (Playwright en una copia) después de cada cambio. Commits de Jenny `aacb3e7` y `6c91523`.
+- Video con Magnific para «cómo llegar»: analizado y descartado (costos consultados: Kling 2.5, 650 créditos; Seedance 2.0 Mini, 1.400; Seedance 2.5, 7.900; no se generó nada). CTH ya tenía los reels; el de Altamira se revisó cuadro por cuadro en el Chrome de Jenny.
+- Láser: PDF del protocolo de várices (EVLT) y video de armado del fabricante, revisados. Búsqueda web de las funciones del equipo (páginas de venta de Triangel en Made-in-China: información comercial, no clínica). CTH: el equipo está en la sede y falta armarlo; Fisiatría no se toca.
+- `assets/app.js` (enlace «Ver cómo llegar») y `assets/equipo.js` (sin ecografía; OH Laboratorio) cambiaron: versiones `?v=20261214` y `?v=20261214b`.
+- La enfermera Carmen no estaba en las piezas del 8 dic; Jenny la pide a CTH. La búsqueda en Drive con la cuenta conectada no encontró las piezas.
+- El cierre va en un commit aparte.
+
