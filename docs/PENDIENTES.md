@@ -73,6 +73,10 @@ Del artículo de Graticle («Way too early 2027 web design predictions»; agenci
 - **La carpeta `trabajo/` está en el repositorio público** desde `a58d58a` (7 dic), sin enlace desde ninguna página. Jenny la deja así; si cambia de idea, se saca del repositorio (queda en el historial).
 - **Dónde se usan:** Instagram, el catálogo de la web o ambos.
 
+## Unidad (14 dic)
+
+- **Enfermera Carmen:** Jenny pide a CTH su pieza (foto), su nombre completo y, si se publican, sus días y horario. Va en «Cuidado de heridas», con «Enfermería» y sin especialidad médica. No es la Carmen que atiende los correos de Shopify, salvo que CTH diga lo contrario.
+
 ## Para el comité (enviado el 19 nov)
 
 Se envió el 19 nov con la planilla en Excel. Los puntos 1 a 9 están en la planilla (entre paréntesis, la fila) y se cierran cuando llegue la respuesta. El punto 10 no está en la planilla y sigue abierto.
