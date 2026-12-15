@@ -182,18 +182,20 @@ summary::-webkit-details-marker{display:none}
 </div>
 </div>
 <div id="fisiatria" class="mod-slot">
-<button type="button" data-class="modFisCls" data-click="pickModFis" data-attr-aria-expanded="modFisOpen" aria-controls="mod-fis" class="mod-card" style="background: #167E89; color: #FFFFFF; border-color: #167E89;">
+<!-- 15 dic 2026 (Jenny): la tarjeta ya no es un solo botón. El enlace «Conoce la terapia láser» va a laser.html con la tarjeta cerrada; el botón «Ver opciones» abre y cierra el panel. -->
+<div data-class="modFisCls" class="mod-card" style="background: #167E89; color: #FFFFFF; border-color: #167E89; cursor: default;">
 <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 12h-4l-3 9L9 3l-3 9H2"></path></svg>
-<span style="font-size: 23px; font-weight: 700;">Fisiatría avanzada y terapia láser</span>
-<span style="font-size: 16px; line-height: 1.5; color: #FFFFFF;">Recupera tu movilidad con fisiatría y terapia láser para músculos, tendones y articulaciones.</span>
-<span style="font-size: 15px; font-weight: 700; color: #FFFFFF;"><span data-text="modFisHint"></span></span>
-</button>
+<span style="font-size: 23px; font-weight: 700;">Terapia láser y fisiatría</span>
+<span style="font-size: 16px; line-height: 1.5; color: #FFFFFF;">Terapia láser para el dolor muscular y articular, la rehabilitación y el cuidado de heridas, según tu valoración.</span>
+<span style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px;"><a href="laser.html" style="color: #FFFFFF; font-size: 16px; font-weight: 700; text-underline-offset: 3px;">Conoce la terapia láser →</a><span style="display: inline-flex; align-items: center; min-height: 24px; padding: 0 10px; border-radius: 999px; background: #E3F1D5; color: #013451; font-size: 12px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase;">Próximamente</span></span>
+<button type="button" data-click="pickModFis" data-attr-aria-expanded="modFisOpen" aria-controls="mod-fis" style="margin-top: auto; align-self: flex-start; display: inline-flex; align-items: center; min-height: 40px; padding: 0 16px; border-radius: 999px; border: 2px solid #FFFFFF; background: transparent; color: #FFFFFF; font-family: Roboto, Arial, sans-serif; font-size: 15px; font-weight: 700; cursor: pointer;"><span data-text="modFisHint"></span></button>
+</div>
 </div>
 <div id="mod-fis" class="mod-panel" data-if="modFisOpen" hidden aria-live="polite">
 <div class="step-panel mod-panel-in">
-<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #514C4C;">Nuestros fisiatras evalúan tu caso y definen tu plan, con el mismo equipo láser que usamos en la cicatrización avanzada de heridas.</p>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #514C4C;">Nuestro equipo evalúa tu caso y determina si la terapia láser puede formar parte de tu plan de rehabilitación o de cuidado de heridas.</p>
 <div class="mod-subgrid">
-<a href="fisiatria.html" class="need-card mod-sub"><span class="mod-sub-t">Terapia láser musculoesquelética</span><span class="mod-sub-d">Tendinitis, fascitis plantar, lesiones deportivas, dolores de columna, artrosis y artritis.</span><span class="mod-sub-l">Ver más →</span></a>
+<a href="laser.html" class="need-card mod-sub"><span class="mod-sub-t">Terapia láser musculoesquelética</span><span class="mod-sub-d">Tendinitis, fascitis plantar, lesiones deportivas, dolores de columna, artrosis y artritis.</span><span class="mod-sub-l">Ver más →</span></a>
 <a href="fisiatria.html#equipo" class="need-card mod-sub"><span class="mod-sub-t">Consulta de fisiatría</span><span class="mod-sub-d">Evaluación y rehabilitación física con nuestros especialistas.</span><span class="mod-sub-l">Ver más →</span></a>
 </div>
 </div>
@@ -354,7 +356,7 @@ la información completa está en productos.html y en la ficha de cada producto,
 <a href="https://wa.me/584166181760?text=Hola%2C%20quiero%20agendar%20una%20cita%20(WEB-INICIO)" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 10px; min-height: 52px; padding: 0 28px; border-radius: 999px; background: #84B953; color: #013451; font-weight: 700; font-size: 17px; text-decoration: none;">
 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#013451" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.5 7.4L3 20.5l1.6-5.3A8.4 8.4 0 1 1 21 11.5z"></path></svg>
 Solicitar una cita</a>
-<a href="cita.html" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 28px; border-radius: 999px; background: #D9EBC6; color: #013451; font-weight: 700; font-size: 17px; text-decoration: none;">Prefiero que me contacten</a>
+<a href="cita.html" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 28px; border-radius: 999px; background: #D9EBC6; color: #013451; font-weight: 700; font-size: 17px; text-decoration: none;">Quiero que me contacten</a>
 </div>
 <a href="https://wa.me/584166181760?text=Hola%2C%20quisiera%20el%20enlace%20para%20IRIS%20(WEB-INICIO)" target="_blank" rel="noopener" style="font-size: 15px; color: #D4E7EE;">¿Prefieres que evaluemos tu caso primero? Agenda con nosotros una evaluación de tu herida →</a>
 </div>
