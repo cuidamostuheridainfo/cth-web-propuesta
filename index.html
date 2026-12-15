@@ -182,20 +182,18 @@ summary::-webkit-details-marker{display:none}
 </div>
 </div>
 <div id="fisiatria" class="mod-slot">
-<!-- 15 dic 2026 (Jenny): la tarjeta ya no es un solo botón. El enlace «Conoce la terapia láser» va a laser.html con la tarjeta cerrada; el botón «Ver opciones» abre y cierra el panel. -->
-<div data-class="modFisCls" class="mod-card" style="background: #167E89; color: #FFFFFF; border-color: #167E89; cursor: default;">
+<button type="button" data-class="modFisCls" data-click="pickModFis" data-attr-aria-expanded="modFisOpen" aria-controls="mod-fis" class="mod-card" style="background: #167E89; color: #FFFFFF; border-color: #167E89;">
 <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 12h-4l-3 9L9 3l-3 9H2"></path></svg>
 <span style="font-size: 23px; font-weight: 700;">Terapia láser y fisiatría</span>
 <span style="font-size: 16px; line-height: 1.5; color: #FFFFFF;">Terapia láser para el dolor muscular y articular, la rehabilitación y el cuidado de heridas, según tu valoración.</span>
-<span style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px;"><a href="laser.html" style="color: #FFFFFF; font-size: 16px; font-weight: 700; text-underline-offset: 3px;">Conoce la terapia láser →</a><span style="display: inline-flex; align-items: center; min-height: 24px; padding: 0 10px; border-radius: 999px; background: #E3F1D5; color: #013451; font-size: 12px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase;">Próximamente</span></span>
-<button type="button" data-click="pickModFis" data-attr-aria-expanded="modFisOpen" aria-controls="mod-fis" style="margin-top: auto; align-self: flex-start; display: inline-flex; align-items: center; min-height: 40px; padding: 0 16px; border-radius: 999px; border: 2px solid #FFFFFF; background: transparent; color: #FFFFFF; font-family: Roboto, Arial, sans-serif; font-size: 15px; font-weight: 700; cursor: pointer;"><span data-text="modFisHint"></span></button>
-</div>
+<span style="font-size: 15px; font-weight: 700; color: #FFFFFF;"><span data-text="modFisHint"></span></span>
+</button>
 </div>
 <div id="mod-fis" class="mod-panel" data-if="modFisOpen" hidden aria-live="polite">
 <div class="step-panel mod-panel-in">
 <p style="margin: 0; font-size: 17px; line-height: 1.6; color: #514C4C;">Nuestro equipo evalúa tu caso y determina si la terapia láser puede formar parte de tu plan de rehabilitación o de cuidado de heridas.</p>
 <div class="mod-subgrid">
-<a href="laser.html" class="need-card mod-sub"><span class="mod-sub-t">Terapia láser musculoesquelética</span><span class="mod-sub-d">Tendinitis, fascitis plantar, lesiones deportivas, dolores de columna, artrosis y artritis.</span><span class="mod-sub-l">Ver más →</span></a>
+<a href="laser.html" class="need-card mod-sub"><span class="mod-sub-t">Conoce la terapia láser</span><span class="mod-sub-d">Fisioterapia, várices, estética corporal y cuidado de heridas. Próximamente.</span><span class="mod-sub-l">Ver más →</span></a>
 <a href="fisiatria.html#equipo" class="need-card mod-sub"><span class="mod-sub-t">Consulta de fisiatría</span><span class="mod-sub-d">Evaluación y rehabilitación física con nuestros especialistas.</span><span class="mod-sub-l">Ver más →</span></a>
 </div>
 </div>
