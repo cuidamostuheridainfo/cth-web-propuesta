@@ -276,7 +276,8 @@ window.CTH_CATALOGO = {
             id: 'hydrocolloid-sin-borde',
             nombre: 'Hydrocolloid sin borde',
             foto: 'assets/productos/covawound-hydrocolloid-sin-borde.png',
-            descripcion: 'Apósito de hidrocoloide con una película de poliuretano transpirable. Absorbe el exudado y forma un gel cohesivo que mantiene un ambiente húmedo en la herida; se retira en una sola pieza. Para heridas con exudado leve a moderado, como úlceras por presión, de pierna, de pie y diabéticas, quemaduras superficiales de espesor parcial, zonas donantes, heridas posoperatorias y abrasiones de la piel. También para heridas pequeñas al final de la cicatrización.',
+            descripcion: 'Apósito de hidrocoloide con una película de poliuretano transpirable. Absorbe el exudado y forma un gel cohesivo que mantiene un ambiente húmedo en la herida; se retira en una sola pieza. Para heridas con exudado leve a moderado, como úlceras por presión, de pierna, de pie y diabéticas, quemaduras superficiales de espesor parcial, zonas donantes, heridas posoperatorias y abrasiones de la piel. También para heridas pequeñas al final de la cicatrización.\n' +
+              '! En úlceras del pie diabético, úsalo solo con la indicación de un especialista.',
             productos: [
               { codigo: '5000505', nombre: '5 cm × 5 cm', precio: 3.24, existencia: 'agotado' },
               { codigo: '5000510', nombre: '5 cm × 10 cm', precio: 4.89, existencia: 'agotado' },
@@ -290,7 +291,8 @@ window.CTH_CATALOGO = {
             id: 'hydrocolloid-con-borde',
             nombre: 'Hydrocolloid con borde',
             foto: 'assets/productos/covawound-hydrocolloid-con-borde.png',
-            descripcion: 'Apósito de hidrocoloide con una película de poliuretano transpirable. Absorbe el exudado y forma un gel cohesivo que mantiene un ambiente húmedo en la herida; se retira en una sola pieza. Para heridas con exudado leve a moderado, como úlceras por presión, de pierna, de pie y diabéticas, quemaduras superficiales de espesor parcial, zonas donantes, heridas posoperatorias y abrasiones de la piel. También para heridas pequeñas al final de la cicatrización.',
+            descripcion: 'Apósito de hidrocoloide con una película de poliuretano transpirable. Absorbe el exudado y forma un gel cohesivo que mantiene un ambiente húmedo en la herida; se retira en una sola pieza. Para heridas con exudado leve a moderado, como úlceras por presión, de pierna, de pie y diabéticas, quemaduras superficiales de espesor parcial, zonas donantes, heridas posoperatorias y abrasiones de la piel. También para heridas pequeñas al final de la cicatrización.\n' +
+              '! En úlceras del pie diabético, úsalo solo con la indicación de un especialista.',
             productos: [
               { codigo: '5010505', nombre: '5 cm × 5 cm', precio: 6.05, existencia: 'disponible' },
               { codigo: '5011010', nombre: '10 cm × 10 cm', precio: 12.10, existencia: 'disponible' },
@@ -302,7 +304,8 @@ window.CTH_CATALOGO = {
             id: 'hydrocolloid-delgado',
             nombre: 'Hydrocolloid delgado / transparente',
             foto: 'assets/productos/covawound-hydrocolloid-delgado.png',
-            descripcion: 'Versión delgada del apósito de hidrocoloide, con una película de poliuretano transpirable. Absorbe el exudado y forma un gel cohesivo que mantiene un ambiente húmedo en la herida; se retira en una sola pieza. Para heridas con exudado leve a moderado, como úlceras por presión, de pierna, de pie y diabéticas, quemaduras superficiales de espesor parcial, zonas donantes, heridas posoperatorias y abrasiones de la piel. También para heridas pequeñas al final de la cicatrización.',
+            descripcion: 'Versión delgada del apósito de hidrocoloide, con una película de poliuretano transpirable. Absorbe el exudado y forma un gel cohesivo que mantiene un ambiente húmedo en la herida; se retira en una sola pieza. Para heridas con exudado leve a moderado, como úlceras por presión, de pierna, de pie y diabéticas, quemaduras superficiales de espesor parcial, zonas donantes, heridas posoperatorias y abrasiones de la piel. También para heridas pequeñas al final de la cicatrización.\n' +
+              '! En úlceras del pie diabético, úsalo solo con la indicación de un especialista.',
             productos: [
               { codigo: '5200505', nombre: '5 cm × 5 cm', precio: 4.84, existencia: 'disponible' },
               { codigo: '5200507', nombre: '5 cm × 7 cm', precio: 3.15, existencia: 'disponible' },

@@ -84,6 +84,7 @@ summary::-webkit-details-marker{display:none}
 .f-i:focus{outline:3px solid rgba(0,160,208,.35);border-color:#00A0D0}
 </style>
 <link rel="stylesheet" href="assets/grupo.css">
+<link rel="stylesheet" href="assets/casos.css">
 </head>
 <body>
 <!-- ETHICAL SHIELDS GROUP · ENCABEZADO DEL GRUPO. Visible en la propuesta desde el 19 nov 2026 (pedido de Jenny, para que el equipo lo revise). Lo arma assets/grupo.js con assets/grupo.css; un cambio se hace allí, no en las doce páginas. Regla del grupo del 19 nov (cumbre-web/docs/DECISIONES-VIGENTES.md): en computadora y tablet, «Parte de» + logo compacto + línea divisoria + «Salud · Tecnología · Innovación» + «Conoce el grupo»; en teléfono, sin descriptor. «Conoce el grupo» no es un enlace: abre la lista de las cuatro marcas con «Estás aquí» en CTH. -->
@@ -264,23 +265,12 @@ summary::-webkit-details-marker{display:none}
 <!-- ETHICAL SHIELDS GROUP · PUENTE A MEDICAL SHIELDS («Productos que usamos»). Reservado e invisible: se aplica al migrar CTH a Cloudflare Pages (regla del grupo del 19 nov 2026, en cumbre-web/docs/DECISIONES-VIGENTES.md). Se presenta como criterio clínico, nunca como venta al paciente. El texto lo valida la Dra. Milagros Jaimes. -->
 <div data-grupo="puente-productos" hidden></div>
 
-<!-- HISTORIAS REALES -->
+<!-- HISTORIAS REALES (16 dic 2026): tres casos de éxito en tarjetas, armadas por assets/casos-pagina.js con los datos de
+assets/casos.js. Cada tarjeta lleva a su ficha completa en caso.html?c=<id>. Sin nombres ni datos que identifiquen al paciente. -->
 <section aria-labelledby="historias" style="background: #F6F7F7;">
 <div style="max-width: 1200px; margin: 0 auto; padding: 72px 24px; display: flex; flex-direction: column; gap: 32px;">
-<h2 id="historias" style="margin: 0; font-size: 32px; line-height: 1.2; font-weight: 700; text-align: center;"><em style="color: #00A0D0;">Historias reales</em> de pacientes</h2>
-<div style="display: flex; flex-wrap: wrap; gap: 24px;">
-<div style="flex: 1 1 420px; padding: 28px; border-radius: 16px; background: #FFFFFF; display: flex; flex-direction: column; gap: 14px;">
-<span style="font-size: 13px; font-weight: 700; color: #167E89; text-transform: uppercase; letter-spacing: 0.06em;">Caso clínico</span>
-<span style="font-size: 20px; font-weight: 700;">[Título del caso, validado por la Dra. Milagros Jaimes]</span>
-<span style="font-size: 16px; line-height: 1.5; color: #514C4C;">[Resumen de la evolución y el tratamiento. Imágenes ocultas hasta que el visitante decida verlas.]</span>
-<a href="#pacientes" style="font-size: 15px; font-weight: 700; color: #167E89;">Ver el caso (imágenes sensibles) →</a>
-</div>
-<div style="flex: 1 1 420px; padding: 28px; border-radius: 16px; background: #FFFFFF; display: flex; flex-direction: column; gap: 14px;">
-<div style="height: 180px; border-radius: 12px; background: #013451; display: flex; align-items: center; justify-content: center;"><button type="button" aria-label="Reproducir el testimonio" style="width: 60px; height: 60px; border-radius: 999px; border: none; background: #84B953; display: flex; align-items: center; justify-content: center; cursor: pointer;"><svg width="22" height="22" viewBox="0 0 24 24" fill="#013451" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></button></div>
-<span style="font-size: 16px; line-height: 1.5; font-style: italic; color: #013451;">[Testimonio de un familiar, con su autorización]</span>
-<span style="font-size: 14px; color: #514C4C;">[Nombre o iniciales]</span>
-</div>
-</div>
+<h2 id="historias" style="margin: 0; font-size: 32px; line-height: 1.2; font-weight: 700; text-align: center; scroll-margin-top: 24px;"><em style="color: #00A0D0;">Historias reales</em> de pacientes</h2>
+<div data-casos></div>
 </div>
 </section>
 
@@ -404,6 +394,8 @@ Solicitar una cita</a>
 
 <script src="assets/app.js?v=20261214"></script>
 <script src="assets/grupo.js"></script>
+<script src="assets/casos.js"></script>
+<script src="assets/casos-pagina.js"></script>
 <script src="assets/shorts.js"></script>
 <script src="assets/shorts-aprende.js"></script>
 </body>
