@@ -127,8 +127,8 @@ window.CTH_CATALOGO = {
             titulo: 'CovaWound™ Silicone sin borde Lite',
             subtitulo: 'Apósito autoadhesivo de suave espuma de silicona',
             // Fotos de la ficha de Shopify (10 dic). No va la de la caja: no dice «Lite» y es la de la versión normal.
-            foto: 'assets/productos/covawound-silicone-sin-borde-lite-10x20.jpg',
-            fotos: ['assets/productos/covawound-silicone-sin-borde-lite-en-uso-ambiente.jpg', 'assets/productos/covawound-silicone-sin-borde-lite-7-5x7-5.jpg', 'assets/productos/covawound-silicone-sin-borde-lite-grosor.jpg'],
+            foto: 'assets/productos/covawound-silicone-sin-borde-lite-en-uso-ambiente.jpg', // 16 dic: la foto de uso va primero, también en la tarjeta del catálogo (pedido de Jenny)
+            fotos: ['assets/productos/covawound-silicone-sin-borde-lite-10x20.jpg', 'assets/productos/covawound-silicone-sin-borde-lite-7-5x7-5.jpg', 'assets/productos/covawound-silicone-sin-borde-lite-grosor.jpg'],
             descripcion: 'Apósito de espuma de silicona, sin borde, en versión Lite, para heridas con exudado leve a moderado.\n' +
               '# Beneficios\n' +
               '* Absorbe el exudado. La espuma retiene el líquido de la herida y ayuda a evitar que la piel de alrededor se macere.\n' +
@@ -150,8 +150,8 @@ window.CTH_CATALOGO = {
             titulo: 'CovaWound™ Foam sin borde',
             subtitulo: 'Apósito absorbente con suave espuma de poliuretano',
             // Fotos (10 dic): fichas de Medical Shields y de Shopify. En el sobre del talón se borró la fecha de vencimiento (Mar-2020).
-            foto: 'assets/productos/covawound-foam-sin-borde-10x10.jpg',
-            fotos: ['assets/productos/covawound-foam-sin-borde-aposito.jpg', 'assets/productos/covawound-foam-sin-borde-talon-ambiente.jpg'],
+            foto: 'assets/productos/covawound-foam-sin-borde-talon-ambiente.jpg', // 16 dic: la foto de uso va primero, también en la tarjeta del catálogo (pedido de Jenny)
+            fotos: ['assets/productos/covawound-foam-sin-borde-10x10.jpg', 'assets/productos/covawound-foam-sin-borde-aposito.jpg'],
             descripcion: 'Apósito de espuma no adherente, sin borde, para heridas con exudado moderado a abundante.\n' +
               '# Beneficios\n' +
               '* Absorbe el exudado. La espuma absorbe y retiene el líquido, y mantiene un ambiente húmedo en la herida.\n' +
@@ -175,8 +175,8 @@ window.CTH_CATALOGO = {
             titulo: 'CovaWound™ Foam con borde',
             subtitulo: 'Apósito absorbente con suave espuma de poliuretano',
             // Fotos de la ficha de Medical Shields (10 dic). Exudado según Covalon (leve a moderado): Medical Shields dice otros niveles.
-            foto: 'assets/productos/covawound-foam-con-borde-10x10.jpg',
-            fotos: ['assets/productos/covawound-foam-con-borde-oval-ambiente.jpg'],
+            foto: 'assets/productos/covawound-foam-con-borde-oval-ambiente.jpg', // 16 dic: la foto de uso va primero, también en la tarjeta del catálogo (pedido de Jenny)
+            fotos: ['assets/productos/covawound-foam-con-borde-10x10.jpg'],
             descripcion: 'Apósito de espuma no adherente, con borde adhesivo, para heridas con exudado leve a moderado.\n' +
               '# Beneficios\n' +
               '* Absorbe el exudado. La espuma absorbe y retiene el líquido, y mantiene un ambiente húmedo en la herida.\n' +
@@ -258,8 +258,8 @@ window.CTH_CATALOGO = {
             titulo: 'CovaWound™ SuperAbsorbent',
             subtitulo: 'Apósito superabsorbente con núcleo de polímero',
             // Fotos de las fichas de Medical Shields y de Shopify (10 dic).
-            foto: 'assets/productos/covawound-superabsorbent-caja.jpg',
-            fotos: ['assets/productos/covawound-superabsorbent-5x7-5-en-uso-ambiente.jpg', 'assets/productos/covawound-superabsorbent-20x20.jpg'],
+            foto: 'assets/productos/covawound-superabsorbent-5x7-5-en-uso-ambiente.jpg', // 16 dic: la foto de uso va primero, también en la tarjeta del catálogo (pedido de Jenny)
+            fotos: ['assets/productos/covawound-superabsorbent-caja.jpg', 'assets/productos/covawound-superabsorbent-20x20.jpg'],
             descripcion: 'Apósito superabsorbente para heridas con exudado moderado a abundante.\n' +
               '# Beneficios\n' +
               '* Retiene el líquido. Lo conserva incluso bajo presión, lo que disminuye el riesgo de que se maceren la herida y la piel de alrededor.\n' +
@@ -294,8 +294,8 @@ window.CTH_CATALOGO = {
             id: 'hydrocolloid-con-borde',
             nombre: 'Hydrocolloid con borde',
             // Fotos de la ficha de Shopify de CTH (16 dic).
-            foto: 'assets/productos/covawound-hydrocolloid-con-borde-caja.jpg',
-            fotos: ['assets/productos/covawound-hydrocolloid-con-borde-en-uso-ambiente.jpg', 'assets/productos/covawound-hydrocolloid-con-borde-en-uso-2-ambiente.jpg', 'assets/productos/covawound-hydrocolloid-con-borde-aposito.jpg', 'assets/productos/covawound-hydrocolloid-con-borde-detalle-ambiente.jpg'],
+            foto: 'assets/productos/covawound-hydrocolloid-con-borde-en-uso-ambiente.jpg', // 16 dic: la foto de uso va primero, también en la tarjeta del catálogo (pedido de Jenny)
+            fotos: ['assets/productos/covawound-hydrocolloid-con-borde-caja.jpg', 'assets/productos/covawound-hydrocolloid-con-borde-en-uso-2-ambiente.jpg', 'assets/productos/covawound-hydrocolloid-con-borde-aposito.jpg', 'assets/productos/covawound-hydrocolloid-con-borde-detalle-ambiente.jpg'],
             descripcion: 'Apósito de hidrocoloide con una película de poliuretano transpirable. Absorbe el exudado y forma un gel cohesivo que mantiene un ambiente húmedo en la herida; se retira en una sola pieza. Para heridas con exudado leve a moderado, como úlceras por presión, de pierna, de pie y diabéticas, quemaduras superficiales de espesor parcial, zonas donantes, heridas posoperatorias y abrasiones de la piel. También para heridas pequeñas al final de la cicatrización.\n' +
               '! En úlceras del pie diabético, úsalo solo con la indicación de un especialista.',
             productos: [
@@ -405,8 +405,8 @@ window.CTH_CATALOGO = {
             titulo: 'IV Clear®',
             subtitulo: 'Apósito antimicrobiano de silicona para catéter',
             // Fotos de su ficha de Shopify (10 dic): todas son de la versión con muesca.
-            foto: 'assets/productos/iv-clear-caja.jpg',
-            fotos: ['assets/productos/iv-clear-con-muesca.jpg', 'assets/productos/iv-clear-con-muesca-en-uso-ambiente.jpg'],
+            foto: 'assets/productos/iv-clear-con-muesca-en-uso-ambiente.jpg', // 16 dic: la foto de uso va primero, también en la tarjeta del catálogo (pedido de Jenny)
+            fotos: ['assets/productos/iv-clear-caja.jpg', 'assets/productos/iv-clear-con-muesca.jpg'],
             descripcion: 'Apósito transparente de silicona con clorhexidina y plata, para proteger el sitio de inserción y fijar el catéter a la piel.\n' +
               '# Beneficios\n' +
               '* Doble antimicrobiano. Clorhexidina y plata en toda la superficie.\n' +
@@ -437,8 +437,8 @@ window.CTH_CATALOGO = {
             titulo: 'SurgiClear®',
             subtitulo: 'Apósito posoperatorio transparente con doble antimicrobiano',
             // Fotos de su ficha de Shopify (10 dic). La caja es la de 4 × 7 cm. La foto en uso (incisión cerrada con puntos) entra el 16 dic, con el visto bueno de Jenny.
-            foto: 'assets/productos/surgiclear-4x7-caja.jpg',
-            fotos: ['assets/productos/surgiclear-en-uso-ambiente.jpg', 'assets/productos/surgiclear-tira.jpg'],
+            foto: 'assets/productos/surgiclear-en-uso-ambiente.jpg', // 16 dic: la foto de uso va primero, también en la tarjeta del catálogo (pedido de Jenny)
+            fotos: ['assets/productos/surgiclear-4x7-caja.jpg', 'assets/productos/surgiclear-tira.jpg'],
             descripcion: 'Apósito transparente y transpirable de silicona que cubre y protege la herida que dejan drenajes, tubos de tórax, clavos, fijadores y alambres ortopédicos.\n' +
               '# Beneficios\n' +
               '* Doble antimicrobiano. Clorhexidina y plata en toda la superficie.\n' +
