@@ -371,14 +371,18 @@ window.CTH_CATALOGO = {
             fotos: ['assets/productos/colactive-plus-con-plata-aposito.jpg', 'assets/productos/colactive-plus-con-plata-beneficios.jpg'],
             // Texto de Jenny (8 dic), con las reglas de lenguaje del sitio. Cada línea (\n) es un párrafo;
             // «Usos.», «Beneficios.» y «Fácil de usar.» se ven en negrita.
-            descripcion: 'ColActive® PLUS Ag es un apósito de colágeno con plata que ayuda a la cicatrización de heridas complejas o de difícil evolución.\n' +
+            // Texto de Jenny (8 y 16 dic) con la descripción del fabricante (folleto de Covalon), por secciones (16 dic).
+            descripcion: 'ColActive® PLUS Ag es un apósito de colágeno con plata que ayuda a la cicatrización de heridas complejas o de difícil evolución. Se indica para heridas crónicas y para heridas muy profundas o moderadamente profundas.\n' +
               '# Beneficios\n' +
-              '* Absorbe el exceso de líquido.\n' +
-              '* Mantiene un ambiente húmedo favorable para la cicatrización.\n' +
-              '* Aporta acción antimicrobiana.\n' +
-              '* Fácil de usar. Se puede recortar al tamaño de la herida y se retira con facilidad.\n' +
+              '* Colágeno y EDTA. Ayudan a controlar la actividad de ciertas enzimas que pueden interferir con la cicatrización.\n' +
+              '* Alginato y carboximetilcelulosa (CMC). Absorben el exceso de líquido y mantienen un ambiente húmedo favorable para la cicatrización.\n' +
+              '* Plata. Aporta acción antimicrobiana de amplio espectro.\n' +
+              '* Ayuda a acelerar la cicatrización. A diferencia de otras matrices de colágeno, ColActive® PLUS Ag protege la fisiología de la herida.\n' +
+              '* Ayuda a aliviar el dolor. No se adhiere a la herida, por lo que se retira sin molestias. No es un analgésico.\n' +
+              '* Fácil de usar. Se puede recortar al tamaño de la herida y colocar en capas en heridas profundas.\n' +
               '# Usos\n' +
-              'Úlceras vasculares, úlceras por presión, úlceras del pie diabético y heridas quirúrgicas o traumáticas.',
+              'Úlceras por presión, úlceras del pie diabético, úlceras vasculares, zonas donantes e injertos de piel (áreas donde se tomó o se colocó un injerto), abrasiones, heridas traumáticas que cicatrizan por segunda intención, heridas quirúrgicas dehiscentes (que se han abierto) y quemaduras de primer y segundo grado.\n' +
+              '! No se usa en quemaduras de tercer grado ni en personas con alergia o sensibilidad al colágeno de origen animal, a la plata o a otro de sus componentes.',
             productos: [
               { codigo: '5551220', nombre: '5 cm × 5 cm', precio: 16.52, existencia: 'disponible' },
               { codigo: '5551440', nombre: '10 cm × 10 cm', precio: 33.05, existencia: 'disponible' }
