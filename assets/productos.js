@@ -46,7 +46,7 @@ window.CTH_CATALOGO = {
             subtitulo: 'Apósito autoadhesivo de suave espuma de silicona',
             // Fotos de la ficha de Medical Shields (10 dic): la caja de 10 × 10 cm (REF 1001010) con el apósito, y la cara de silicona.
             foto: 'assets/productos/covawound-silicone-sin-borde-10x10.jpg',
-            fotos: ['assets/productos/covawound-silicone-sin-borde-detalle-ambiente.jpg'],
+            fotos: ['assets/productos/covawound-silicone-sin-borde-pierna-ilustrativa-ambiente.jpg', 'assets/productos/covawound-silicone-sin-borde-detalle-ambiente.jpg'],
             descripcion: 'Apósito de espuma de silicona, sin borde, para heridas con exudado moderado a abundante.\n' +
               '# Beneficios\n' +
               '* Absorbe el exudado. La espuma retiene el líquido de la herida y ayuda a evitar que la piel de alrededor se macere.\n' +
@@ -277,7 +277,7 @@ window.CTH_CATALOGO = {
             nombre: 'Hydrocolloid sin borde',
             // Fotos de la ficha de Shopify de CTH (16 dic).
             foto: 'assets/productos/covawound-hydrocolloid-sin-borde-caja.jpg',
-            fotos: ['assets/productos/covawound-hydrocolloid-sin-borde-aposito.jpg', 'assets/productos/covawound-hydrocolloid-sin-borde-detalle-ambiente.jpg'],
+            fotos: ['assets/productos/covawound-hydrocolloid-sin-borde-quemadura-ilustrativa-ambiente.jpg', 'assets/productos/covawound-hydrocolloid-sin-borde-aposito.jpg', 'assets/productos/covawound-hydrocolloid-sin-borde-detalle-ambiente.jpg'],
             descripcion: 'Apósito de hidrocoloide con una película de poliuretano transpirable. Absorbe el exudado y forma un gel cohesivo que mantiene un ambiente húmedo en la herida; se retira en una sola pieza. Para heridas con exudado leve a moderado, como úlceras por presión, de pierna, de pie y diabéticas, quemaduras superficiales de espesor parcial, zonas donantes, heridas posoperatorias y abrasiones de la piel. También para heridas pequeñas al final de la cicatrización.\n' +
               '! En úlceras del pie diabético, úsalo solo con la indicación de un especialista.',
             productos: [

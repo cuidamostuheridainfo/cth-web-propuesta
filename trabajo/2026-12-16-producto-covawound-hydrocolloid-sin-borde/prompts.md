@@ -1,0 +1,21 @@
+# CovaWound Hydrocolloid sin borde, en uso (16 dic 2026)
+
+- **Para qué:** foto de uso en la ficha del catálogo (subfamilia `hydrocolloid-sin-borde`). Se publica con «Imagen ilustrativa».
+- **Decisiones:** primer plano del codo de un adulto mayor en cama, con el apósito ya colocado y una mano con guante en el borde. Sin cara y sin herida a la vista. Sin las flechas azules: están en el papel protector, que se retira al colocarlo.
+- **Proveedor:** Magnific, GPT 2.6, 1:1, 2k. Dos generaciones de 135 créditos (270 en total), aprobadas por Jenny.
+- **Referencias:** `referencia-aposito-shopify.jpg` y `referencia-detalle-shopify.jpg`, de la ficha de Shopify de CTH.
+
+## Prompt
+
+Realistic clinical photograph for a wound care product catalog, respectful and strictly medical. Close-up of the bent elbow of an elderly Latin American patient lying on a clean hospital bed with a light blue sheet, the arm resting on the bed, seen from the outer side so the tip of the elbow faces the camera. The hydrocolloid dressing from the reference images is already applied flat on the skin over the tip of the elbow: a square dressing with rounded corners, about 10 by 10 cm, with the same warm amber-yellow color, opaque, smooth slightly glossy surface and thickness as in the references, well adhered and gently molded to the curve of the elbow. The blue printed arrows and the clear release liner from the reference are NOT present, because the liner has been removed when applying it: the applied dressing is plain amber with no print. One hand wearing a light blue nitrile examination glove gently presses one edge of the dressing with the fingertips. Only one hand, five fingers, natural pose.
+
+Soft natural daylight, bright and calm hospital room completely out of focus in the background, natural elderly skin texture. No face, no full body. No wound visible, no blood, no redness, no tape, no packaging, no text, no logos, no flags, no medical instruments.
+
+## Resultado
+
+- **v1** (`covawound-hydrocolloid-sin-borde-codo-en-uso-v1.png`): el apósito salió bien, pero **Jenny la descartó: el codo parece una amputación** (brazo doblado y manga que tapa el resto). Su versión reducida quedó como `descartada-codo-parece-amputacion.jpg`. Lección: no encuadrar una articulación sola, sin el resto del miembro a la vista.
+- **v2** (`covawound-hydrocolloid-sin-borde-quemadura-brazo-v2.png`), pedido de Jenny: antebrazo con una quemadura leve por agua caliente (piel roja y ampollas pequeñas), dos manos con guantes colocando el apósito; mitad pegada y mitad levantada para que se vea la quemadura. **Primera foto del catálogo con una herida a la vista**, por decisión de Jenny; va como cualquier miniatura, sin difuminar. En la web: `assets/productos/covawound-hydrocolloid-sin-borde-quemadura-ilustrativa-ambiente.jpg`.
+
+### Prompt de la v2
+
+Realistic clinical photograph for a wound care product catalog, respectful and strictly medical. Close-up, slightly from above, of the inner forearm of an adult Latin American patient resting on a clean examination table covered with a light blue sheet. The forearm has a mild superficial scald burn from hot water: an area of red, irritated skin with a few small intact fluid-filled blisters. No blood, no open raw skin, no charred skin. Two hands wearing light blue nitrile examination gloves are applying the hydrocolloid dressing from the reference images over the burn: a square dressing with rounded corners, about 10 by 10 cm, with the same warm amber-yellow color, opaque, smooth slightly glossy surface and thickness as in the references. Half of the dressing is already pressed flat and adhered onto the skin, covering half of the burn. The other half is still lifted and gently curved up, held by the gloved fingers of one hand, so the red blistered burn is clearly visible underneath it. The other gloved hand smooths the adhered half. The blue printed arrows and the clear release liner from the reference are NOT present on the dressing. Exactly two hands, each with five fingers, natural poses. Soft natural daylight, bright and calm clinical room completely out of focus in the background, natural skin texture. No face. No text, no logos, no flags, no packaging, no medical instruments.
