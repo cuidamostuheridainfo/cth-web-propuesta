@@ -127,7 +127,7 @@ window.CTH_CATALOGO = {
             subtitulo: 'Apósito autoadhesivo de suave espuma de silicona',
             // Fotos de la ficha de Shopify (10 dic). No va la de la caja: no dice «Lite» y es la de la versión normal.
             foto: 'assets/productos/covawound-silicone-sin-borde-lite-10x20.jpg',
-            fotos: ['assets/productos/covawound-silicone-sin-borde-lite-7-5x7-5.jpg', 'assets/productos/covawound-silicone-sin-borde-lite-grosor.jpg'],
+            fotos: ['assets/productos/covawound-silicone-sin-borde-lite-en-uso-ambiente.jpg', 'assets/productos/covawound-silicone-sin-borde-lite-7-5x7-5.jpg', 'assets/productos/covawound-silicone-sin-borde-lite-grosor.jpg'],
             descripcion: 'Apósito de espuma de silicona, sin borde, en versión Lite, para heridas con exudado leve a moderado.\n' +
               '# Beneficios\n' +
               '* Absorbe el exudado. La espuma retiene el líquido de la herida y ayuda a evitar que la piel de alrededor se macere.\n' +
@@ -275,7 +275,9 @@ window.CTH_CATALOGO = {
           {
             id: 'hydrocolloid-sin-borde',
             nombre: 'Hydrocolloid sin borde',
-            foto: 'assets/productos/covawound-hydrocolloid-sin-borde.png',
+            // Fotos de la ficha de Shopify de CTH (16 dic).
+            foto: 'assets/productos/covawound-hydrocolloid-sin-borde-caja.jpg',
+            fotos: ['assets/productos/covawound-hydrocolloid-sin-borde-aposito.jpg', 'assets/productos/covawound-hydrocolloid-sin-borde-detalle-ambiente.jpg'],
             descripcion: 'Apósito de hidrocoloide con una película de poliuretano transpirable. Absorbe el exudado y forma un gel cohesivo que mantiene un ambiente húmedo en la herida; se retira en una sola pieza. Para heridas con exudado leve a moderado, como úlceras por presión, de pierna, de pie y diabéticas, quemaduras superficiales de espesor parcial, zonas donantes, heridas posoperatorias y abrasiones de la piel. También para heridas pequeñas al final de la cicatrización.\n' +
               '! En úlceras del pie diabético, úsalo solo con la indicación de un especialista.',
             productos: [
@@ -290,7 +292,9 @@ window.CTH_CATALOGO = {
           {
             id: 'hydrocolloid-con-borde',
             nombre: 'Hydrocolloid con borde',
-            foto: 'assets/productos/covawound-hydrocolloid-con-borde.png',
+            // Fotos de la ficha de Shopify de CTH (16 dic).
+            foto: 'assets/productos/covawound-hydrocolloid-con-borde-caja.jpg',
+            fotos: ['assets/productos/covawound-hydrocolloid-con-borde-en-uso-ambiente.jpg', 'assets/productos/covawound-hydrocolloid-con-borde-en-uso-2-ambiente.jpg', 'assets/productos/covawound-hydrocolloid-con-borde-aposito.jpg', 'assets/productos/covawound-hydrocolloid-con-borde-detalle-ambiente.jpg'],
             descripcion: 'Apósito de hidrocoloide con una película de poliuretano transpirable. Absorbe el exudado y forma un gel cohesivo que mantiene un ambiente húmedo en la herida; se retira en una sola pieza. Para heridas con exudado leve a moderado, como úlceras por presión, de pierna, de pie y diabéticas, quemaduras superficiales de espesor parcial, zonas donantes, heridas posoperatorias y abrasiones de la piel. También para heridas pequeñas al final de la cicatrización.\n' +
               '! En úlceras del pie diabético, úsalo solo con la indicación de un especialista.',
             productos: [
@@ -462,9 +466,9 @@ window.CTH_CATALOGO = {
             foto: 'assets/productos/platsul-a-crema.png',
             descripcion: 'Crema con sulfadiazina de plata, vitamina A y lidocaína. Antiséptico y cicatrizante, indicado especialmente en afecciones de la piel infectadas o con riesgo de infectarse: quemaduras pequeñas y grandes, úlceras vasculares, úlceras por presión y tratamiento local del herpes zóster. Medicamento: úsalo según la indicación de tu médico.',
             productos: [
-              { codigo: 'PLATSUL30', nombre: '30 g', precio: 13.68, existencia: 'disponible' },
-              { codigo: 'PLATSUL100', nombre: '100 g', precio: 26.70, existencia: 'disponible' },
-              { codigo: 'PLATSUL400', nombre: '400 g', precio: 56.39, existencia: 'agotado' }
+              { codigo: 'PLATSUL30', foto: 'assets/productos/platsul-a-crema-30g.jpg', nombre: '30 g', precio: 13.68, existencia: 'disponible' },
+              { codigo: 'PLATSUL100', foto: 'assets/productos/platsul-a-crema-100g.jpg', nombre: '100 g', precio: 26.70, existencia: 'disponible' },
+              { codigo: 'PLATSUL400', foto: 'assets/productos/platsul-a-crema-400g.jpg', nombre: '400 g', precio: 56.39, existencia: 'agotado' }
             ]
           }
         ]
@@ -478,6 +482,7 @@ window.CTH_CATALOGO = {
             id: 'platsul-a-aerosol',
             nombre: 'Platsul-A aerosol',
             foto: 'assets/productos/platsul-a-aerosol.png',
+            fotos: ['assets/productos/platsul-a-aerosol-aplicacion-ambiente.jpg'], // Shopify de CTH (16 dic)
             descripcion: 'Aerosol con sulfadiazina de plata y otros componentes asociados. Antibacteriano y cicatrizante, de uso externo. Medicamento: úsalo según la indicación de tu médico.',
             productos: [
               { codigo: 'PLATAER', nombre: '50 ml', precio: 48.82, existencia: 'disponible' }
@@ -493,7 +498,7 @@ window.CTH_CATALOGO = {
           {
             id: 'platsul-ag-hilos-de-plata',
             nombre: 'Platsul-Ag hilos de plata',
-            foto: 'assets/productos/platsul-ag-hilos-de-plata.png',
+            foto: 'assets/productos/platsul-ag-hilos-de-plata-caja.jpg', // Shopify de CTH (16 dic)
             descripcion: 'Apósito de tela de hilo de plata para el tratamiento local de heridas en la piel: da protección mecánica y, con los iones de plata, previene la colonización microbiana, mientras mantiene un ambiente húmedo alrededor de la herida. Indicado en quemaduras, zonas donantes, úlceras por presión, heridas con riesgo de infectarse y cicatrices quirúrgicas. Medicamento: úsalo según la indicación de tu médico.',
             productos: [
               { codigo: 'PLATSULH', nombre: '10 cm × 10 cm', precio: 43.02, existencia: 'disponible' }
