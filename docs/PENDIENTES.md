@@ -1,6 +1,6 @@
 # PENDIENTES — Rediseño web de CTH
 
-Última actualización: 15 dic 2026.
+Última actualización: 16 dic 2026.
 
 ## Productos y pedido (4 dic)
 
@@ -11,6 +11,7 @@
   - **Platsul-A aerosol:** texto corto (solo componentes y acción). Completarlo con la caja o el prospecto que llega a Venezuela (la presentación de CTH es de 50 ml; la información encontrada es de la de 100 ml de Argentina).
   - **ColActive® PLUS con plata:** desde el 8 dic lleva el texto de Jenny, con las reglas de lenguaje. No lleva la contraindicación que sí lleva el de sin plata (quemaduras de tercer grado y alergia al colágeno de pescado). Jenny decide si se agrega.
   - ~~**Silicone y Silicone Lite:** el nivel de exudado sale de los íconos de la página de Covalon.~~ Cerrado el 10 dic: textos aprobados por Jenny, con el nivel de exudado de Covalon.
+  - **16 dic:** los tres Hydrocolloid llevan el aviso «En úlceras del pie diabético, úsalo solo con la indicación de un especialista» (respuesta de la Dra. Milagros del 10 dic). Siguen esperando la cantidad de líquido para pasar al formato nuevo. Platsul (los tres), ColActive® PLUS Ag y los títulos de sección: hechos el 16 dic.
   - **Hydrocolloid con borde y delgado:** Covalon no los describe aparte; llevan el texto general del hidrocoloide. **10 dic:** los tres Hydrocolloid esperan la respuesta de la Dra. Milagros (cantidad de líquido y pie diabético) antes de pasarlos al formato nuevo.
   - **«Medicamento: úsalo según la indicación de tu médico»** en los tres de Platsul: lo agregamos nosotras, no viene de la ficha. Jenny decide si se queda.
 - **Catálogo producto por producto (8 dic):** 13 de 19 subfamilias con nombre de Shopify, texto aprobado por Jenny y fotos: ColActive® PLUS (dos), CovaWound™ Alginate (dos), Silicone (cuatro), Foam (dos), SuperAbsorbent, IV Clear® y SurgiClear® (10 dic). Faltan: Hydrocolloid (tres, esperan a la Dra. Milagros) y Platsul (tres, esperan los prospectos). Cada foto con IA, con el costo antes y la aprobación de Jenny.
@@ -41,9 +42,16 @@
 - **Datos para Google:** ficha de CTH (dos sedes, horario, WhatsApp, preguntas) y **datos de producto** (precio y disponibilidad), porque los fragmentos de productos traen el 35 % de los clics. Los especialistas y sus credenciales entran cuando lleguen. Se publica al migrar.
 - Datos generales (16 meses): 2.710 clics, 296.000 impresiones, posición media 12,2.
 
+## Fotos del catálogo (16 dic)
+
+- Todas las fichas tienen fotos; las de uso van primero. Platsul (las tres familias) sigue con las fotos de la lista en la tarjeta de la familia; la foto de aplicación del aerosol tiene fondo negro.
+- **Platsul® Ag en Shopify (sitio actual):** su ficha le pone el principio activo de la crema (sulfadiazina de plata, vitamina A, lidocaína); parece un error copiado. En la web nueva no se usa. Corregirlo en Shopify si Jenny lo aprueba.
+- **Foto del codo descartada** (parecía una amputación): quedó en `trabajo/2026-12-16-producto-covawound-hydrocolloid-sin-borde/`.
+
 ## Shorts de YouTube en «Aprende» (8 dic)
 
 - ~~**Lista de reproducción «Web».**~~ **Hecho el 9 dic:** Social Media la creó (`PLaPXRoqKKLoQ`, del canal de CTH), su ID está en `LISTA_WEB` y la tarea ya la lee (corrida 4, a mano). Trae los mismos siete Shorts que ya se mostraban. Para que uno aparezca, Social Media lo agrega a la lista.
+- **16 dic:** la portada de un Short no carga (`i.ytimg.com/vi/AZMBD2HJwrI/oardefault.jpg` da 404). Revisar ese Short en YouTube.
 - **Falta comprobar** que la tarea puede guardar un cambio: las cuatro corridas terminaron «sin cambios». Se verá con el primer Short nuevo en la lista. Si da error de permisos: Settings › Actions › General › Workflow permissions › «Read and write».
 - **La tarea no corre cada hora** (revisado el 9 dic): GitHub la ejecutó sola dos veces en un día. Un Short nuevo puede tardar unas 12 horas o más; para verlo antes, Actions › «Shorts de YouTube» › Run workflow.
 - ~~**Mensaje a Social Media.**~~ Enviado el 8 dic; respondido el 9 dic con la lista.
@@ -78,6 +86,7 @@ Del artículo de Graticle («Way too early 2027 web design predictions»; agenci
 Sheet de Claude «CTH · Preguntas pendientes para la página web (15 dic)»: https://claude.ai/artifact/WdSTqQjshDQPJ4dSpYN2jK (se descarga en Excel desde la hoja). Cada pregunta lleva su contexto. Jenny la envía; cuando vuelva respondida, se aplica y se cierran aquí los puntos.
 - Dra. Milagros (1 a 5): revisión de los textos nuevos (Prevención, `laser.html`, `fisiatria.html`); cantidad de líquido de espumas e hidrocoloides; hidrocoloide en el pie diabético; imagen del sacro; dos cambios en sus textos (ecografía Doppler y láser «Próximamente»).
 - Comité (6 a 19): confirmación de los videos; escleroterapia y cicatrices; especialidades y médicos que CTH publica en Instagram; inicio del láser y quién hace el tratamiento de várices; atención a domicilio (especialidades, fisiatría, zonas); direcciones de las sedes; credenciales; servicios en conversación; plataforma de telemedicina; Cuidamos tu piel; teléfono para llamadas; beneficios para empresas y aseguradoras; seguros médicos; material (Cómo llegar, pieza de Carmen, fotos reales, videos nuevos de Fisiatría y Corporativo).
+- **16 dic:** Jenny quitó de su Excel la pregunta del hidrocoloide en el pie diabético: la Dra. Milagros ya la había respondido el 10 dic (ver «Dra. Milagros Jaimes»). Agregar a la pregunta 5 (cambios en sus textos) la respuesta de la pregunta frecuente del láser, que pasó a «próximamente» el 16 dic.
 - **Por revisar antes de enviarla:**
   - **Credenciales (pregunta 12):** Jenny decidió no pedirlas y dice que la eliminó. En la versión en línea de la hoja seguía al cierre del 15 dic: confirmar si la quitó en su Excel o si se borra en la hoja.
   - **Direcciones (pregunta 11):** propuesta de Claude, sin respuesta de Jenny: borrarla y agregar directamente lo que CTH publicó en el carrusel del 27 nov (San Bernardino: «anexo de Clínicas Caracas»; Altamira: «local 1… diagonal al Centro Plaza») en «Nuestras sedes» de Unidad y en el pie de las 14 páginas.
@@ -93,11 +102,21 @@ Selección en `DECISIONES-VIGENTES.md` (15 dic). Siguen:
 - **Faltan videos nuevos** para Fisiatría y Corporativo (en la tabla).
 - **Revisar cada video elegido** al colocarlo: «lesión» en los subtítulos, portada sin heridas, y aviso antes del de pie diabético y del de úlceras por presión (modelos de etapas avanzadas).
 
+## Historias reales (16 dic)
+
+- **Validación:** los textos de los tres casos son de Jenny, resumidos de los documentos de la Dra. Milagros. No se decidió si ella los revisa antes de publicar.
+- **Caso del pie diabético:** Jenny confirma el cierre completo, pero la última foto del documento muestra una pequeña abertura. Pedir a la Dra. Milagros una foto del cierre, si la tiene.
+- **Caso del sismo:** solo fotos de antes y después (así las envió la Dra. Milagros); no hay de durante el tratamiento.
+- **Más casos:** los que edite la Dra. Milagros y los 11 del sitio actual (D6), con el mismo formato (`assets/casos.js`).
+- **Consentimiento:** Jenny confirma que hay consentimiento de los tres pacientes.
+
 ## Revisión página por página (15 dic)
 
 - **Prevención de complicaciones:** revisadas el encabezado, «Te acompañamos en cada etapa», «Cuándo prevenir», «Cómo funciona», «Ecografía Doppler» y el láser. Siguen «Dónde te atendemos» (Claude propone dejarla como está; Jenny no respondió), «Por qué prevenir», «Cuidamos tu piel» y el cierre. Jenny tiene una imagen para la página: pedírsela (ecografía Doppler o el encabezado, que sigue con «[Foto de una valoración preventiva]»).
-- **Después:** Cuidamos tu piel y Corporativo.
-- **Nombre del módulo:** la tarjeta del inicio dice «Terapia láser y fisiatría»; el pie de las 14 páginas sigue con «Fisiatría avanzada y terapia láser». Jenny no decidió si se cambia.
+- **16 dic: Prevención cerrada.** «Dónde te atendemos» y el cierre quedan como estaban; «¿Por qué prevenir?» con texto de Jenny, después de «Cómo funciona». Falta: la imagen de Jenny para el encabezado («[Foto de una valoración preventiva]»); validación de la Dra. Milagros de «¿Por qué prevenir?» (infecciones, cicatrices); la tarjeta «Cuidamos tu piel» (texto y color) espera al comité.
+- **Cuidamos tu piel y Corporativo (16 dic):** no se tocan hasta tener la información del comité.
+- **Unidad:** el panel de Medicina física y rehabilitación (`assets/equipo.js`) dice «Conoce Fisiatría avanzada y terapia láser →» y lleva a la consulta de fisiatría; proponer «Conoce la consulta de fisiatría →».
+- ~~**Nombre del módulo**~~ **Cerrado el 16 dic:** «Terapia láser y fisiatría» también en el pie de las 15 páginas.
 - **Láser:** foto del equipo en la sede de San Bernardino para `laser.html`; cuando funcione, quitar «Próximamente» en `laser.html`, Unidad, Fisiatría, Prevención y la tarjeta del inicio.
 - **Fisiatría:** las dos preguntas frecuentes de la página son del láser; ver si CTH tiene preguntas de la consulta.
 
@@ -189,7 +208,7 @@ Se envió el 19 nov con la planilla en Excel. Los puntos 1 a 9 están en la plan
 - ~~Validar las 12 preguntas frecuentes y el artículo «¿Qué es un apósito?».~~ **Respondido el 10 dic** y aplicado (preguntas en la web; artículo en su Doc).
 - **Mensaje del 10 dic con tres puntos** (Jenny lo envía): **15 dic:** pasan a la tabla de preguntas (preguntas 2 a 4), redactadas con su contexto.
   1. **Cantidad de líquido:** ella corrigió en el artículo espuma «moderado a abundante» e hidrocoloide «poco líquido»; el fabricante indica algunas espumas (Foam con borde, versiones Lite) e hidrocoloides para leve a moderado. ¿Catálogo según el fabricante o según su corrección?
-  2. **Hidrocoloide en pie diabético:** el fabricante lo incluye; una revisión médica pide precaución. ¿Se deja o se quita? (sin respuesta en su revisión).
+  2. ~~**Hidrocoloide en pie diabético**~~ **Respondido el 10 dic** (en el correo del artículo; aplicado el 16 dic): solo con indicación de un especialista.
   3. **Apósito para el sacro:** confirmar la posición de la imagen con IA (`assets/productos/covawound-silicone-con-borde-sacro-ilustrativa-ambiente.jpg`) y el texto de uso.
 - Validar los textos de prevención, las afirmaciones clínicas de la web y los beneficios de cada landing. Sus textos del 11 nov (láser, fisiatría, ecografía) ya están validados.
 
@@ -211,6 +230,8 @@ Se envió el 19 nov con la planilla en Excel. Los puntos 1 a 9 están en la plan
 - ~~Si OH Laboratorio se presenta como aliado~~ **Decidido el 14 dic:** sí, en el panel de laboratorio de Unidad (ver `DECISIONES-VIGENTES.md`).
 
 ## Técnico
+
+- **Archivos sueltos (16 dic):** `cth-web-revision.tgz` en la carpeta `cth-web-propuesta` (fuera del repositorio; se puede borrar) y los archivos de bloqueo viejos de git `.git/stale-maintenance-lock-*` (se pueden borrar).
 
 - **Migración de CTH a Cloudflare Pages** (después de la Cumbre): proyecto propio en la cuenta del grupo, protegiendo el SEO (mapa de 301 en `_redirects`, como el que dejó preparado la Cumbre en `docs/preparado-migracion/`) y el correo de cuidamostuherida.com.
 - **Seguridad de los datos médicos de CTH e IRIS:** evaluarla por separado antes de migrar.

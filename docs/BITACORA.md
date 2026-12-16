@@ -167,3 +167,13 @@
 - Videos de Instagram en el Chrome de Jenny: 14 reels y un carrusel revisados cuadro por cuadro, y el texto de los 273 reels del perfil leído para clasificarlos. Instagram dejó de cargar páginas después de esa lectura: se cerró la pestaña sin insistir.
 - Tabla de preguntas para la Dra. Milagros y el comité, creada como Sheet de Claude y redactada con Jenny pregunta por pregunta.
 - El cierre va en un commit aparte, con Prevención (ecografía Doppler y láser), Unidad y Atención domiciliaria.
+
+## 16 dic 2026
+
+- Ritual de inicio. Del grupo, nada nuevo para CTH: `cumbre-web` sin commits después del 8 dic (copia local, solo lectura); el Registro de cambios del plan común termina en la entrada del 10 dic. Nada de hoy afecta a las otras marcas: no hay entrada nueva en el Registro.
+- Jenny reenvió las respuestas de la Dra. Milagros del 10 dic (preguntas frecuentes y artículo): ya estaban aplicadas. En el correo de ese día venía también la respuesta sobre los hidrocoloides en el pie diabético, que había quedado como «sin respuesta»; aplicada hoy.
+- Historias reales: tres casos de la Dra. Milagros (.docx), con instrucciones de Jenny en texto pegado. Fotos extraídas, sin duplicados ni logos, sin metadatos. Pruebas con Playwright a 1280 y 390 px: tarjetas, fichas, galería (flechas, etapas, ampliar, Esc) y enlaces. Commit de Jenny `f3f24e4`.
+- Prevención, pregunta frecuente del láser y pie: commits `79ded0d` y `692915d`.
+- Catálogo: fotos y textos de la tienda Shopify de CTH leídos en el Chrome de Jenny (`/products.json`), y fotos de medicalshields.com (API de la tienda); fotos bajadas del CDN de Shopify. Folleto de Covalon de ColActive® PLUS Ag por búsqueda web. Commits `4840775`, `73575f7`, `8143a03`, `4d28cb7`, `31299ec`, `dae88f1` y `a7163a0`.
+- Fotos con IA en Magnific (GPT 2.6, 1:1, 2k; 135 créditos cada una, aprobadas por Jenny): Hydrocolloid delgado (v1 demasiado transparente, v2 más denso), Hydrocolloid sin borde (codo descartado, parecía una amputación; v2 sobre una quemadura leve), Silicone sin borde (v1 con la rodilla torcida, v2 corregida) y Silicone con borde Lite (espalda). 945 créditos en total. Todo en `trabajo/` con sus prompts. Commits `ee15851`, `e6388c2`, `31ac37e` y `512e10d`.
+- El cierre va en un commit aparte.
