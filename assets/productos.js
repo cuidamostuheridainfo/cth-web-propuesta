@@ -472,7 +472,17 @@ window.CTH_CATALOGO = {
             id: 'platsul-a-crema',
             nombre: 'Platsul-A crema',
             foto: 'assets/productos/platsul-a-crema.png',
-            descripcion: 'Crema con sulfadiazina de plata, vitamina A y lidocaína. Antiséptico y cicatrizante, indicado especialmente en afecciones de la piel infectadas o con riesgo de infectarse: quemaduras pequeñas y grandes, úlceras vasculares, úlceras por presión y tratamiento local del herpes zóster. Medicamento: úsalo según la indicación de tu médico.',
+            // Nombre, subtítulo y texto de la ficha de Shopify de CTH con la descripción del fabricante, por secciones (16 dic).
+            titulo: 'Platsul-A® crema',
+            subtitulo: 'Crema de aplicación tópica dérmica',
+            descripcion: 'Crema con sulfadiazina de plata, vitamina A y lidocaína.\n' +
+              '# Beneficios\n' +
+              '* Antibacteriano, bactericida y bacteriostático.\n' +
+              '* Cicatrizante.\n' +
+              '* Anestésico local.\n' +
+              '# Usos\n' +
+              'Tratamiento local de quemaduras y heridas infectadas, y de afecciones de la piel infectadas o con riesgo de infectarse: quemaduras pequeñas y grandes, úlceras vasculares, úlceras por presión y herpes zóster.\n' +
+              '! Medicamento: úsalo según la indicación de tu médico.',
             productos: [
               { codigo: 'PLATSUL30', foto: 'assets/productos/platsul-a-crema-30g.jpg', nombre: '30 g', precio: 13.68, existencia: 'disponible' },
               { codigo: 'PLATSUL100', foto: 'assets/productos/platsul-a-crema-100g.jpg', nombre: '100 g', precio: 26.70, existencia: 'disponible' },
@@ -491,7 +501,17 @@ window.CTH_CATALOGO = {
             nombre: 'Platsul-A aerosol',
             foto: 'assets/productos/platsul-a-aerosol.png',
             fotos: ['assets/productos/platsul-a-aerosol-aplicacion-ambiente.jpg'], // Shopify de CTH (16 dic)
-            descripcion: 'Aerosol con sulfadiazina de plata y otros componentes asociados. Antibacteriano y cicatrizante, de uso externo. Medicamento: úsalo según la indicación de tu médico.',
+            // Nombre, subtítulo y texto de la ficha de Shopify de CTH con la descripción del fabricante, por secciones (16 dic).
+            titulo: 'Platsul-A® aerosol',
+            subtitulo: 'Aerosol de acción tópica, de uso externo',
+            descripcion: 'Aerosol con sulfadiazina de plata, vitamina A y lidocaína.\n' +
+              '# Beneficios\n' +
+              '* Antibacteriano, bactericida y bacteriostático.\n' +
+              '* Cicatrizante.\n' +
+              '* Anestésico local.\n' +
+              '# Usos\n' +
+              'Quemaduras, úlceras por presión y heridas de cualquier origen y grado. Tratamiento antiséptico y cicatrizante de afecciones de la piel infectadas o con riesgo de infectarse.\n' +
+              '! Medicamento: úsalo según la indicación de tu médico.',
             productos: [
               { codigo: 'PLATAER', nombre: '50 ml', precio: 48.82, existencia: 'disponible' }
             ]
@@ -507,7 +527,16 @@ window.CTH_CATALOGO = {
             id: 'platsul-ag-hilos-de-plata',
             nombre: 'Platsul-Ag hilos de plata',
             foto: 'assets/productos/platsul-ag-hilos-de-plata-caja.jpg', // Shopify de CTH (16 dic)
-            descripcion: 'Apósito de tela de hilo de plata para el tratamiento local de heridas en la piel: da protección mecánica y, con los iones de plata, previene la colonización microbiana, mientras mantiene un ambiente húmedo alrededor de la herida. Indicado en quemaduras, zonas donantes, úlceras por presión, heridas con riesgo de infectarse y cicatrices quirúrgicas. Medicamento: úsalo según la indicación de tu médico.',
+            // Nombre, subtítulo y texto de la ficha de Shopify de CTH con la descripción del fabricante, por secciones (16 dic).
+            titulo: 'Platsul® Ag',
+            subtitulo: 'Apósito de hilo de plata',
+            descripcion: 'Apósito de tela de hilo de plata para el tratamiento local de heridas en la piel.\n' +
+              '# Beneficios\n' +
+              '* Protección mecánica. Cubre y protege la herida.\n' +
+              '* Acción antimicrobiana. Los iones de plata ayudan a prevenir la colonización microbiana.\n' +
+              '* Ambiente húmedo. Mantiene la humedad alrededor de la herida.\n' +
+              '# Usos\n' +
+              'Quemaduras, zonas donantes, úlceras por presión, cicatrices quirúrgicas y heridas de cualquier origen con riesgo de infectarse.',
             productos: [
               { codigo: 'PLATSULH', nombre: '10 cm × 10 cm', precio: 43.02, existencia: 'disponible' }
             ]
