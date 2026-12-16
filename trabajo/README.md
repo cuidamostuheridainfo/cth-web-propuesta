@@ -7,6 +7,7 @@ Material de trabajo para las fotos de los productos que vende CTH (por ahora, Co
 | Ruta | Qué es |
 |---|---|
 | `marcas/covalon.json` | Perfil de marca de Covalon: colores, tono, palabras prohibidas, estilo visual, lo que se evita y las decisiones de Jenny. Se lee y se aplica en cada foto de Covalon. |
+| `2026-12-16-producto-covawound-hydrocolloid-delgado/` | CovaWound Hydrocolloid delgado / transparente: en uso sobre el tobillo (sin herida); referencia de la lista de CTH, prompt y resultado. |
 | `2026-12-10-producto-covawound-silicone-sacro/` | CovaWound Silicone con borde, formato para el sacro: en uso, solo la zona del sacro (sin herida); referencia, prompt y resultado. |
 | `2026-12-10-consulta-telemedicina/` | Consulta por telemedicina: señora con su hijo adulto en videollamada con el especialista; prompt y resultado. |
 | `2026-12-08-producto-covawound-alginate-ag/` | CovaWound Alginate Ag: en uso sobre una pierna, vista desde arriba (sin herida a la vista); referencias, prompt, v1, edición y final. |
@@ -39,3 +40,5 @@ Cada pieza nueva va en su propia carpeta `AAAA-MM-DD-producto-<nombre>/` con la 
   - GPT 2.6, 3:2, 135 créditos. Pedido de Jenny: la paciente acompañada por un familiar. El modelo agregó una bandera de Venezuela en la pared, que se borró. Lección: al nombrar Venezuela, agregar «no flags».
 - **10 dic 2026 · CovaWound Silicone con borde, sacro** (`2026-12-10-producto-covawound-silicone-sacro/`)
   - GPT 2.6, 1:1, 135 créditos, con la foto real del apósito como referencia. Correcta a la primera. Falta que la Dra. Milagros confirme la posición.
+- **16 dic 2026 · CovaWound Hydrocolloid delgado / transparente** (`2026-12-16-producto-covawound-hydrocolloid-delgado/`)
+  - GPT 2.6, 1:1, 135 créditos, aprobada por Jenny. Única referencia: la foto de la lista de CTH (no hay foto real en Shopify ni en medicalshields.com). Correcta a la primera.

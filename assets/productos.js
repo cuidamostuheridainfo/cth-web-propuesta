@@ -308,6 +308,7 @@ window.CTH_CATALOGO = {
             id: 'hydrocolloid-delgado',
             nombre: 'Hydrocolloid delgado / transparente',
             foto: 'assets/productos/covawound-hydrocolloid-delgado.png',
+            fotos: ['assets/productos/covawound-hydrocolloid-delgado-tobillo-ilustrativa-ambiente.jpg'], // Hecha con IA, con la foto de la lista como referencia (16 dic; trabajo/2026-12-16-producto-covawound-hydrocolloid-delgado/)
             descripcion: 'Versión delgada del apósito de hidrocoloide, con una película de poliuretano transpirable. Absorbe el exudado y forma un gel cohesivo que mantiene un ambiente húmedo en la herida; se retira en una sola pieza. Para heridas con exudado leve a moderado, como úlceras por presión, de pierna, de pie y diabéticas, quemaduras superficiales de espesor parcial, zonas donantes, heridas posoperatorias y abrasiones de la piel. También para heridas pequeñas al final de la cicatrización.\n' +
               '! En úlceras del pie diabético, úsalo solo con la indicación de un especialista.',
             productos: [
