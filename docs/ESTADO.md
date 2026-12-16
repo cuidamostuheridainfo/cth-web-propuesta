@@ -1,11 +1,11 @@
 # ESTADO — Rediseño web de CTH
 
-Última actualización: 14 dic 2026 (Unidad revisada completa: videos «Cómo llegar», ecografía Doppler, láser «Próximamente», OH Laboratorio y página más corta; títulos sin punto final).
+Última actualización: 15 dic 2026 (terapia láser con página propia, Fisiatría como página de la consulta, Prevención en revisión, «Quiero que me contacten», selección de videos de Instagram y tabla de preguntas para el comité).
 
 ## Dónde estamos
 
 - **Fase actual:** propuesta de diseño con el inicio en **cuatro módulos** y **siete landing pages**. El 11 nov entraron las primeras respuestas de CTH y el texto de la Dra. Milagros sobre el equipo y los equipos (láser, fisiatría con láser, ecografía y Doppler).
-- **Publicada en:** https://cuidamostuheridainfo.github.io/cth-web-propuesta/ (con `noindex`). Último commit publicado: `6c91523` (14 dic). El 14 dic hubo tres commits: `0a1586b` (títulos sin punto final), `aacb3e7` y `6c91523` (Unidad revisada); este cierre va en un commit aparte. Antes, `878544d` (10 dic). El 10 dic se publicaron `30c3c86` (Telemedicina, con el cierre del 9 dic), `232f3d4` y `86a727f` (CovaWound Silicone con borde); el resto del 10 dic, con este cierre, va en un solo commit: «Telemedicina, preguntas frecuentes validadas y catálogo Covalon (10 dic)». El 9 dic hubo seis commits (de `963d1d0` a `76637d4`, ver `BITACORA.md`). El 8 dic se cerró con `47f54be`. El 8 dic hubo 12 commits (de `b67e9ef` a `00779fb`, ver `BITACORA.md`). Antes, `dffc0d7` (7 dic, video del inicio en pausa), `1cdd44d` (7 dic, los 22 precios que faltaban), `a58d58a` (7 dic, descripciones del fabricante y «Ver más»; también subió la carpeta `trabajo/`) y `50cff19` (4 dic, catálogo por niveles). El 4 dic se hizo por error en `cumbre-web` el commit `c89f1cc` con el mensaje de CTH; su contenido son documentos de la Cumbre (ver `BITACORA.md`).
+- **Publicada en:** https://cuidamostuheridainfo.github.io/cth-web-propuesta/ (con `noindex`). Último commit publicado: `1ce2b4c` (15 dic). El 15 dic hubo cuatro commits: `4e15a5c` (terapia láser con página propia, Prevención con etapas y «Quiero que me contacten»), `0152af4` (tarjeta del inicio y «Un equipo, muchos usos»), `84016dc` (título del láser) y `1ce2b4c` (Fisiatría); este cierre va en un commit aparte, con Prevención (ecografía Doppler y láser), Unidad y Atención domiciliaria (ecografía Doppler a domicilio). El 14 dic hubo tres commits: `0a1586b` (títulos sin punto final), `aacb3e7` y `6c91523` (Unidad revisada); este cierre va en un commit aparte. Antes, `878544d` (10 dic). El 10 dic se publicaron `30c3c86` (Telemedicina, con el cierre del 9 dic), `232f3d4` y `86a727f` (CovaWound Silicone con borde); el resto del 10 dic, con este cierre, va en un solo commit: «Telemedicina, preguntas frecuentes validadas y catálogo Covalon (10 dic)». El 9 dic hubo seis commits (de `963d1d0` a `76637d4`, ver `BITACORA.md`). El 8 dic se cerró con `47f54be`. El 8 dic hubo 12 commits (de `b67e9ef` a `00779fb`, ver `BITACORA.md`). Antes, `dffc0d7` (7 dic, video del inicio en pausa), `1cdd44d` (7 dic, los 22 precios que faltaban), `a58d58a` (7 dic, descripciones del fabricante y «Ver más»; también subió la carpeta `trabajo/`) y `50cff19` (4 dic, catálogo por niveles). El 4 dic se hizo por error en `cumbre-web` el commit `c89f1cc` con el mensaje de CTH; su contenido son documentos de la Cumbre (ver `BITACORA.md`).
 - **No se publica todavía como sitio final:** faltan contenido de CTH y las decisiones del comité.
 - **Documento de diseño completo:** Doc de Claude (enlace en `CLAUDE.md`), secciones 1 a 14. No se actualizó el 9 nov; la estructura vigente es la de este archivo y `DECISIONES-VIGENTES.md`.
 - **Propuesta del área corporativa (9 nov):** Doc de Claude «CTH Corporativo — Propuesta para desarrollar el área de servicios a empresas»: https://claude.ai/artifact/B64YgbKyJW7if5Zo7WPfvW. Es para presentarla a CTH; contiene análisis comercial interno y **no** se sube a este repositorio público.
@@ -13,6 +13,19 @@
 - **Hosting (19 nov):** el sitio final irá a Cloudflare Pages (plan gratuito), no a Netlify. Primero se migra la Cumbre; después, CTH.
 - El 9 nov se publicó la propuesta para la revisión del comité.
 - 11 nov: llegaron las respuestas a los puntos 2, 3 y parte del 4 del mensaje del 30 oct (detalle en `PENDIENTES.md`). El logo del grupo quedó elegido el 16 nov (completado). El feedback de Social Media todavía no llega.
+
+## 15 dic 2026
+
+- **«Quiero que me contacten»** en todos los botones del sitio (14 en 9 páginas), en lugar de «Prefiero que me contacten».
+- **Prevención de complicaciones,** sección por sección: encabezado nuevo con el texto de Jenny («¿Tienes una herida reciente o una cirugía programada?»), sección nueva «Te acompañamos en cada etapa de tu cicatrización» (herida reciente, cirugía programada, después de operarse). «Cuándo prevenir» se probó con dos tarjetas y volvió a las tres. «Cómo funciona» sin cambios. La ecografía Doppler pasa antes del láser, con texto de Jenny; el láser lleva «Próximamente», texto de Jenny y enlace a `laser.html`.
+- **Terapia láser, página nueva `laser.html`:** encabezado «Láser terapéutico para el dolor, la rehabilitación y el cuidado de heridas», «¿Cómo puede ayudarte la terapia láser?», «Un equipo, muchos usos» (fisioterapia, várices y estética corporal, del catálogo de Triangel que envió Jenny) y cierre en ficha verde claro. Todo «Próximamente». Foto del equipo pendiente. El video del fabricante (comercial de Triangel, en inglés, 848 px, con cirugías que CTH no hace) no se usa.
+- **Inicio:** la tarjeta pasa a «Terapia láser y fisiatría», con el diseño de las demás; en el panel, «Conoce la terapia láser» y «Consulta de fisiatría».
+- **Fisiatría:** pasa a ser la página de la consulta; sale «Quién te atiende»; el láser, «Próximamente».
+- **Ecografía Doppler también a domicilio:** dicho en Unidad y en Atención domiciliaria.
+- **Ficha «Heridas que tratamos» del láser:** se pidió agregar más tipos de heridas; ni el catálogo ni el protocolo del fabricante los nombran, y queda como la escribió la Dra. Milagros.
+- **Videos de Instagram:** revisados 14 reels y un carrusel en el Chrome de Jenny, y clasificados los 273 reels del perfil por su texto. Selección de siete para la web, como Shorts (ver `DECISIONES-VIGENTES.md`); borrador del mensaje a Social Media dado a Jenny.
+- **Tabla de preguntas** para la Dra. Milagros y el comité (Sheet de Claude, enlace en `CLAUDE.md`), con el contexto de cada pregunta.
+- Pruebas a 1280 y 390 px después de cada cambio: sin errores, sin desborde y sin enlaces internos rotos.
 
 ## 14 dic 2026
 
@@ -120,9 +133,10 @@
 | `unidad.html` | Cuidamos tu herida (encabezado con videos «Cómo llegar», sedes, qué atendemos, ecografía Doppler con jornadas, láser «Próximamente», unidad multidisciplinaria con los cuatro especialistas publicados y OH Laboratorio, cómo te atendemos; 14 dic) | `WEB-UNIDAD` (jornadas: `WEB-ECOGRAFIA`) |
 | `atencion-domiciliaria.html` | Cuidamos tu herida | `WEB-DOMICILIO` |
 | `telemedicina.html` | Cuidamos tu herida | `WEB-TELEMEDICINA` |
-| `prevencion-de-complicaciones.html` | Prevención y cuidado de la piel (con láser y ecografía en la prevención) | `WEB-PREVENCION` |
+| `prevencion-de-complicaciones.html` | Prevención y cuidado de la piel (15 dic: para quien tiene una herida reciente o una cirugía programada; etapas de la cicatrización, cuándo prevenir, cómo funciona, ecografía Doppler y láser «Próximamente») | `WEB-PREVENCION` |
 | `cuidado-de-la-piel.html` | Prevención y cuidado de la piel (Próximamente; láser y estética facial del Dr. Lozada) | `WEB-PIEL` |
-| `fisiatria.html` | Fisiatría avanzada y terapia láser (texto de la Dra. Milagros, quién te atiende, dónde, preguntas) | `WEB-FISIATRIA` |
+| `fisiatria.html` | Consulta de fisiatría (15 dic): encabezado de la consulta, evaluación, terapias no quirúrgicas y manejo del dolor, terapia láser «Próximamente» con enlace a `laser.html`, dónde (las dos sedes), preguntas | `WEB-FISIATRIA` |
+| `laser.html` (15 dic) | Terapia láser, «Próximamente»: cómo puede ayudarte, un equipo con muchos usos (fisioterapia, várices, estética corporal) y cierre en ficha verde claro | `WEB-LASER` |
 
 Páginas nuevas (19 nov), con la misma cabecera y el mismo pie:
 
@@ -148,7 +162,9 @@ Revisión del 11 nov: las nueve páginas sin enlaces internos rotos, sin errores
 4b. **Propuesta para la gerencia (4 dic):** presentarla y conseguir las respuestas de José Alberto (empresa CTH en GESPRO, tienda, enlaces, kits, clave de lectura) y las decisiones de la gerencia (formas de pago, entrega, atención, lista de precios).
 4c. **SEO, datos para Google y preguntas frecuentes:** las cuatro decisiones quedaron cerradas el 9 dic y las preguntas de servicios están en la página. Siguen: cuenta de CTH como usuario en Search Console, revisar el TXT `bCZRo9S5`, los datos para Google y las preguntas de productos y cuidados.
 4d. **Catálogo producto por producto (8 dic):** nombre de Shopify, texto aprobado por Jenny y fotos. Hechas 13 de 19 subfamilias (10 dic). Siguen los tres Hydrocolloid (cuando responda la Dra. Milagros) y los tres Platsul (con los prospectos de Venezuela).
-4e. **Páginas con beneficios vacíos (9 dic):** Atención domiciliaria y Telemedicina completas (10 dic); Unidad revisada completa (14 dic, sin sección de beneficios). Siguen Prevención de complicaciones, Cuidamos tu piel y Corporativo, revisándolas sección por sección con Jenny, con capturas.
+4e. **Páginas con beneficios vacíos (9 dic):** Atención domiciliaria y Telemedicina completas (10 dic); Unidad revisada completa (14 dic, sin sección de beneficios); Fisiatría convertida en la página de la consulta y `laser.html` nueva (15 dic). **Prevención de complicaciones, en curso (15 dic):** revisadas hasta el láser; siguen «Dónde te atendemos», «Por qué prevenir», «Cuidamos tu piel» y el cierre. Después, Cuidamos tu piel y Corporativo, sección por sección con Jenny, con capturas.
+4f. **Videos de Instagram (15 dic):** Social Media los sube como Shorts a la lista «Web»; al llegar, se colocan en cada página (selección en `DECISIONES-VIGENTES.md`).
+4g. **Tabla de preguntas para la Dra. Milagros y el comité (15 dic):** Jenny la envía; al volver, se aplica (ver `PENDIENTES.md`).
 5. Inventario SEO y mapa de redirecciones: **inventario hecho el 24 nov** (`docs/MIGRACION-CTH.md` y `docs/seo/inventario-shopify.tsv`, 111 direcciones con su propuesta). Faltan las decisiones D1, D3 y D5 (D4 y D6, cerradas el 9 dic) y los datos del administrador de Shopify; después se arma `_redirects`.
 6. Al migrar CTH a Cloudflare Pages (después de la Cumbre): evaluación de seguridad de los datos médicos, envío de los formularios y aplicación de las piezas del grupo.
 

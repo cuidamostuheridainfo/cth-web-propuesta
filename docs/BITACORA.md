@@ -158,3 +158,12 @@
 - La enfermera Carmen no estaba en las piezas del 8 dic; Jenny la pide a CTH. La búsqueda en Drive con la cuenta conectada no encontró las piezas.
 - El cierre va en un commit aparte.
 
+## 15 dic 2026
+
+- Ritual de inicio. Del grupo, nada nuevo para CTH: `cumbre-web` sin commits después del 8 dic (copia local, solo lectura); el 25 nov la Cumbre quitó su barra del grupo, decisión que no aplica a CTH. El Registro de cambios del plan común termina en la entrada del 10 dic. Al revisar el repositorio, git dejó otro archivo de bloqueo; se renombró a `.git/stale-maintenance-lock-15dic` (se puede borrar). Nada de hoy afecta a las otras marcas: no hay entrada nueva en el Registro.
+- Prevención de complicaciones, sección por sección con capturas a 1280 y 390 px (Playwright en una copia). Commit de Jenny `4e15a5c`, que llevó también «Quiero que me contacten» en todo el sitio y la primera versión de `laser.html`.
+- Láser: catálogo de Triangel en PDF (980 + 1470 nm, «Laseev») y video comercial del fabricante, revisados. Instrucciones de Jenny en texto pegado para la tarjeta del inicio y la página del láser; se hizo una página aparte (`laser.html`) y el láser va «Próximamente». Commits de Jenny `0152af4` y `84016dc`.
+- Fisiatría convertida en la página de la consulta. Commit de Jenny `1ce2b4c`.
+- Videos de Instagram en el Chrome de Jenny: 14 reels y un carrusel revisados cuadro por cuadro, y el texto de los 273 reels del perfil leído para clasificarlos. Instagram dejó de cargar páginas después de esa lectura: se cerró la pestaña sin insistir.
+- Tabla de preguntas para la Dra. Milagros y el comité, creada como Sheet de Claude y redactada con Jenny pregunta por pregunta.
+- El cierre va en un commit aparte, con Prevención (ecografía Doppler y láser), Unidad y Atención domiciliaria.

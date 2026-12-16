@@ -1,12 +1,12 @@
 # PENDIENTES — Rediseño web de CTH
 
-Última actualización: 14 dic 2026.
+Última actualización: 15 dic 2026.
 
 ## Productos y pedido (4 dic)
 
 - ~~**22 presentaciones sin precio.**~~ **Cerrado el 7 dic:** CTH envió la lista de Covalon completa; cargados y publicados (`1cdd44d`). Los 74 productos tienen precio.
-- **Precio de la lista o de Shopify (10 dic):** el catálogo usa la «Lista de precios DISTRIBUIDOR» de CTH, y Shopify cobra 30 % más en los cinco productos comparados (por ejemplo, talón: USD 31,47 y 40,91). Jenny entiende que la lista es precio al cliente final y lo pregunta a CTH. No se cambia nada hasta la respuesta.
-- **Actualización de precios y existencia:** quién envía la lista nueva y cada cuánto. Al llegar, se actualiza `assets/productos.js` por código.
+- ~~**Precio de la lista o de Shopify (10 dic):** el catálogo usa la «Lista de precios DISTRIBUIDOR» de CTH, y Shopify cobra 30 % más en los cinco productos comparados (por ejemplo, talón: USD 31,47 y 40,91). Jenny entiende que la lista es precio al cliente final y lo pregunta a CTH. No se cambia nada hasta la respuesta.~~ **Cerrado el 15 dic:** se usan los precios de la lista que envió Ros; no se pregunta.
+- ~~**Actualización de precios y existencia:** quién envía la lista nueva y cada cuánto. Al llegar, se actualiza `assets/productos.js` por código.~~ **Cerrado el 15 dic:** lo maneja CTH.
 - **Descripciones del fabricante:** cargadas el 7 dic en las 18 subfamilias. Queda por revisar:
   - **Platsul-A aerosol:** texto corto (solo componentes y acción). Completarlo con la caja o el prospecto que llega a Venezuela (la presentación de CTH es de 50 ml; la información encontrada es de la de 100 ml de Argentina).
   - **ColActive® PLUS con plata:** desde el 8 dic lleva el texto de Jenny, con las reglas de lenguaje. No lleva la contraindicación que sí lleva el de sin plata (quemaduras de tercer grado y alergia al colágeno de pescado). Jenny decide si se agrega.
@@ -14,12 +14,12 @@
   - **Hydrocolloid con borde y delgado:** Covalon no los describe aparte; llevan el texto general del hidrocoloide. **10 dic:** los tres Hydrocolloid esperan la respuesta de la Dra. Milagros (cantidad de líquido y pie diabético) antes de pasarlos al formato nuevo.
   - **«Medicamento: úsalo según la indicación de tu médico»** en los tres de Platsul: lo agregamos nosotras, no viene de la ficha. Jenny decide si se queda.
 - **Catálogo producto por producto (8 dic):** 13 de 19 subfamilias con nombre de Shopify, texto aprobado por Jenny y fotos: ColActive® PLUS (dos), CovaWound™ Alginate (dos), Silicone (cuatro), Foam (dos), SuperAbsorbent, IV Clear® y SurgiClear® (10 dic). Faltan: Hydrocolloid (tres, esperan a la Dra. Milagros) y Platsul (tres, esperan los prospectos). Cada foto con IA, con el costo antes y la aprobación de Jenny.
-- **Productos de Covalon que no están en las listas de CTH:** CovaGuard™ (desinfectante) y CovaView™ IV tienen ficha en Shopify y algunas visitas. Si CTH los vende, pedir código, presentación y precio.
+- ~~**Productos de Covalon que no están en las listas de CTH:** CovaGuard™ (desinfectante) y CovaView™ IV tienen ficha en Shopify y algunas visitas. Si CTH los vende, pedir código, presentación y precio.~~ **Cerrado el 15 dic:** los productos que no están en la lista de Ros no se usan.
 - ~~**«Reduce el dolor»:** lo dice la foto de beneficios de ColActive® PLUS Ag (de la ficha de Shopify de CTH, 8 dic); no está en el texto del fabricante ni en el de Jenny. Confirmar con la Dra. Milagros si se mantiene.~~ **Cerrado el 10 dic:** la Dra. Milagros confirmó que los apósitos CovaWound y ColActive ayudan a aliviar el dolor, protegiendo la herida y evitando molestias al retirarlos; no son analgésicos. La foto se mantiene y el beneficio va en los textos de Covalon.
-- **Fotos de las listas y logo de Covalon:** confirmar con CTH que se pueden publicar (Jenny ya lo pidió el 7 dic). **10 dic:** incluye las fotos tomadas de las fichas de Shopify de CTH y de medicalshields.com, y las dos hechas con IA (consulta por telemedicina y apósito en el sacro).
-- **Para pedir a CTH en un solo mensaje (10 dic):** el precio (lista o Shopify, arriba); las instrucciones de uso de IV Clear® y SurgiClear® para confirmar los avisos de alergia (hoy los agregamos nosotras; productos parecidos de otras marcas no se usan en prematuros ni en bebés menores de 2 meses); fotos de Silicone con borde Lite oval y de IV Clear® sin muesca; fotos de las cajas y los prospectos de Platsul que llegan a Venezuela (crema, aerosol de 50 ml e hilos de plata), para sus textos.
+- ~~**Fotos de las listas y logo de Covalon:** confirmar con CTH que se pueden publicar (Jenny ya lo pidió el 7 dic). **10 dic:** incluye las fotos tomadas de las fichas de Shopify de CTH y de medicalshields.com, y las dos hechas con IA (consulta por telemedicina y apósito en el sacro).~~ **Cerrado el 15 dic:** lo ya publicado por CTH y por las marcas se usa sin pedir permiso.
+- ~~**Para pedir a CTH en un solo mensaje (10 dic):** el precio (lista o Shopify, arriba); las instrucciones de uso de IV Clear® y SurgiClear® para confirmar los avisos de alergia (hoy los agregamos nosotras; productos parecidos de otras marcas no se usan en prematuros ni en bebés menores de 2 meses); fotos de Silicone con borde Lite oval y de IV Clear® sin muesca; fotos de las cajas y los prospectos de Platsul que llegan a Venezuela (crema, aerosol de 50 ml e hilos de plata), para sus textos.~~ **Cerrado el 15 dic:** el precio está decidido, y las instrucciones y fotos se toman de la página de CTH o del fabricante.
 - **Web de Medical Shields (10 dic, solo aviso; no se tocó):** la ficha de Silicone con borde dice exudado «escaso a moderado» en los beneficios y «moderado a intenso» en los usos; la de Foam con borde menciona tres niveles distintos. Según Covalon: Silicone con borde, moderado a abundante; Foam con borde, leve a moderado. Corregirlo cuando se trabaje esa web.
-- **Quién atiende los pedidos** que llegan por WhatsApp con `WEB-PEDIDO` (Carmen atiende hoy las compras de Shopify).
+- ~~**Quién atiende los pedidos** que llegan por WhatsApp con `WEB-PEDIDO` (Carmen atiende hoy las compras de Shopify).~~ **Cerrado el 15 dic:** personal de CTH; a nosotras solo nos toca el WhatsApp.
 - **Botones del producto:** «Agregar al pedido», «Consultar disponibilidad» y «Consulta con un especialista». La existencia no se muestra.
 - **`producto.html`:** ya no se usa (lleva al catálogo); retirarlo al migrar.
 - **Propuesta para la gerencia** (Doc y presentación, enlaces en `ESTADO.md`): respuestas de José Alberto (si CTH está creada en GESPRO, dirección y dominio de la tienda, enlace a cada producto, kits y combos, clave de solo lectura) y decisiones de la gerencia (formas de pago, entrega, quién atiende, precios en la web).
@@ -73,18 +73,46 @@ Del artículo de Graticle («Way too early 2027 web design predictions»; agenci
 - **La carpeta `trabajo/` está en el repositorio público** desde `a58d58a` (7 dic), sin enlace desde ninguna página. Jenny la deja así; si cambia de idea, se saca del repositorio (queda en el historial).
 - **Dónde se usan:** Instagram, el catálogo de la web o ambos.
 
+## Tabla de preguntas para la Dra. Milagros y el comité (15 dic)
+
+Sheet de Claude «CTH · Preguntas pendientes para la página web (15 dic)»: https://claude.ai/artifact/WdSTqQjshDQPJ4dSpYN2jK (se descarga en Excel desde la hoja). Cada pregunta lleva su contexto. Jenny la envía; cuando vuelva respondida, se aplica y se cierran aquí los puntos.
+- Dra. Milagros (1 a 5): revisión de los textos nuevos (Prevención, `laser.html`, `fisiatria.html`); cantidad de líquido de espumas e hidrocoloides; hidrocoloide en el pie diabético; imagen del sacro; dos cambios en sus textos (ecografía Doppler y láser «Próximamente»).
+- Comité (6 a 19): confirmación de los videos; escleroterapia y cicatrices; especialidades y médicos que CTH publica en Instagram; inicio del láser y quién hace el tratamiento de várices; atención a domicilio (especialidades, fisiatría, zonas); direcciones de las sedes; credenciales; servicios en conversación; plataforma de telemedicina; Cuidamos tu piel; teléfono para llamadas; beneficios para empresas y aseguradoras; seguros médicos; material (Cómo llegar, pieza de Carmen, fotos reales, videos nuevos de Fisiatría y Corporativo).
+- **Por revisar antes de enviarla:**
+  - **Credenciales (pregunta 12):** Jenny decidió no pedirlas y dice que la eliminó. En la versión en línea de la hoja seguía al cierre del 15 dic: confirmar si la quitó en su Excel o si se borra en la hoja.
+  - **Direcciones (pregunta 11):** propuesta de Claude, sin respuesta de Jenny: borrarla y agregar directamente lo que CTH publicó en el carrusel del 27 nov (San Bernardino: «anexo de Clínicas Caracas»; Altamira: «local 1… diagonal al Centro Plaza») en «Nuestras sedes» de Unidad y en el pie de las 14 páginas.
+  - **Cómo llegar:** los dos reels ya están en Instagram (Altamira, 31 ago). Decidir si se suben como Shorts o se piden los originales para el encabezado de Unidad.
+
+## Videos de Instagram en la web (15 dic)
+
+Selección en `DECISIONES-VIGENTES.md` (15 dic). Siguen:
+- **Mensaje a Social Media:** subir los siete reels como Shorts y agregarlos a la lista «Web» (borrador dado a Jenny el 15 dic). Cuando estén, colocarlos con su portada y su título.
+- **Confirmación del comité:** pregunta 6 de la tabla.
+- **Campo de video en `assets/productos.js`** para el video del alginato (los dos CovaWound™ Alginate): por hacer al colocarlo.
+- **En espera:** escleroterapia y cicatrices (pregunta 7 de la tabla); caso de éxito del 14 oct (herida visible y especialidades no publicadas; los dos casos de la Dra. Milagros van primero).
+- **Faltan videos nuevos** para Fisiatría y Corporativo (en la tabla).
+- **Revisar cada video elegido** al colocarlo: «lesión» en los subtítulos, portada sin heridas, y aviso antes del de pie diabético y del de úlceras por presión (modelos de etapas avanzadas).
+
+## Revisión página por página (15 dic)
+
+- **Prevención de complicaciones:** revisadas el encabezado, «Te acompañamos en cada etapa», «Cuándo prevenir», «Cómo funciona», «Ecografía Doppler» y el láser. Siguen «Dónde te atendemos» (Claude propone dejarla como está; Jenny no respondió), «Por qué prevenir», «Cuidamos tu piel» y el cierre. Jenny tiene una imagen para la página: pedírsela (ecografía Doppler o el encabezado, que sigue con «[Foto de una valoración preventiva]»).
+- **Después:** Cuidamos tu piel y Corporativo.
+- **Nombre del módulo:** la tarjeta del inicio dice «Terapia láser y fisiatría»; el pie de las 14 páginas sigue con «Fisiatría avanzada y terapia láser». Jenny no decidió si se cambia.
+- **Láser:** foto del equipo en la sede de San Bernardino para `laser.html`; cuando funcione, quitar «Próximamente» en `laser.html`, Unidad, Fisiatría, Prevención y la tarjeta del inicio.
+- **Fisiatría:** las dos preguntas frecuentes de la página son del láser; ver si CTH tiene preguntas de la consulta.
+
 ## Unidad (14 dic)
 
 - **Videos «Cómo llegar»:** CTH envía los originales de San Bernardino y Altamira (ver «Video guía a cada sede»).
 - **Láser:** cuando CTH avise que está armado, quitar «Próximamente» de la sección del láser de Unidad y revisar los textos con la Dra. Milagros (¿Para qué sirve?: várices y cuidado de la piel todavía no tienen texto validado).
-- **Avisar a la Dra. Milagros** de los dos cambios en sus textos: «ecografía Doppler» en la pregunta frecuente y el láser en «Próximamente» en Unidad.
+- **Avisar a la Dra. Milagros** de los dos cambios en sus textos: «ecografía Doppler» en la pregunta frecuente y el láser en «Próximamente» en Unidad. **15 dic:** va en la tabla de preguntas (pregunta 5).
 - **Enfermera Carmen:** Jenny pide a CTH su pieza (foto), su nombre completo y, si se publican, sus días y horario. Va en «Cuidado de heridas», con «Enfermería» y sin especialidad médica. No es la Carmen que atiende los correos de Shopify, salvo que CTH diga lo contrario.
 
 ## Para el comité (enviado el 19 nov)
 
 Se envió el 19 nov con la planilla en Excel. Los puntos 1 a 9 están en la planilla (entre paréntesis, la fila) y se cierran cuando llegue la respuesta. El punto 10 no está en la planilla y sigue abierto.
 
-1. **Especialistas** (filas 34 a 36): universidad, número de colegiado, días y horario de consulta y sede de cada uno de los nueve; fotos; autorización para publicar sus nombres. **8 dic:** llegaron las piezas de cuatro (Dra. Milagros Jaimes, Dr. Pedro Hinojosa, Dra. Risnel Cedeño y Lic. Zerimar Fernández): fotos y días y horarios cargados; la sede no se publica (se acuerda al agendar). El equipo está haciendo las piezas que faltan: Jenny confirma con la Dra. Milagros cuáles son y quiénes siguen en el equipo (Jenny habla de seis especialistas; la web tiene nueve). Las piezas traen servicios con otra redacción; se mantienen los textos del 11 nov salvo que Jenny diga lo contrario. **9 dic:** por ahora se publican solo esos cuatro; con los demás no hay acuerdo todavía. Al confirmarse alguno: ficha, foto, horario y autorización; su bloque se recupera del commit `963d1d0`. Faltan las credenciales de los cuatro. El texto del láser en Unidad se queda como está, con infectología (Jenny, 9 dic), a la espera de que CTH confirme a los demás médicos.
+1. **Especialistas** (filas 34 a 36): universidad, número de colegiado, días y horario de consulta y sede de cada uno de los nueve; fotos; autorización para publicar sus nombres. **8 dic:** llegaron las piezas de cuatro (Dra. Milagros Jaimes, Dr. Pedro Hinojosa, Dra. Risnel Cedeño y Lic. Zerimar Fernández): fotos y días y horarios cargados; la sede no se publica (se acuerda al agendar). El equipo está haciendo las piezas que faltan: Jenny confirma con la Dra. Milagros cuáles son y quiénes siguen en el equipo (Jenny habla de seis especialistas; la web tiene nueve). Las piezas traen servicios con otra redacción; se mantienen los textos del 11 nov salvo que Jenny diga lo contrario. **9 dic:** por ahora se publican solo esos cuatro; con los demás no hay acuerdo todavía. Al confirmarse alguno: ficha, foto, horario y autorización; su bloque se recupera del commit `963d1d0`. Faltan las credenciales de los cuatro. El texto del láser en Unidad se queda como está, con infectología (Jenny, 9 dic), a la espera de que CTH confirme a los demás médicos. **15 dic (Jenny):** las credenciales (universidad y número de colegiado) no se piden ni se publican.
 2. **Dermatóloga** (fila 24): CTH sigue conversando con ella. Nombre y datos cuando se confirme.
 3. **Estética facial del Dr. Lozada** (fila 27) (toxina botulínica, ácido hialurónico y PRP): ¿se ofrece hoy o empieza con el área de piel? Hoy aparece como activa en Unidad y como «Lo que tendremos» en Cuidamos tu piel. **9 dic:** su nombre y sus tratamientos ya no salen en ninguna página, hasta que haya acuerdo.
 4. **Láser** (filas 22 y 25): cómo y desde cuándo se usa en la prevención (antes y después de una cirugía); tratamientos y beneficios en cosmetología y antienvejecimiento.
@@ -92,7 +120,7 @@ Se envió el 19 nov con la planilla en Excel. Los puntos 1 a 9 están en la plan
 6. **Ecografía y Doppler** (filas 22 y 23): cómo se usa en la prevención; fecha de la próxima jornada.
 7. **Equipos de luminiscencia** (fila 33): la pregunta frecuente «¿Tienen equipos especiales?» los nombraba; no están en la lista de la Dra. Milagros. ¿Siguen?
 8. **Catálogo de productos** (fila 11): **respondido el 4 dic** con las listas de precios de CTH (Covalon y Platsul). Cargado en `assets/productos.js`.
-9. **Correo de destino** (fila 15; la fila habla también del formulario de productos, que ya no existe: la respuesta solo aplica a Corporativo) del formulario de Corporativo y quién lo atiende. (Productos ya no tiene formulario: va por WhatsApp desde la ficha.)
+9. ~~**Correo de destino** (fila 15; la fila habla también del formulario de productos, que ya no existe: la respuesta solo aplica a Corporativo) del formulario de Corporativo y quién lo atiende. (Productos ya no tiene formulario: va por WhatsApp desde la ficha.)~~ **Cerrado el 15 dic:** info@cuidamostuherida.com, lo atiende CTH.
 10. **«¿Aceptan seguros médicos?»** (no está en la planilla; sigue abierto): la respuesta dice que no hay convenio directo, y Corporativo ofrece convenios con aseguradoras. Confirmar el texto vigente.
 
 ## Mensaje de nueve puntos (30 oct)
@@ -104,7 +132,7 @@ Se envió el 19 nov con la planilla en Excel. Los puntos 1 a 9 están en la plan
 | 3 | Venta de productos | Cerrado el 11 nov (sin precios). **Cambió el 4 dic:** la web muestra precios y arma un pedido que se envía por WhatsApp; una persona de CTH lo atiende |
 | 4 | Catálogo del 26 ago (Covalon y Platsul) | **Cerrado (4 dic):** CTH envió las listas de precios de Covalon y Platsul |
 | 5 | Acceso a Shopify y a Google Search Console | **Shopify: resuelto (24 nov).** Jenny es la propietaria de la cuenta y de la tienda, tras la salida de la administradora anterior; la cuenta quedó revisada y asegurada. Decisión: no se migra a otra tienda ni a otra cuenta, para conservar el historial, los pagos y el SEO. El detalle de seguridad no va en este repositorio (es público). **Search Console: verificado el 7 dic** en la cuenta de Jenny (ver «SEO, datos para Google y preguntas frecuentes»). Antes, el 24 nov: Cristina todavía no compartió Search Console, Merchant Center ni Google Ads con la cuenta de CTH. Se creó la propiedad de dominio `cuidamostuherida.com` con la cuenta de CTH, pendiente de verificar: falta agregar en GoDaddy (cuenta de Greg) el registro TXT que muestra Search Console, como registro nuevo y sin tocar los existentes. Se pidió a Greg acceso delegado. Al verificarla se ve el historial completo del sitio |
-| 6 | Correo de destino de los formularios y quién los atiende | Esperando: planilla, fila 15 (hoy solo aplica a Corporativo) |
+| 6 | Correo de destino de los formularios y quién los atiende | **Cerrado el 15 dic:** info@cuidamostuherida.com, lo atiende CTH |
 | 7 | Fecha esperada de publicación | Esperando. Jenny (11 nov): todavía no se publica |
 | 8 | «Farmacia» en el menú: ¿servicio aparte o catálogo? | Esperando: planilla, fila 16 |
 | 9 | Materiales: videos y fotos originales, vigencia de las cifras, logos autorizados, casos y testimonios con autorización | Esperando: planilla, filas 1 a 10 y 32. CTH quedó en enviar más fotos y un video |
@@ -159,7 +187,7 @@ Se envió el 19 nov con la planilla en Excel. Los puntos 1 a 9 están en la plan
 ## Dra. Milagros Jaimes
 
 - ~~Validar las 12 preguntas frecuentes y el artículo «¿Qué es un apósito?».~~ **Respondido el 10 dic** y aplicado (preguntas en la web; artículo en su Doc).
-- **Mensaje del 10 dic con tres puntos** (Jenny lo envía):
+- **Mensaje del 10 dic con tres puntos** (Jenny lo envía): **15 dic:** pasan a la tabla de preguntas (preguntas 2 a 4), redactadas con su contexto.
   1. **Cantidad de líquido:** ella corrigió en el artículo espuma «moderado a abundante» e hidrocoloide «poco líquido»; el fabricante indica algunas espumas (Foam con borde, versiones Lite) e hidrocoloides para leve a moderado. ¿Catálogo según el fabricante o según su corrección?
   2. **Hidrocoloide en pie diabético:** el fabricante lo incluye; una revisión médica pide precaución. ¿Se deja o se quita? (sin respuesta en su revisión).
   3. **Apósito para el sacro:** confirmar la posición de la imagen con IA (`assets/productos/covawound-silicone-con-borde-sacro-ilustrativa-ambiente.jpg`) y el texto de uso.
@@ -174,7 +202,7 @@ Se envió el 19 nov con la planilla en Excel. Los puntos 1 a 9 están en la plan
 
 - Autorización de las personas que aparecen en el video y en las fotos (paciente y equipo).
 - Fotos de hospitales, clínicas, empresas o reuniones con aseguradoras para Corporativo.
-- **Casos reales (7 dic):** la Dra. Milagros los está editando, más cortos y sin datos clínicos innecesarios. El caso de la portada será el de una paciente del terremoto de La Guaira. **9 dic:** los 11 casos del sitio actual se editan, no se retiran, y la Dra. Milagros enviará otros nuevos.
+- **Casos reales (7 dic):** la Dra. Milagros los está editando, más cortos y sin datos clínicos innecesarios. El caso de la portada será el de una paciente del terremoto de La Guaira. **9 dic:** los 11 casos del sitio actual se editan, no se retiran, y la Dra. Milagros enviará otros nuevos. **15 dic:** la Dra. Milagros ya le pasó a Jenny dos casos de éxito para «Historias reales»: aplicarlos tal cual cuando Jenny los envíe (portada sin herida y consentimiento).
 - **Video de inicio (Jenny, 19 nov):** reemplaza al video actual de la Unidad. Debe mostrar las dos sedes (San Bernardino y Altamira) y la unidad móvil. En los textos de la web se sigue diciendo «atención domiciliaria» (decisión del 30 oct). Necesita la autorización de las personas que aparecen.
 - **Videos de casos clínicos reales (Jenny, 19 nov):** pueden ser varios, para «Historias reales». Cada caso necesita título y resumen validados por la Dra. Milagros Jaimes, el consentimiento escrito del paciente y aviso antes de mostrar imágenes sensibles. Con varios videos, la sección cambia de diseño (hoy tiene un caso y un testimonio).
 - ~~**Aprende con videos de Instagram (Jenny, 19 nov):** la sección «Aprende sobre el cuidado de heridas» usará videos ya publicados en Instagram. Falta la lista de videos (enlaces) y un título para cada uno; decidir si reemplazan o se suman a los artículos del blog actual (cuyas rutas se conservan por SEO) y si los videos se incrustan desde Instagram o se suben a la web.~~ **Reemplazado el 8 dic:** los videos de «Aprende» son los Shorts de YouTube y se actualizan solos (ver «Shorts de YouTube en Aprende»). Sigue abierto: los artículos del blog quedan debajo y sus rutas se conservan.
