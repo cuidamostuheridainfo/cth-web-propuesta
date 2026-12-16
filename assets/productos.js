@@ -236,7 +236,7 @@ window.CTH_CATALOGO = {
             fotos: ['assets/productos/covawound-alginate-con-plata-aposito.jpg'],
             descripcion: 'Apósito de alginato de calcio con plata para heridas con exudado moderado a abundante.\n' +
               'Su característica principal es que las fibras de alginato de calcio absorben el líquido de la herida y se convierten en un gel suave. Este gel protege el lecho de la herida y ayuda a mantener un ambiente húmedo favorable para la cicatrización.\n' +
-              '# Características y beneficios\n' +
+              '# Beneficios\n' +
               '* Absorción de exudado. Diseñado para heridas que liberan cantidades moderadas o abundantes de líquido.\n' +
               '* Acción antimicrobiana. Los iones de plata incorporados en las fibras ayudan a inhibir el crecimiento de microorganismos.\n' +
               '* Fácil de adaptar. El apósito es suave y se puede recortar al tamaño y la forma de la herida.\n' +
@@ -350,7 +350,7 @@ window.CTH_CATALOGO = {
               '* EDTA. Ayuda a controlar la actividad de ciertas enzimas que pueden interferir con la cicatrización.\n' +
               '* Alginato de sodio. Absorbe el líquido de la herida y forma un gel protector.\n' +
               '* Carboximetilcelulosa (CMC). Ayuda a mantener la humedad adecuada en el lecho de la herida.\n' +
-              '# Indicaciones\n' +
+              '# Usos\n' +
               'Se utiliza en heridas de espesor parcial o total, como úlceras por presión, úlceras vasculares y úlceras del pie diabético. También se emplea en zonas donantes e injertos de piel, abrasiones, heridas traumáticas que cicatrizan abiertas, heridas quirúrgicas que se han abierto y quemaduras de primer y segundo grado.\n' +
               '# Aplicación\n' +
               'El apósito puede recortarse al tamaño de la herida y colocarse sobre el lecho previamente limpio. Se retira con facilidad, sin adherirse a la herida.\n' +
@@ -372,9 +372,13 @@ window.CTH_CATALOGO = {
             // Texto de Jenny (8 dic), con las reglas de lenguaje del sitio. Cada línea (\n) es un párrafo;
             // «Usos.», «Beneficios.» y «Fácil de usar.» se ven en negrita.
             descripcion: 'ColActive® PLUS Ag es un apósito de colágeno con plata que ayuda a la cicatrización de heridas complejas o de difícil evolución.\n' +
-              'Usos. Úlceras vasculares, úlceras por presión, úlceras del pie diabético y heridas quirúrgicas o traumáticas.\n' +
-              'Beneficios. Absorbe el exceso de líquido, mantiene un ambiente húmedo favorable para la cicatrización y aporta acción antimicrobiana.\n' +
-              'Fácil de usar. Se puede recortar al tamaño de la herida y se retira con facilidad.',
+              '# Beneficios\n' +
+              '* Absorbe el exceso de líquido.\n' +
+              '* Mantiene un ambiente húmedo favorable para la cicatrización.\n' +
+              '* Aporta acción antimicrobiana.\n' +
+              '* Fácil de usar. Se puede recortar al tamaño de la herida y se retira con facilidad.\n' +
+              '# Usos\n' +
+              'Úlceras vasculares, úlceras por presión, úlceras del pie diabético y heridas quirúrgicas o traumáticas.',
             productos: [
               { codigo: '5551220', nombre: '5 cm × 5 cm', precio: 16.52, existencia: 'disponible' },
               { codigo: '5551440', nombre: '10 cm × 10 cm', precio: 33.05, existencia: 'disponible' }
