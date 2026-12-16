@@ -45,8 +45,8 @@ window.CTH_CATALOGO = {
             titulo: 'CovaWound™ Silicone sin borde',
             subtitulo: 'Apósito autoadhesivo de suave espuma de silicona',
             // Fotos de la ficha de Medical Shields (10 dic): la caja de 10 × 10 cm (REF 1001010) con el apósito, y la cara de silicona.
-            foto: 'assets/productos/covawound-silicone-sin-borde-10x10.jpg',
-            fotos: ['assets/productos/covawound-silicone-sin-borde-pierna-ilustrativa-ambiente.jpg', 'assets/productos/covawound-silicone-sin-borde-detalle-ambiente.jpg'],
+            foto: 'assets/productos/covawound-silicone-sin-borde-pierna-ilustrativa-ambiente.jpg', // 16 dic: la foto hecha con IA va primero, también en la tarjeta del catálogo (pedido de Jenny)
+            fotos: ['assets/productos/covawound-silicone-sin-borde-10x10.jpg', 'assets/productos/covawound-silicone-sin-borde-detalle-ambiente.jpg'],
             descripcion: 'Apósito de espuma de silicona, sin borde, para heridas con exudado moderado a abundante.\n' +
               '# Beneficios\n' +
               '* Absorbe el exudado. La espuma retiene el líquido de la herida y ayuda a evitar que la piel de alrededor se macere.\n' +
@@ -101,8 +101,8 @@ window.CTH_CATALOGO = {
             titulo: 'CovaWound™ Silicone con borde Lite',
             subtitulo: 'Apósito autoadhesivo de suave espuma de silicona',
             // Foto de su ficha de Medical Shields (10 dic). No va la de la caja: es la de la versión normal (REF 1011010). Falta la de la oval.
-            foto: 'assets/productos/covawound-silicone-con-borde-lite-aposito.jpg',
-            fotos: ['assets/productos/covawound-silicone-con-borde-lite-espalda-ilustrativa-ambiente.jpg'], // Hecha con IA (16 dic; trabajo/2026-12-16-producto-covawound-silicone-con-borde-lite/)
+            foto: 'assets/productos/covawound-silicone-con-borde-lite-espalda-ilustrativa-ambiente.jpg', // 16 dic: la foto hecha con IA va primero, también en la tarjeta del catálogo (pedido de Jenny)
+            fotos: ['assets/productos/covawound-silicone-con-borde-lite-aposito.jpg'], // Hecha con IA (16 dic; trabajo/2026-12-16-producto-covawound-silicone-con-borde-lite/)
             descripcion: 'Apósito de espuma con borde adhesivo de silicona, en versión Lite, para heridas con exudado leve a moderado.\n' +
               '# Beneficios\n' +
               '* Absorbe el exudado. La espuma retiene el líquido de la herida y ayuda a evitar que la piel de alrededor se macere.\n' +
@@ -277,8 +277,8 @@ window.CTH_CATALOGO = {
             id: 'hydrocolloid-sin-borde',
             nombre: 'Hydrocolloid sin borde',
             // Fotos de la ficha de Shopify de CTH (16 dic).
-            foto: 'assets/productos/covawound-hydrocolloid-sin-borde-caja.jpg',
-            fotos: ['assets/productos/covawound-hydrocolloid-sin-borde-quemadura-ilustrativa-ambiente.jpg', 'assets/productos/covawound-hydrocolloid-sin-borde-aposito.jpg', 'assets/productos/covawound-hydrocolloid-sin-borde-detalle-ambiente.jpg'],
+            foto: 'assets/productos/covawound-hydrocolloid-sin-borde-quemadura-ilustrativa-ambiente.jpg', // 16 dic: la foto hecha con IA va primero, también en la tarjeta del catálogo (pedido de Jenny)
+            fotos: ['assets/productos/covawound-hydrocolloid-sin-borde-caja.jpg', 'assets/productos/covawound-hydrocolloid-sin-borde-aposito.jpg', 'assets/productos/covawound-hydrocolloid-sin-borde-detalle-ambiente.jpg'],
             descripcion: 'Apósito de hidrocoloide con una película de poliuretano transpirable. Absorbe el exudado y forma un gel cohesivo que mantiene un ambiente húmedo en la herida; se retira en una sola pieza. Para heridas con exudado leve a moderado, como úlceras por presión, de pierna, de pie y diabéticas, quemaduras superficiales de espesor parcial, zonas donantes, heridas posoperatorias y abrasiones de la piel. También para heridas pequeñas al final de la cicatrización.\n' +
               '! En úlceras del pie diabético, úsalo solo con la indicación de un especialista.',
             productos: [
@@ -308,8 +308,8 @@ window.CTH_CATALOGO = {
           {
             id: 'hydrocolloid-delgado',
             nombre: 'Hydrocolloid delgado / transparente',
-            foto: 'assets/productos/covawound-hydrocolloid-delgado.png',
-            fotos: ['assets/productos/covawound-hydrocolloid-delgado-tobillo-ilustrativa-ambiente.jpg'], // Hecha con IA, con la foto de la lista como referencia (16 dic; trabajo/2026-12-16-producto-covawound-hydrocolloid-delgado/)
+            foto: 'assets/productos/covawound-hydrocolloid-delgado-tobillo-ilustrativa-ambiente.jpg', // 16 dic: la foto hecha con IA va primero, también en la tarjeta del catálogo (pedido de Jenny)
+            fotos: ['assets/productos/covawound-hydrocolloid-delgado.png'], // Hecha con IA, con la foto de la lista como referencia (16 dic; trabajo/2026-12-16-producto-covawound-hydrocolloid-delgado/)
             descripcion: 'Versión delgada del apósito de hidrocoloide, con una película de poliuretano transpirable. Absorbe el exudado y forma un gel cohesivo que mantiene un ambiente húmedo en la herida; se retira en una sola pieza. Para heridas con exudado leve a moderado, como úlceras por presión, de pierna, de pie y diabéticas, quemaduras superficiales de espesor parcial, zonas donantes, heridas posoperatorias y abrasiones de la piel. También para heridas pequeñas al final de la cicatrización.\n' +
               '! En úlceras del pie diabético, úsalo solo con la indicación de un especialista.',
             productos: [
