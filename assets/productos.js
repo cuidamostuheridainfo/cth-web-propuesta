@@ -434,9 +434,9 @@ window.CTH_CATALOGO = {
             // confirmarlo con las instrucciones de uso del fabricante.
             titulo: 'SurgiClear®',
             subtitulo: 'Apósito posoperatorio transparente con doble antimicrobiano',
-            // Fotos de su ficha de Shopify (10 dic). La caja es la de 4 × 7 cm. No va la foto en uso, porque muestra una herida suturada.
+            // Fotos de su ficha de Shopify (10 dic). La caja es la de 4 × 7 cm. La foto en uso (incisión cerrada con puntos) entra el 16 dic, con el visto bueno de Jenny.
             foto: 'assets/productos/surgiclear-4x7-caja.jpg',
-            fotos: ['assets/productos/surgiclear-tira.jpg'],
+            fotos: ['assets/productos/surgiclear-en-uso-ambiente.jpg', 'assets/productos/surgiclear-tira.jpg'],
             descripcion: 'Apósito transparente y transpirable de silicona que cubre y protege la herida que dejan drenajes, tubos de tórax, clavos, fijadores y alambres ortopédicos.\n' +
               '# Beneficios\n' +
               '* Doble antimicrobiano. Clorhexidina y plata en toda la superficie.\n' +
