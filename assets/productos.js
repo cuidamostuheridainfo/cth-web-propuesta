@@ -36,7 +36,7 @@ window.CTH_CATALOGO = {
       {
         id: 'covawound',
         nombre: 'CovaWound™',
-        foto: 'assets/productos/covawound-silicone-sin-borde.png',
+        foto: 'assets/productos/covawound-silicone-con-borde-ambiente.jpg', // 16 dic: foto de uso en la tarjeta de la familia (pedido de Jenny)
         subfamilias: [
           {
             id: 'silicone-sin-borde',
@@ -395,7 +395,7 @@ window.CTH_CATALOGO = {
       {
         id: 'iv-clear',
         nombre: 'IV Clear™',
-        foto: 'assets/productos/iv-clear.png',
+        foto: 'assets/productos/iv-clear-con-muesca-en-uso-ambiente.jpg', // 16 dic: foto de uso en la tarjeta de la familia (pedido de Jenny)
         subfamilias: [
           {
             id: 'iv-clear',
@@ -427,7 +427,7 @@ window.CTH_CATALOGO = {
       {
         id: 'surgiclear',
         nombre: 'SurgiClear™',
-        foto: 'assets/productos/surgiclear.png',
+        foto: 'assets/productos/surgiclear-en-uso-ambiente.jpg', // 16 dic: foto de uso en la tarjeta de la familia (pedido de Jenny)
         subfamilias: [
           {
             id: 'surgiclear',
