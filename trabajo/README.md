@@ -7,6 +7,7 @@ Material de trabajo para las fotos de los productos que vende CTH (por ahora, Co
 | Ruta | Qué es |
 |---|---|
 | `marcas/covalon.json` | Perfil de marca de Covalon: colores, tono, palabras prohibidas, estilo visual, lo que se evita y las decisiones de Jenny. Se lee y se aplica en cada foto de Covalon. |
+| `2026-12-16-producto-covawound-silicone-con-borde-lite/` | CovaWound Silicone con borde Lite: colocándose en la espalda de una mujer boca abajo (sin rostro, sin herida); referencia, prompt y resultado. |
 | `2026-12-16-producto-covawound-silicone-sin-borde/` | CovaWound Silicone sin borde: en uso sobre la espinilla, pierna completa (sin herida); referencias, prompt y resultado. |
 | `2026-12-16-producto-covawound-hydrocolloid-sin-borde/` | CovaWound Hydrocolloid sin borde: colocándose sobre una quemadura leve del antebrazo (primera foto con herida a la vista, decisión de Jenny); la del codo, descartada; referencias de Shopify, prompts y resultados. |
 | `2026-12-16-producto-covawound-hydrocolloid-delgado/` | CovaWound Hydrocolloid delgado / transparente: en uso sobre el tobillo (sin herida); referencia de la lista de CTH, prompt y resultado. |
@@ -49,3 +50,5 @@ Cada pieza nueva va en su propia carpeta `AAAA-MM-DD-producto-<nombre>/` con la 
   - GPT 2.6, 1:1, 135 créditos, aprobada por Jenny. Referencias: el apósito y su detalle, de Shopify. Sin las flechas del papel protector. v1 (codo) descartada: parecía una amputación. v2, pedido de Jenny: quemadura leve por agua caliente en el antebrazo, con el apósito mitad colocado y mitad levantado. Total: 270 créditos.
 - **16 dic 2026 · CovaWound Silicone sin borde** (`2026-12-16-producto-covawound-silicone-sin-borde/`)
   - GPT 2.6, 1:1, 135 créditos, aprobada por Jenny. Pierna completa, de la rodilla al pie. v1: la rodilla salió torcida (Jenny); v2, edición: pierna estirada, rótula y pie hacia arriba. Total: 270 créditos. Lección: pedir la postura completa (boca arriba, pierna estirada) y revisar la anatomía, no solo manos y dedos.
+- **16 dic 2026 · CovaWound Silicone con borde Lite** (`2026-12-16-producto-covawound-silicone-con-borde-lite/`)
+  - GPT 2.6, 1:1, 135 créditos, aprobada por Jenny. Escena pedida por Jenny: espalda de una mujer boca abajo, vista desde arriba y de lado, el médico colocando el apósito. Correcta a la primera.

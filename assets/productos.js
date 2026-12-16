@@ -102,6 +102,7 @@ window.CTH_CATALOGO = {
             subtitulo: 'Apósito autoadhesivo de suave espuma de silicona',
             // Foto de su ficha de Medical Shields (10 dic). No va la de la caja: es la de la versión normal (REF 1011010). Falta la de la oval.
             foto: 'assets/productos/covawound-silicone-con-borde-lite-aposito.jpg',
+            fotos: ['assets/productos/covawound-silicone-con-borde-lite-espalda-ilustrativa-ambiente.jpg'], // Hecha con IA (16 dic; trabajo/2026-12-16-producto-covawound-silicone-con-borde-lite/)
             descripcion: 'Apósito de espuma con borde adhesivo de silicona, en versión Lite, para heridas con exudado leve a moderado.\n' +
               '# Beneficios\n' +
               '* Absorbe el exudado. La espuma retiene el líquido de la herida y ayuda a evitar que la piel de alrededor se macere.\n' +
