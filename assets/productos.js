@@ -276,10 +276,20 @@ window.CTH_CATALOGO = {
           {
             id: 'hydrocolloid-sin-borde',
             nombre: 'Hydrocolloid sin borde',
+            // Nombre como en Shopify y texto del fabricante por secciones (17 dic). Exudado según Covalon (leve a moderado): la Dra. Milagros pidió usar lo del fabricante (17 dic).
+            titulo: 'CovaWound™ Hydrocolloid sin borde',
+            subtitulo: 'Apósito hidrocoloide para heridas',
             // Fotos de la ficha de Shopify de CTH (16 dic).
             foto: 'assets/productos/covawound-hydrocolloid-sin-borde-quemadura-ilustrativa-ambiente.jpg', // 16 dic: la foto hecha con IA va primero, también en la tarjeta del catálogo (pedido de Jenny)
             fotos: ['assets/productos/covawound-hydrocolloid-sin-borde-caja.jpg', 'assets/productos/covawound-hydrocolloid-sin-borde-aposito.jpg', 'assets/productos/covawound-hydrocolloid-sin-borde-detalle-ambiente.jpg'],
-            descripcion: 'Apósito de hidrocoloide con una película de poliuretano transpirable. Absorbe el exudado y forma un gel cohesivo que mantiene un ambiente húmedo en la herida; se retira en una sola pieza. Para heridas con exudado leve a moderado, como úlceras por presión, de pierna, de pie y diabéticas, quemaduras superficiales de espesor parcial, zonas donantes, heridas posoperatorias y abrasiones de la piel. También para heridas pequeñas al final de la cicatrización.\n' +
+            descripcion: 'Apósito de hidrocoloide autoadhesivo, sin borde, para heridas con exudado leve a moderado.\n' +
+              '# Beneficios\n' +
+              '* Absorbe el exudado. Forma un gel cohesivo que mantiene un ambiente húmedo en la herida y se retira en una sola pieza.\n' +
+              '* Ayuda a aliviar el dolor. Protege la herida y evita molestias al retirar el apósito. No es un analgésico.\n' +
+              '* Se adapta como una segunda piel. Es delgado, suave y flexible, también en la piel frágil.\n' +
+              '* Protege la herida. La película de poliuretano deja pasar el vapor y protege de la contaminación externa.\n' +
+              '# Usos\n' +
+              'Úlceras por presión, de pierna, de pie y diabéticas, quemaduras superficiales de espesor parcial, zonas donantes de piel, heridas posoperatorias y abrasiones de la piel. También para heridas pequeñas al final de la cicatrización.\n' +
               '! En úlceras del pie diabético, úsalo solo con la indicación de un especialista.',
             productos: [
               { codigo: '5000505', nombre: '5 cm × 5 cm', precio: 3.24, existencia: 'agotado' },
@@ -293,10 +303,21 @@ window.CTH_CATALOGO = {
           {
             id: 'hydrocolloid-con-borde',
             nombre: 'Hydrocolloid con borde',
+            // Nombre como en Shopify y texto del fabricante por secciones (17 dic). Exudado según Covalon (leve a moderado): la Dra. Milagros pidió usar lo del fabricante (17 dic).
+            titulo: 'CovaWound™ Hydrocolloid con borde',
+            subtitulo: 'Apósito hidrocoloide para heridas',
             // Fotos de la ficha de Shopify de CTH (16 dic).
             foto: 'assets/productos/covawound-hydrocolloid-con-borde-en-uso-ambiente.jpg', // 16 dic: la foto de uso va primero, también en la tarjeta del catálogo (pedido de Jenny)
             fotos: ['assets/productos/covawound-hydrocolloid-con-borde-caja.jpg', 'assets/productos/covawound-hydrocolloid-con-borde-en-uso-2-ambiente.jpg', 'assets/productos/covawound-hydrocolloid-con-borde-aposito.jpg', 'assets/productos/covawound-hydrocolloid-con-borde-detalle-ambiente.jpg'],
-            descripcion: 'Apósito de hidrocoloide con una película de poliuretano transpirable. Absorbe el exudado y forma un gel cohesivo que mantiene un ambiente húmedo en la herida; se retira en una sola pieza. Para heridas con exudado leve a moderado, como úlceras por presión, de pierna, de pie y diabéticas, quemaduras superficiales de espesor parcial, zonas donantes, heridas posoperatorias y abrasiones de la piel. También para heridas pequeñas al final de la cicatrización.\n' +
+            descripcion: 'Apósito de hidrocoloide con borde adhesivo, para heridas con exudado leve a moderado.\n' +
+              '# Beneficios\n' +
+              '* Absorbe el exudado. Forma un gel cohesivo que mantiene un ambiente húmedo en la herida y se retira en una sola pieza.\n' +
+              '* Ayuda a aliviar el dolor. Protege la herida y evita molestias al retirar el apósito. No es un analgésico.\n' +
+              '* Se fija solo. El borde adhesivo mantiene el apósito en su lugar.\n' +
+              '* Se adapta como una segunda piel. Es delgado, suave y flexible, también en la piel frágil.\n' +
+              '* Protege la herida. La película de poliuretano deja pasar el vapor y protege de la contaminación externa.\n' +
+              '# Usos\n' +
+              'Úlceras por presión, de pierna, de pie y diabéticas, quemaduras superficiales de espesor parcial, zonas donantes de piel, heridas posoperatorias y abrasiones de la piel. También para heridas pequeñas al final de la cicatrización.\n' +
               '! En úlceras del pie diabético, úsalo solo con la indicación de un especialista.',
             productos: [
               { codigo: '5010505', nombre: '5 cm × 5 cm', precio: 6.05, existencia: 'disponible' },
@@ -308,9 +329,19 @@ window.CTH_CATALOGO = {
           {
             id: 'hydrocolloid-delgado',
             nombre: 'Hydrocolloid delgado / transparente',
+            // Nombre como en Shopify y texto del fabricante por secciones (17 dic). Exudado según Covalon (leve a moderado): la Dra. Milagros pidió usar lo del fabricante (17 dic).
+            titulo: 'CovaWound™ Hydrocolloid delgado',
+            subtitulo: 'Apósito hidrocoloide delgado y transparente',
             foto: 'assets/productos/covawound-hydrocolloid-delgado-tobillo-ilustrativa-ambiente.jpg', // 16 dic: la foto hecha con IA va primero, también en la tarjeta del catálogo (pedido de Jenny)
             fotos: ['assets/productos/covawound-hydrocolloid-delgado.png'], // Hecha con IA, con la foto de la lista como referencia (16 dic; trabajo/2026-12-16-producto-covawound-hydrocolloid-delgado/)
-            descripcion: 'Versión delgada del apósito de hidrocoloide, con una película de poliuretano transpirable. Absorbe el exudado y forma un gel cohesivo que mantiene un ambiente húmedo en la herida; se retira en una sola pieza. Para heridas con exudado leve a moderado, como úlceras por presión, de pierna, de pie y diabéticas, quemaduras superficiales de espesor parcial, zonas donantes, heridas posoperatorias y abrasiones de la piel. También para heridas pequeñas al final de la cicatrización.\n' +
+            descripcion: 'Versión delgada y transparente del apósito de hidrocoloide, para heridas con exudado leve a moderado.\n' +
+              '# Beneficios\n' +
+              '* Absorbe el exudado. Forma un gel cohesivo que mantiene un ambiente húmedo en la herida y se retira en una sola pieza.\n' +
+              '* Ayuda a aliviar el dolor. Protege la herida y evita molestias al retirar el apósito. No es un analgésico.\n' +
+              '* Se adapta como una segunda piel. Es suave y flexible, también en la piel frágil.\n' +
+              '* Protege la herida. La película de poliuretano deja pasar el vapor y protege de la contaminación externa.\n' +
+              '# Usos\n' +
+              'Úlceras por presión, de pierna, de pie y diabéticas, quemaduras superficiales de espesor parcial, zonas donantes de piel, heridas posoperatorias y abrasiones de la piel. También para heridas pequeñas al final de la cicatrización.\n' +
               '! En úlceras del pie diabético, úsalo solo con la indicación de un especialista.',
             productos: [
               { codigo: '5200505', nombre: '5 cm × 5 cm', precio: 4.84, existencia: 'disponible' },

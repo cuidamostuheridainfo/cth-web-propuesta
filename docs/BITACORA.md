@@ -177,3 +177,10 @@
 - Catálogo: fotos y textos de la tienda Shopify de CTH leídos en el Chrome de Jenny (`/products.json`), y fotos de medicalshields.com (API de la tienda); fotos bajadas del CDN de Shopify. Folleto de Covalon de ColActive® PLUS Ag por búsqueda web. Commits `4840775`, `73575f7`, `8143a03`, `4d28cb7`, `31299ec`, `dae88f1` y `a7163a0`.
 - Fotos con IA en Magnific (GPT 2.6, 1:1, 2k; 135 créditos cada una, aprobadas por Jenny): Hydrocolloid delgado (v1 demasiado transparente, v2 más denso), Hydrocolloid sin borde (codo descartado, parecía una amputación; v2 sobre una quemadura leve), Silicone sin borde (v1 con la rodilla torcida, v2 corregida) y Silicone con borde Lite (espalda). 945 créditos en total. Todo en `trabajo/` con sus prompts. Commits `ee15851`, `e6388c2`, `31ac37e` y `512e10d`.
 - El cierre va en un commit aparte.
+
+## 17 dic 2026
+
+- Ritual de inicio: repositorio limpio en `7dc9866`; nada nuevo del grupo en `cumbre-web` ni en el Registro de cambios.
+- Respuestas de la Dra. Milagros en la tabla de preguntas, aplicadas con la aprobación de Jenny: ecografía Doppler como herramienta de detección (Prevención), láser sin várices (`laser.html`, Unidad, inicio), los tres Hydrocolloid en el formato nuevo (catálogo con las 19 fichas) y el artículo «¿Qué es un apósito?» con la cantidad de líquido del fabricante.
+- Documentación corregida: la tarjeta del inicio en `ESTADO.md` y las quince páginas en `CLAUDE.md`.
+- Pruebas a 1280 y 390 px: sin errores ni desborde.

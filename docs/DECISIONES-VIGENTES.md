@@ -322,3 +322,13 @@ Reemplaza, solo para los productos, «la web no vende ni muestra precios» (11 n
 - **Formato de las fichas del catálogo:** las mismas secciones, Beneficios y Usos (y Aplicación si el texto la trae). ColActive® PLUS Ag: texto de Jenny con el folleto de Covalon y su contraindicación. Platsul: nombre y subtítulo de Shopify; Platsul® Ag no lleva «Medicamento». Se dice «úlceras vasculares» y «úlceras por presión»; los avisos de dolor siguen la forma validada por la Dra. Milagros («se retira sin molestias… No es un analgésico»).
 - **Fotos del catálogo:** se usan las de la tienda Shopify de CTH y de medicalshields.com. La de uso de SurgiClear® (incisión cerrada con puntos) se usa. **La foto de uso va primero**, en la ficha y en la tarjeta del catálogo, también en las familias de Covalon. Platsul® Ag no lleva foto con IA.
 - **Fotos con IA de productos:** primera con herida a la vista, a pedido de Jenny: Hydrocolloid sin borde colocándose sobre una quemadura leve. Va como cualquier miniatura, sin difuminar. Las escenas muestran el miembro completo y en postura natural (el codo aislado pareció una amputación; una rodilla salió torcida).
+
+## Respuestas de la Dra. Milagros (17 dic 2026)
+
+- **Ecografía Doppler en Prevención:** se presenta como herramienta de detección: «permite identificar riesgos o alteraciones en la circulación de la sangre por las arterias y las venas». Las várices siguen como motivo para hacer el estudio.
+- **El láser no se presenta para el tratamiento de várices:** ese servicio se ofrecerá a mediano o largo plazo, cuando CTH tenga quirófano. Sale de `laser.html` («Un equipo, muchos usos» queda con Fisioterapia y Estética corporal), de «¿Para qué sirve?» en Unidad y de la tarjeta del inicio. Reemplaza, para las várices, lo del 14 y el 15 dic.
+- **Cantidad de líquido: la del fabricante,** en el catálogo y en el artículo «¿Qué es un apósito?», para que digan lo mismo (espuma, leve a abundante según el modelo; hidrocoloide, leve a moderado).
+- **Hydrocolloid (los tres):** nombre como en Shopify («CovaWound™ Hydrocolloid sin borde / con borde», «Apósito hidrocoloide para heridas»; el delgado, «CovaWound™ Hydrocolloid delgado», «Apósito hidrocoloide delgado y transparente»), Beneficios y Usos del fabricante y el aviso del pie diabético.
+- **Imagen del sacro:** confirmada.
+- **Fisiatría y las etapas de Prevención:** sin observaciones; quedan como están.
+- **Videos de Instagram:** el comité respondió «sí» a la selección del 15 dic.

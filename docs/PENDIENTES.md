@@ -1,6 +1,6 @@
 # PENDIENTES — Rediseño web de CTH
 
-Última actualización: 16 dic 2026.
+Última actualización: 17 dic 2026.
 
 ## Productos y pedido (4 dic)
 
@@ -11,6 +11,7 @@
   - **Platsul-A aerosol:** texto corto (solo componentes y acción). Completarlo con la caja o el prospecto que llega a Venezuela (la presentación de CTH es de 50 ml; la información encontrada es de la de 100 ml de Argentina).
   - **ColActive® PLUS con plata:** desde el 8 dic lleva el texto de Jenny, con las reglas de lenguaje. No lleva la contraindicación que sí lleva el de sin plata (quemaduras de tercer grado y alergia al colágeno de pescado). Jenny decide si se agrega.
   - ~~**Silicone y Silicone Lite:** el nivel de exudado sale de los íconos de la página de Covalon.~~ Cerrado el 10 dic: textos aprobados por Jenny, con el nivel de exudado de Covalon.
+  - **17 dic: Hydrocolloid cerrados** (formato nuevo, exudado según Covalon).
   - **16 dic:** los tres Hydrocolloid llevan el aviso «En úlceras del pie diabético, úsalo solo con la indicación de un especialista» (respuesta de la Dra. Milagros del 10 dic). Siguen esperando la cantidad de líquido para pasar al formato nuevo. Platsul (los tres), ColActive® PLUS Ag y los títulos de sección: hechos el 16 dic.
   - **Hydrocolloid con borde y delgado:** Covalon no los describe aparte; llevan el texto general del hidrocoloide. **10 dic:** los tres Hydrocolloid esperan la respuesta de la Dra. Milagros (cantidad de líquido y pie diabético) antes de pasarlos al formato nuevo.
   - **«Medicamento: úsalo según la indicación de tu médico»** en los tres de Platsul: lo agregamos nosotras, no viene de la ficha. Jenny decide si se queda.
@@ -84,10 +85,11 @@ Del artículo de Graticle («Way too early 2027 web design predictions»; agenci
 ## Tabla de preguntas para la Dra. Milagros y el comité (15 dic)
 
 Sheet de Claude «CTH · Preguntas pendientes para la página web (15 dic)»: https://claude.ai/artifact/WdSTqQjshDQPJ4dSpYN2jK (se descarga en Excel desde la hoja). Cada pregunta lleva su contexto. Jenny la envía; cuando vuelva respondida, se aplica y se cierran aquí los puntos.
+- **17 dic: respuestas de la Dra. Milagros, aplicadas.** Textos nuevos: ecografía Doppler como herramienta de detección (Prevención) y el láser sin tratamiento de várices; Fisiatría y las etapas de Prevención, sin comentarios (aprobadas). Cantidad de líquido: la del fabricante (catálogo sin cambios; artículo corregido; Hydrocolloid en formato nuevo). Imagen del sacro: correcta. Videos (pregunta 5): «sí». **Siguen sin respuesta del comité las preguntas 6 a 16** de la versión que envió Jenny (escleroterapia y cicatrices, fichas de los médicos que faltan y de Carmen Ayala, atención a domicilio, direcciones con «anexo de Clínicas Caracas» y «diagonal al Centro Plaza», servicios en conversación, plataforma de telemedicina, Cuidamos tu piel, teléfono, beneficios para empresas, seguros, material). Jenny quitó las credenciales y dejó las direcciones como pregunta.
 - Dra. Milagros (1 a 5): revisión de los textos nuevos (Prevención, `laser.html`, `fisiatria.html`); cantidad de líquido de espumas e hidrocoloides; hidrocoloide en el pie diabético; imagen del sacro; dos cambios en sus textos (ecografía Doppler y láser «Próximamente»).
 - Comité (6 a 19): confirmación de los videos; escleroterapia y cicatrices; especialidades y médicos que CTH publica en Instagram; inicio del láser y quién hace el tratamiento de várices; atención a domicilio (especialidades, fisiatría, zonas); direcciones de las sedes; credenciales; servicios en conversación; plataforma de telemedicina; Cuidamos tu piel; teléfono para llamadas; beneficios para empresas y aseguradoras; seguros médicos; material (Cómo llegar, pieza de Carmen, fotos reales, videos nuevos de Fisiatría y Corporativo).
 - **16 dic:** Jenny quitó de su Excel la pregunta del hidrocoloide en el pie diabético: la Dra. Milagros ya la había respondido el 10 dic (ver «Dra. Milagros Jaimes»). Agregar a la pregunta 5 (cambios en sus textos) la respuesta de la pregunta frecuente del láser, que pasó a «próximamente» el 16 dic.
-- **Por revisar antes de enviarla:**
+- ~~**Por revisar antes de enviarla:**~~ Cerrado el 17 dic con la versión que envió Jenny (abajo, solo como historial).
   - **Credenciales (pregunta 12):** Jenny decidió no pedirlas y dice que la eliminó. En la versión en línea de la hoja seguía al cierre del 15 dic: confirmar si la quitó en su Excel o si se borra en la hoja.
   - **Direcciones (pregunta 11):** propuesta de Claude, sin respuesta de Jenny: borrarla y agregar directamente lo que CTH publicó en el carrusel del 27 nov (San Bernardino: «anexo de Clínicas Caracas»; Altamira: «local 1… diagonal al Centro Plaza») en «Nuestras sedes» de Unidad y en el pie de las 14 páginas.
   - **Cómo llegar:** los dos reels ya están en Instagram (Altamira, 31 ago). Decidir si se suben como Shorts o se piden los originales para el encabezado de Unidad.
@@ -96,7 +98,7 @@ Sheet de Claude «CTH · Preguntas pendientes para la página web (15 dic)»: ht
 
 Selección en `DECISIONES-VIGENTES.md` (15 dic). Siguen:
 - **Mensaje a Social Media:** subir los siete reels como Shorts y agregarlos a la lista «Web» (borrador dado a Jenny el 15 dic). Cuando estén, colocarlos con su portada y su título.
-- **Confirmación del comité:** pregunta 6 de la tabla.
+- ~~**Confirmación del comité:** pregunta 6 de la tabla.~~ **17 dic:** «sí» en la tabla.
 - **Campo de video en `assets/productos.js`** para el video del alginato (los dos CovaWound™ Alginate): por hacer al colocarlo.
 - **En espera:** escleroterapia y cicatrices (pregunta 7 de la tabla); caso de éxito del 14 oct (herida visible y especialidades no publicadas; los dos casos de la Dra. Milagros van primero).
 - **Faltan videos nuevos** para Fisiatría y Corporativo (en la tabla).
@@ -117,7 +119,7 @@ Selección en `DECISIONES-VIGENTES.md` (15 dic). Siguen:
 - **Cuidamos tu piel y Corporativo (16 dic):** no se tocan hasta tener la información del comité.
 - **Unidad:** el panel de Medicina física y rehabilitación (`assets/equipo.js`) dice «Conoce Fisiatría avanzada y terapia láser →» y lleva a la consulta de fisiatría; proponer «Conoce la consulta de fisiatría →».
 - ~~**Nombre del módulo**~~ **Cerrado el 16 dic:** «Terapia láser y fisiatría» también en el pie de las 15 páginas.
-- **Láser:** foto del equipo en la sede de San Bernardino para `laser.html`; cuando funcione, quitar «Próximamente» en `laser.html`, Unidad, Fisiatría, Prevención y la tarjeta del inicio.
+- **Láser:** foto del equipo en la sede de San Bernardino para `laser.html`; cuando funcione, quitar «Próximamente» en `laser.html`, Unidad, Fisiatría, Prevención y la tarjeta del inicio. El tratamiento de várices no se publica hasta que haya quirófano (Dra. Milagros, 17 dic).
 - **Fisiatría:** las dos preguntas frecuentes de la página son del láser; ver si CTH tiene preguntas de la consulta.
 
 ## Unidad (14 dic)
@@ -207,9 +209,9 @@ Se envió el 19 nov con la planilla en Excel. Los puntos 1 a 9 están en la plan
 
 - ~~Validar las 12 preguntas frecuentes y el artículo «¿Qué es un apósito?».~~ **Respondido el 10 dic** y aplicado (preguntas en la web; artículo en su Doc).
 - **Mensaje del 10 dic con tres puntos** (Jenny lo envía): **15 dic:** pasan a la tabla de preguntas (preguntas 2 a 4), redactadas con su contexto.
-  1. **Cantidad de líquido:** ella corrigió en el artículo espuma «moderado a abundante» e hidrocoloide «poco líquido»; el fabricante indica algunas espumas (Foam con borde, versiones Lite) e hidrocoloides para leve a moderado. ¿Catálogo según el fabricante o según su corrección?
+  1. ~~**Cantidad de líquido:**~~ **Respondido el 17 dic:** la del fabricante (aplicado en el artículo y en los Hydrocolloid). ella corrigió en el artículo espuma «moderado a abundante» e hidrocoloide «poco líquido»; el fabricante indica algunas espumas (Foam con borde, versiones Lite) e hidrocoloides para leve a moderado. ¿Catálogo según el fabricante o según su corrección?
   2. ~~**Hidrocoloide en pie diabético**~~ **Respondido el 10 dic** (en el correo del artículo; aplicado el 16 dic): solo con indicación de un especialista.
-  3. **Apósito para el sacro:** confirmar la posición de la imagen con IA (`assets/productos/covawound-silicone-con-borde-sacro-ilustrativa-ambiente.jpg`) y el texto de uso.
+  3. ~~**Apósito para el sacro:**~~ **Respondido el 17 dic:** correcta. confirmar la posición de la imagen con IA (`assets/productos/covawound-silicone-con-borde-sacro-ilustrativa-ambiente.jpg`) y el texto de uso.
 - Validar los textos de prevención, las afirmaciones clínicas de la web y los beneficios de cada landing. Sus textos del 11 nov (láser, fisiatría, ecografía) ya están validados.
 
 ## CTH — Cuidado integral de la piel
