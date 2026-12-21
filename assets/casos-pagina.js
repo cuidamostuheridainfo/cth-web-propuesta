@@ -1,5 +1,5 @@
 /* Casos de éxito (16 dic 2026). Arma, con los datos de assets/casos.js:
-   - en index.html, las tarjetas dentro de <div data-casos>;
+   - en index.html, las tarjetas dentro de <div data-casos>, en una fila con flechas (21 dic);
    - en caso.html?c=<id>, la ficha completa dentro de <div data-caso-ficha>.
    Galería: flechas, puntos y deslizar en el teléfono; etapas (antes, durante, resultado); foto ampliada; las fotos sensibles
    se ven difuminadas hasta que la persona decide verlas. No se mueve sola. */
@@ -69,6 +69,37 @@
       card.appendChild(cu);
       box.appendChild(card);
     });
+
+    // 21 dic 2026 (Jenny): fila que se pasa con flechas, como los videos; también se desliza con el dedo.
+    // Las flechas se ocultan si todos los casos caben a la vista.
+    box.setAttribute('role', 'region'); box.setAttribute('aria-roledescription', 'carrusel');
+    box.setAttribute('aria-label', 'Historias reales de pacientes'); box.tabIndex = 0;
+    var ctrl = el('div', 'casos-ctrl');
+    var antes = el('button', 'evo-flecha', '←'); antes.type = 'button'; antes.setAttribute('aria-label', 'Casos anteriores');
+    var despues = el('button', 'evo-flecha', '→'); despues.type = 'button'; despues.setAttribute('aria-label', 'Casos siguientes');
+    ctrl.appendChild(antes); ctrl.appendChild(despues);
+    box.parentNode.insertBefore(ctrl, box.nextSibling);
+    function paso() {
+      var c = box.querySelector('.caso-card'); if (!c) return box.clientWidth;
+      return c.getBoundingClientRect().width + (parseFloat(getComputedStyle(box).columnGap) || 0);
+    }
+    function mover(d) { box.scrollBy({ left: d * paso(), behavior: quieto ? 'auto' : 'smooth' }); }
+    function marcar() {
+      var max = box.scrollWidth - box.clientWidth;
+      ctrl.hidden = max <= 8;
+      antes.disabled = box.scrollLeft <= 8;
+      despues.disabled = box.scrollLeft >= max - 8; // el ajuste de la fila puede dejar unos píxeles
+    }
+    antes.addEventListener('click', function () { mover(-1); });
+    despues.addEventListener('click', function () { mover(1); });
+    box.addEventListener('keydown', function (ev) {
+      if (ev.target !== box) return;
+      if (ev.key === 'ArrowRight') { ev.preventDefault(); mover(1); }
+      if (ev.key === 'ArrowLeft') { ev.preventDefault(); mover(-1); }
+    });
+    var t; box.addEventListener('scroll', function () { clearTimeout(t); t = setTimeout(marcar, 60); });
+    window.addEventListener('resize', marcar);
+    marcar();
   });
 
   /* ---------- Ficha (caso.html) ---------- */

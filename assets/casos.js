@@ -181,15 +181,15 @@ window.CTH_CASOS = [
     id: 'gluteas-biopolimeros',
     tarjeta: {
       foto: 'assets/casos/gluteas-biopolimeros-tarjeta.jpg',
-      fotoSensible: false,
+      fotoSensible: true, // 21 dic (Jenny): con «Imagen clínica · toca para ver»
       alt: 'Glúteos cubiertos con dos apósitos de silicona durante el tratamiento',
       categoria: 'Heridas posoperatorias',
-      titulo: 'Heridas glúteas abiertas después de extraer biopolímeros',
+      titulo: 'Heridas de glúteos abiertas después de extracción de polímeros', // Título de Jenny (21 dic)
       descripcion: 'Curas especializadas y coordinación con cirugía plástica para heridas extensas que se abrieron después de una cirugía.',
       resultado: 'Cicatrización completa en cinco meses.'
     },
     ficha: {
-      titulo: 'Heridas glúteas abiertas después de extraer biopolímeros',
+      titulo: 'Heridas de glúteos abiertas después de extracción de polímeros', // Título de Jenny (21 dic)
       bajada: 'De heridas extensas e infectadas en ambos glúteos a la cicatrización completa, con curas especializadas y cirugía plástica.',
       datos: [
         ['Paciente', 'Femenina, 43 años'],
@@ -221,7 +221,7 @@ window.CTH_CASOS = [
       { archivo: 'assets/casos/gluteas-biopolimeros-01.jpg', etapa: 'antes', texto: 'Evaluación inicial', alt: 'Heridas abiertas en ambos glúteos, en la evaluación inicial', sensible: true },
       { archivo: 'assets/casos/gluteas-biopolimeros-02.jpg', etapa: 'antes', texto: 'Antes de la cura', alt: 'Heridas glúteas con secreción y restos de sutura, antes de la cura', sensible: true },
       { archivo: 'assets/casos/gluteas-biopolimeros-03.jpg', etapa: 'durante', texto: 'Después de la cura', alt: 'Heridas glúteas limpias después de la cura', sensible: true },
-      { archivo: 'assets/casos/gluteas-biopolimeros-04.jpg', etapa: 'durante', texto: 'Con los apósitos avanzados', alt: 'Glúteos cubiertos con dos apósitos de silicona', sensible: false },
+      { archivo: 'assets/casos/gluteas-biopolimeros-04.jpg', etapa: 'durante', texto: 'Con los apósitos avanzados', alt: 'Glúteos cubiertos con dos apósitos de silicona', sensible: true },
       { archivo: 'assets/casos/gluteas-biopolimeros-05.jpg', etapa: 'durante', texto: 'Tejido de granulación, en el servicio de cirugía plástica', alt: 'Heridas glúteas con tejido de granulación y bordes más definidos', sensible: true },
       { archivo: 'assets/casos/gluteas-biopolimeros-06.jpg', etapa: 'durante', texto: 'Después de la cirugía, con terapia de presión negativa (VAC)', alt: 'Glúteos con el sistema de terapia de presión negativa colocado después de la cirugía', sensible: true },
       { archivo: 'assets/casos/gluteas-biopolimeros-07.jpg', etapa: 'resultado', texto: 'Cicatrización completa', alt: 'Glúteos con la cicatriz cerrada, al final del tratamiento', sensible: true }
