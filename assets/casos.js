@@ -226,6 +226,56 @@ window.CTH_CASOS = [
       { archivo: 'assets/casos/gluteas-biopolimeros-06.jpg', etapa: 'durante', texto: 'Después de la cirugía, con terapia de presión negativa (VAC)', alt: 'Glúteos con el sistema de terapia de presión negativa colocado después de la cirugía', sensible: true },
       { archivo: 'assets/casos/gluteas-biopolimeros-07.jpg', etapa: 'resultado', texto: 'Cicatrización completa', alt: 'Glúteos con la cicatriz cerrada, al final del tratamiento', sensible: true }
     ]
+  },
+  {
+    // 21 dic 2026: caso de la web actual (cuidamostuherida.com/pages/ulcera-por-presion-sacra-y-testicular), pedido de Jenny.
+    // Sin datos personales. Fotos de esa página (240 px de ancho, sin metadatos). El documento solo sigue la úlcera sacra:
+    // la testicular aparece en el diagnóstico, sin evolución ni fotos.
+    id: 'upp-sacra',
+    tarjeta: {
+      foto: 'assets/casos/upp-sacra-tarjeta.jpg',
+      fotoSensible: true,
+      alt: 'Piel de la región sacra con la úlcera cicatrizada',
+      categoria: 'Úlcera por presión',
+      titulo: 'Úlcera por presión sacra en un paciente con lesión medular',
+      descripcion: 'Atención a domicilio, con curas semanales y apósitos avanzados, para una úlcera que llevaba ocho meses creciendo.',
+      resultado: 'Cicatrización completa en tres semanas.'
+    },
+    ficha: {
+      titulo: 'Úlcera por presión sacra en un paciente con lesión medular',
+      bajada: 'Una úlcera de ocho meses que cicatrizó en tres semanas de atención a domicilio.',
+      datos: [
+        ['Paciente', 'Masculino, 59 años'],
+        ['Diagnóstico', 'Úlcera por presión sacra grado II y úlcera por presión testicular grado II'],
+        ['Localización', 'Región sacra, entre los glúteos'],
+        ['Tamaño inicial', '2,5 × 2 cm'],
+        ['Antecedentes', 'Paraplejía por lesión medular, secuela de una malformación arteriovenosa, con vejiga e intestino neurogénicos'],
+        ['Modalidad', 'Atención a domicilio']
+      ],
+      desafio: [
+        'Ocho meses antes de la consulta, el paciente presentó una escoriación en la región sacra y en la zona testicular que fue aumentando de tamaño poco a poco. Por eso se comunicó con Cuidamos Tu Herida para recibir atención a domicilio.',
+        'En la primera evaluación encontramos una úlcera por presión grado II entre los glúteos, de 2,5 × 2 cm, con bordes definidos y una leve maceración, sin secreción ni signos de inflamación. Por su lesión medular, el paciente no sentía dolor en la zona.'
+      ],
+      abordaje: {
+        intro: 'Lo atendimos en su casa con curas semanales y apósitos avanzados.',
+        lista: [
+          'Limpieza de la herida con solución fisiológica y solución antiséptica, y secado cuidadoso.',
+          'Protección de la úlcera con un apósito de espuma de silicona (CovaWound™ Silicone, 5 × 5 cm).',
+          'Evaluación semanal de la evolución: medidas, bordes y tejido de la herida.'
+        ]
+      },
+      resultado: [
+        'Una semana después, la úlcera había disminuido a 1,8 × 1,5 cm, con bordes regulares y tejido de granulación. A las dos semanas medía 1 × 0,5 cm.',
+        'A las tres semanas de la primera evaluación, la úlcera estaba completamente cicatrizada y el paciente recibió el alta con una evolución satisfactoria.'
+      ],
+      destacado: 'Cicatrización completa en tres semanas, con atención a domicilio.'
+    },
+    fotos: [
+      { archivo: 'assets/casos/upp-sacra-01.jpg', etapa: 'antes', texto: 'Primera evaluación', alt: 'Úlcera por presión en la región sacra, en la primera evaluación', sensible: true },
+      { archivo: 'assets/casos/upp-sacra-02.jpg', etapa: 'durante', texto: 'Una semana después', alt: 'Úlcera en la región sacra, más pequeña, una semana después', sensible: true },
+      { archivo: 'assets/casos/upp-sacra-03.jpg', etapa: 'durante', texto: 'Dos semanas después', alt: 'Úlcera en la región sacra casi cerrada, dos semanas después', sensible: true },
+      { archivo: 'assets/casos/upp-sacra-04.jpg', etapa: 'resultado', texto: 'A las tres semanas: úlcera cicatrizada', alt: 'Región sacra con la úlcera cicatrizada a las tres semanas', sensible: true }
+    ]
   }
 ];
 
