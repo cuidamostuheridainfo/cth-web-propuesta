@@ -173,6 +173,59 @@ window.CTH_CASOS = [
       { archivo: 'assets/casos/heridas-sismo-08.jpg', etapa: 'resultado', alt: 'Talón con la piel cicatrizada después del tratamiento', sensible: false },
       { archivo: 'assets/casos/heridas-sismo-09.jpg', etapa: 'resultado', alt: 'Pierna con la cicatriz cerrada después del tratamiento', sensible: false }
     ]
+  },
+  {
+    // 21 dic 2026: caso de la web actual (cuidamostuherida.com/pages/heridas-gluteas-bilateral-abiertas-dehiscente), pedido de la
+    // Dra. Milagros. Sin nombre ni documento del paciente. Fotos de esa página (500 × 307 px, sin metadatos). La cicatrización final
+    // se logró con cirugía plástica en otro centro: el texto lo dice así. Textos aprobados por Jenny (21 dic).
+    id: 'gluteas-biopolimeros',
+    tarjeta: {
+      foto: 'assets/casos/gluteas-biopolimeros-tarjeta.jpg',
+      fotoSensible: false,
+      alt: 'Glúteos cubiertos con dos apósitos de silicona durante el tratamiento',
+      categoria: 'Heridas posoperatorias',
+      titulo: 'Heridas glúteas abiertas después de extraer biopolímeros',
+      descripcion: 'Curas especializadas y coordinación con cirugía plástica para heridas extensas que se abrieron después de una cirugía.',
+      resultado: 'Cicatrización completa en cinco meses.'
+    },
+    ficha: {
+      titulo: 'Heridas glúteas abiertas después de extraer biopolímeros',
+      bajada: 'De heridas extensas e infectadas en ambos glúteos a la cicatrización completa, con curas especializadas y cirugía plástica.',
+      datos: [
+        ['Paciente', 'Femenina, 43 años'],
+        ['Diagnóstico', 'Gran defecto de piel y partes blandas: heridas glúteas bilaterales abiertas y dehiscentes'],
+        ['Localización', 'Ambos glúteos'],
+        ['Causa', 'Complicación de una cirugía para extraer biopolímeros'],
+        ['Tamaño inicial', 'Cavidades de unos 16 cm a la izquierda, 10 cm a la derecha y 6 cm hacia arriba, comunicadas entre sí']
+      ],
+      desafio: [
+        'Pocos días después de una cirugía para extraer biopolímeros de la región glútea, la paciente presentó hematomas, inflamación alrededor de la cicatriz y fiebre. A pesar del tratamiento con antibióticos y de dos limpiezas quirúrgicas, las heridas volvieron a abrirse, una complicación conocida como dehiscencia, y en los cultivos se identificaron varias bacterias.',
+        'Al llegar a Cuidamos Tu Herida presentaba heridas abiertas extensas en ambos glúteos, con abundante secreción purulenta, restos de sutura en los bordes y grandes cavidades comunicadas entre sí.'
+      ],
+      abordaje: {
+        intro: 'Atendimos las heridas con curas especializadas y coordinamos su tratamiento con cirugía plástica.',
+        lista: [
+          'Curas interdiarias, con limpieza de la herida y retiro del material de sutura.',
+          'Toma de muestra para cultivo de secreciones.',
+          'Apósitos avanzados: matriz de colágeno con plata (ColActive® PLUS Ag) y alginato con plata (CovaWound™ Alginate Ag), cubiertos con apósitos de silicona en formato sacro y oval.',
+          'Referencia al servicio de cirugía plástica del Hospital José María Vargas, en Caracas.'
+        ]
+      },
+      resultado: [
+        'En el servicio de cirugía plástica continuaron las curas hasta que la herida formó tejido de granulación, con bordes más definidos. En agosto de 2024 la paciente fue operada y después se le colocó un sistema de terapia de presión negativa (VAC).',
+        'En noviembre de 2024, unos cinco meses después de su primera consulta en Cuidamos Tu Herida, las heridas habían cicatrizado por completo.'
+      ],
+      destacado: 'Cicatrización completa de heridas glúteas extensas, con curas especializadas y cirugía plástica.'
+    },
+    fotos: [
+      { archivo: 'assets/casos/gluteas-biopolimeros-01.jpg', etapa: 'antes', texto: 'Evaluación inicial', alt: 'Heridas abiertas en ambos glúteos, en la evaluación inicial', sensible: true },
+      { archivo: 'assets/casos/gluteas-biopolimeros-02.jpg', etapa: 'antes', texto: 'Antes de la cura', alt: 'Heridas glúteas con secreción y restos de sutura, antes de la cura', sensible: true },
+      { archivo: 'assets/casos/gluteas-biopolimeros-03.jpg', etapa: 'durante', texto: 'Después de la cura', alt: 'Heridas glúteas limpias después de la cura', sensible: true },
+      { archivo: 'assets/casos/gluteas-biopolimeros-04.jpg', etapa: 'durante', texto: 'Con los apósitos avanzados', alt: 'Glúteos cubiertos con dos apósitos de silicona', sensible: false },
+      { archivo: 'assets/casos/gluteas-biopolimeros-05.jpg', etapa: 'durante', texto: 'Tejido de granulación, en el servicio de cirugía plástica', alt: 'Heridas glúteas con tejido de granulación y bordes más definidos', sensible: true },
+      { archivo: 'assets/casos/gluteas-biopolimeros-06.jpg', etapa: 'durante', texto: 'Después de la cirugía, con terapia de presión negativa (VAC)', alt: 'Glúteos con el sistema de terapia de presión negativa colocado después de la cirugía', sensible: true },
+      { archivo: 'assets/casos/gluteas-biopolimeros-07.jpg', etapa: 'resultado', texto: 'Cicatrización completa', alt: 'Glúteos con la cicatriz cerrada, al final del tratamiento', sensible: true }
+    ]
   }
 ];
 

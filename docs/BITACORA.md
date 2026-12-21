@@ -194,3 +194,4 @@
 - Pruebas a 1280 y 390 px en las 16 páginas: sin errores ni desborde.
 - Inicio: sale «Fisiatría y terapia láser» del panel de Cuidamos tu herida (pedido de Jenny).
 - Menú sin «Fisiatría» y carrito en el encabezado de las 15 páginas, con el número de productos del pedido (pedido de Jenny). Probado a 1280, 1100, 1024, 390 y 320 px: el carrito se ve en todas; a 320 px el inicio y Unidad siguen saliéndose 4 px, como antes.
+- Cuarto caso en Historias reales: heridas glúteas después de extraer biopolímeros (de la web actual, pedido de la Dra. Milagros). La página de Shopify muestra nombre y cédula de la paciente: avisado a Jenny.
