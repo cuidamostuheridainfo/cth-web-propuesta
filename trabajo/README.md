@@ -7,6 +7,7 @@ Material de trabajo para las fotos de los productos que vende CTH (por ahora, Co
 | Ruta | Qué es |
 |---|---|
 | `marcas/covalon.json` | Perfil de marca de Covalon: colores, tono, palabras prohibidas, estilo visual, lo que se evita y las decisiones de Jenny. Se lee y se aplica en cada foto de Covalon. |
+| `2026-12-21-consulta-fisiatria/` | Consulta de fisiatría: una fisiatra mide con un goniómetro la movilidad de la rodilla de un paciente con una cicatriz vieja (ejemplo: reel del Dr. Carlos Blanca); prompt y resultado. |
 | `2026-12-21-articulo-quemaduras-carrusel/` | Maqueta del artículo de quemaduras por pólvora en formato carrusel, con seis ilustraciones nuevas de Magnific y sus prompts. |
 | `2026-12-16-producto-covawound-silicone-con-borde-lite/` | CovaWound Silicone con borde Lite: colocándose en la espalda de una mujer boca abajo (sin rostro, sin herida); referencia, prompt y resultado. |
 | `2026-12-16-producto-covawound-silicone-sin-borde/` | CovaWound Silicone sin borde: en uso sobre la espinilla, pierna completa (sin herida); referencias, prompt y resultado. |

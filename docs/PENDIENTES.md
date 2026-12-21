@@ -108,6 +108,12 @@ Selección en `DECISIONES-VIGENTES.md` (15 dic). Siguen:
 - **Faltan videos nuevos** para Fisiatría y Corporativo (en la tabla).
 - **Revisar cada video elegido** al colocarlo: «lesión» en los subtítulos, portada sin heridas, y aviso antes del de pie diabético y del de úlceras por presión (modelos de etapas avanzadas).
 
+## Fisiatría (21 dic)
+
+- **Dra. Milagros:** validar los textos nuevos de `fisiatria.html`: «cicatrices que limitan el movimiento» en la lista, la tarjeta «Cicatrices que limitan el movimiento» y «mide cuánto se mueve cada articulación (evaluación funcional)».
+- **Reel del Dr. Carlos Blanca** sobre cicatrices que limitan el movimiento: Jenny pidió permiso para usarlo en la página. Si dicen que sí, es el video de Fisiatría que faltaba (subirlo al canal de YouTube cuando llegue la invitación).
+- El Dr. Carlos Blanca (Medicina Física) no está en el equipo de la web: entra en la pregunta 7 del comité (fichas de los médicos que faltan).
+
 ## Artículos de Aprende en carrusel (21 dic)
 
 - **Dra. Milagros:** validar los textos del Doc «CTH — Tres artículos cortos: apósitos y quemaduras (borrador)». En quemaduras: agua fresca en lugar de «tibia» (como dice el carrusel de Medical Shields), cuándo ir de inmediato al médico, pólvora en un ojo, y si se dice «hasta 2.º grado» para Platsul-A. Se le muestra la maqueta del carrusel.
