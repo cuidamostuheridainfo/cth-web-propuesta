@@ -108,6 +108,14 @@ Selección en `DECISIONES-VIGENTES.md` (15 dic). Siguen:
 - **Faltan videos nuevos** para Fisiatría y Corporativo (en la tabla).
 - **Revisar cada video elegido** al colocarlo: «lesión» en los subtítulos, portada sin heridas, y aviso antes del de pie diabético y del de úlceras por presión (modelos de etapas avanzadas).
 
+## Artículos de Aprende en carrusel (21 dic)
+
+- **Dra. Milagros:** validar los textos del Doc «CTH — Tres artículos cortos: apósitos y quemaduras (borrador)». En quemaduras: agua fresca en lugar de «tibia» (como dice el carrusel de Medical Shields), cuándo ir de inmediato al médico, pólvora en un ojo, y si se dice «hasta 2.º grado» para Platsul-A. Se le muestra la maqueta del carrusel.
+- **Jenny:** «¿Qué es un apósito?» quedó como artículo propio el 9 dic; en el Doc se unió a «¿Qué apósito usar en una herida?». Falta que Jenny confirme cuál de las dos queda.
+- Hacer en carrusel «¿Qué apósito usar en una herida?» y «¿Cuál es la diferencia entre una gasa y un apósito?», con ilustraciones nuevas (costo antes de generar).
+- Al migrar: cada carrusel en su ruta conservada (`/blogs/aprenda-mas/<slug>`), con título y descripción para Google.
+- Opcional: exportar las láminas como imágenes para el Instagram de CTH.
+
 ## Historias reales (16 dic)
 
 - **Validación:** los textos de los tres casos son de Jenny, resumidos de los documentos de la Dra. Milagros. No se decidió si ella los revisa antes de publicar.

@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>¿Qué ponerse en una quemadura por fuegos artificiales? · CTH · Propuesta en carrusel</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&amp;display=swap">
+<!--
+  21 dic 2026. Maqueta del artículo de quemaduras en formato carrusel (pedido de Jenny), para mostrársela a la Dra. Milagros.
+  El texto de cada lámina va en HTML, no dentro de la imagen: Google lo lee, se amplía en el teléfono y se corrige sin rehacer la imagen.
+  Ilustraciones nuevas hechas con Magnific (21 dic, aprobadas por Jenny: una versión de cada una), con los colores de CTH; la de WhatsApp es SVG.
+  Del carrusel de Medical Shields se tomó solo la información.
+  Textos: borrador del Claude Doc «CTH — Tres artículos cortos: apósitos y quemaduras» (pendiente de validar por la Dra. Milagros).
+-->
+<style>
+:root{--navy:#013451;--green:#84B953;--cel:#46B7E0;--pet:#167E89;--suave:#EEF6F9;--linea:#E3ECEF}
+*{box-sizing:border-box}
+body{margin:0;background:#FFFFFF;color:var(--navy);font-family:Roboto,Arial,sans-serif}
+a{color:var(--pet)}
+.aviso{background:#FFF6D6;color:#5A4A00;font-size:14px;text-align:center;padding:8px 16px}
+header{border-bottom:1px solid var(--linea);background:#FFFFFF;position:sticky;top:0;z-index:40}
+.cab{max-width:1100px;margin:0 auto;padding:14px 20px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.cab img{height:46px;display:block}
+.cab a.volver{font-weight:700;text-decoration:none;font-size:15px}
+main{max-width:1100px;margin:0 auto;padding:24px 20px 64px}
+.miga{font-size:14px;color:#4A6A7D;margin:0 0 10px}
+h1{font-size:clamp(26px,4vw,38px);line-height:1.15;margin:0 0 10px;font-weight:900}
+.entrada{font-size:18px;line-height:1.5;max-width:720px;margin:0 0 24px;color:#21485F}
+
+/* Carrusel */
+.carrusel{max-width:560px;margin:0 auto;position:relative}
+.pista{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;border-radius:22px;box-shadow:0 10px 30px rgba(1,52,81,.14);scrollbar-width:none;background:#FFFFFF}
+.pista::-webkit-scrollbar{display:none}
+.lamina{flex:0 0 100%;scroll-snap-align:start;display:flex;flex-direction:column;background:#FFFFFF}
+.ilus{flex:0 0 auto;aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;background:var(--suave);overflow:hidden}
+.ilus img{width:100%;height:100%;object-fit:cover;display:block}
+.ilus svg{width:100%;height:100%;max-height:420px;display:block}
+.texto{padding:24px 28px 30px;flex:1 1 auto;display:flex;flex-direction:column}
+.etiqueta{display:inline-block;align-self:flex-start;background:var(--green);color:var(--navy);font-weight:900;font-size:13px;letter-spacing:.06em;text-transform:uppercase;padding:6px 12px;border-radius:999px;margin-bottom:12px}
+.etiqueta.no{background:#F6D3CF;color:#8E1F14}
+.etiqueta.alerta{background:#FFE3A3;color:#6B4A00}
+.lamina h2{font-size:28px;line-height:1.15;margin:0 0 10px;font-weight:900}
+.lamina p{font-size:18px;line-height:1.5;margin:0 0 10px;color:#21485F}
+.lamina ul{margin:4px 0 0;padding-left:22px;font-size:17px;line-height:1.45;color:#21485F}
+.lamina li{margin-bottom:6px}
+.lamina strong{color:var(--navy)}
+.portada{background:var(--navy)}
+.portada .ilus{background:var(--navy)}
+.portada .texto h2{color:#FFFFFF;font-size:40px;text-transform:uppercase;letter-spacing:.01em}
+.portada .texto h2 span{color:var(--cel)}
+.portada .texto p{color:#DCEFF6;font-size:21px}
+.desliza{margin-top:auto;color:var(--green);font-weight:700;font-size:16px}
+.prods{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:6px 0 12px}
+.prod{border:1px solid var(--linea);border-radius:14px;padding:10px;text-align:center;text-decoration:none;color:var(--navy);font-size:14px;font-weight:700;line-height:1.25;background:#FFFFFF}
+.prod img{width:100%;height:84px;object-fit:contain;display:block;margin-bottom:6px}
+.nota{font-size:14px !important;color:#4A6A7D !important}
+.boton-wa{display:inline-flex;align-items:center;gap:10px;align-self:flex-start;background:#25D366;color:#FFFFFF;text-decoration:none;font-weight:900;font-size:18px;padding:14px 22px;border-radius:999px;margin:8px 0 12px}
+.boton-wa:hover{filter:brightness(.95)}
+.ultima .ilus{background:var(--green)}
+
+.controles{display:flex;align-items:center;justify-content:center;gap:16px;margin-top:16px}
+.flecha{width:48px;height:48px;border-radius:999px;border:2px solid var(--navy);background:#FFFFFF;color:var(--navy);cursor:pointer;display:inline-flex;align-items:center;justify-content:center}
+.flecha:hover:not(:disabled),.flecha:focus-visible{background:var(--navy);color:#FFFFFF;outline:none}
+.flecha:disabled{opacity:.3;cursor:default}
+.puntos{display:flex;gap:8px}
+.punto{width:10px;height:10px;border-radius:999px;border:0;padding:0;background:#C7DCE4;cursor:pointer}
+.punto[aria-current="true"]{background:var(--navy);width:26px}
+.contador{font-size:14px;color:#4A6A7D;text-align:center;margin-top:8px}
+.legal{max-width:560px;margin:28px auto 0;font-size:14px;font-style:italic;color:#4A6A7D;text-align:center}
+@media (max-width:600px){
+  main{padding:16px 12px 48px}
+  .texto{padding:20px 20px 24px}
+  .lamina h2{font-size:25px}
+  .portada .texto h2{font-size:34px}
+}
+@media (prefers-reduced-motion: reduce){.pista{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="aviso">Propuesta para revisión: artículo en formato carrusel. Textos pendientes de validar por la Dra. Milagros.</div>
+<header>
+  <div class="cab">
+    <a href="../../index.html" aria-label="Cuidamos tu herida: ir al inicio"><img src="../../assets/logo-cth.png" alt="Cuidamos tu herida"></a>
+    <a class="volver" href="../../index.html#aprende">← Aprende</a>
+  </div>
+</header>
+
+<main>
+  <p class="miga">Aprende · Quemaduras</p>
+  <h1>¿Qué ponerse en una quemadura por fuegos artificiales?</h1>
+  <p class="entrada">Primero, agua. Después, cubrir con algo limpio. Lo que hagas en los primeros minutos cambia cómo sana la piel. Pasa las láminas para ver qué hacer.</p>
+
+  <section class="carrusel" aria-roledescription="carrusel" aria-label="Quemaduras por pólvora: qué hacer">
+    <div class="pista" tabindex="0">
+
+      <!-- 1. Portada -->
+      <article class="lamina portada" aria-roledescription="lámina" aria-label="1 de 8">
+        <div class="ilus"><img src="img/quemaduras-portada.jpg" alt="Bengala encendida de noche" width="1200" height="900"></div>
+        <div class="texto">
+          <span class="etiqueta">Primeros auxilios</span>
+          <h2>Quemaduras <span>por pólvora</span></h2>
+          <p>¿Qué hacer en los primeros minutos?</p>
+          <p class="desliza">Desliza para ver los pasos →</p>
+        </div>
+      </article>
+
+      <!-- 2. Paso 1 -->
+      <article class="lamina" aria-roledescription="lámina" aria-label="2 de 8">
+        <div class="ilus"><img src="img/quemaduras-agua.jpg" alt="Brazo con una quemadura bajo el agua del grifo" width="1200" height="900"></div>
+        <div class="texto">
+          <span class="etiqueta">Qué sí hacer · 1</span>
+          <h2>Enfría con agua</h2>
+          <p>Deja correr <strong>agua fresca, a temperatura ambiente,</strong> sobre la quemadura entre 10 y 20 minutos.</p>
+          <p><strong>Nunca uses hielo.</strong></p>
+        </div>
+      </article>
+
+      <!-- 3. Paso 2 -->
+      <article class="lamina" aria-roledescription="lámina" aria-label="3 de 8">
+        <div class="ilus"><img src="img/quemaduras-reloj.jpg" alt="Manos retirando un reloj y un anillo de la muñeca" width="1200" height="900"></div>
+        <div class="texto">
+          <span class="etiqueta">Qué sí hacer · 2</span>
+          <h2>Retira lo que apriete</h2>
+          <p>Con cuidado, quita <strong>anillos, relojes, pulseras</strong> y la ropa que <strong>no esté pegada</strong> a la piel. La zona se va a hinchar.</p>
+        </div>
+      </article>
+
+      <!-- 4. Paso 3 -->
+      <article class="lamina" aria-roledescription="lámina" aria-label="4 de 8">
+        <div class="ilus"><img src="img/quemaduras-cubrir.jpg" alt="Antebrazo cubierto con una gasa limpia" width="1200" height="900"></div>
+        <div class="texto">
+          <span class="etiqueta">Qué sí hacer · 3</span>
+          <h2>Cubre la zona</h2>
+          <p>Usa un <strong>paño limpio o una gasa</strong>, sin apretar, para ir a la consulta.</p>
+        </div>
+      </article>
+
+      <!-- 5. Qué no hacer -->
+      <article class="lamina" aria-roledescription="lámina" aria-label="5 de 8">
+        <div class="ilus"><img src="img/quemaduras-no-hacer.jpg" alt="Errores: remedios caseros, reventar ampollas, sacar la pólvora y poner hielo" width="1200" height="900"></div>
+        <div class="texto">
+          <span class="etiqueta no">Qué no hacer</span>
+          <h2>Los errores más comunes</h2>
+          <ul>
+            <li><strong>Remedios caseros:</strong> nada de pasta de dientes, café, mantequilla, aceite ni papa.</li>
+            <li><strong>No revientes</strong> las ampollas.</li>
+            <li><strong>No saques los restos de pólvora:</strong> puedes causar más daño. Eso lo hace el médico.</li>
+            <li><strong>No apliques hielo</strong> directo.</li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- 6. Cuándo ir al médico -->
+      <article class="lamina" aria-roledescription="lámina" aria-label="6 de 8">
+        <div class="ilus"><img src="img/quemaduras-medico.jpg" alt="Médica con una lista de señales de alerta" width="1200" height="900"></div>
+        <div class="texto">
+          <span class="etiqueta alerta">Atención</span>
+          <h2>Ve al médico de inmediato si</h2>
+          <ul>
+            <li>Está en la <strong>cara, los ojos, las manos, los pies, los genitales</strong> o una articulación.</li>
+            <li>Es <strong>más grande que la palma</strong> de la mano.</li>
+            <li>Tiene ampollas grandes, o la piel se ve <strong>blanca, marrón o negra</strong>.</li>
+            <li>Quedaron <strong>restos de pólvora</strong> en la piel.</li>
+            <li>Es un <strong>niño o un adulto mayor</strong>.</li>
+          </ul>
+          <p class="nota" style="margin-top:8px">¿Pólvora en un ojo? No lo frotes ni le pongas nada: cúbrelo con suavidad y ve a emergencia.</p>
+        </div>
+      </article>
+
+      <!-- 7. Para sanar -->
+      <article class="lamina" aria-roledescription="lámina" aria-label="7 de 8">
+        <div class="texto" style="padding-top:30px;flex:1 1 auto">
+          <span class="etiqueta">Para sanar</span>
+          <h2>Lo que puede indicarte el médico</h2>
+          <p>Según la quemadura: una crema o un aerosol con <strong>sulfadiazina de plata</strong>, que combate las bacterias y alivia el dolor, o un <strong>apósito</strong> que protege la piel y mantiene la humedad.</p>
+          <div class="prods">
+            <a class="prod" href="../../productos.html"><img src="../../assets/productos/platsul-a-crema.png" alt="">Platsul-A® crema</a>
+            <a class="prod" href="../../productos.html"><img src="../../assets/productos/platsul-a-aerosol.png" alt="">Platsul-A® aerosol</a>
+            <a class="prod" href="../../productos.html"><img src="../../assets/productos/covawound-hydrocolloid-sin-borde.png" alt="">CovaWound™ Hydrocolloid</a>
+          </div>
+          <p class="nota">Platsul-A es un medicamento: úsalo según la indicación de tu médico. El hidrocoloide es para quemaduras superficiales.</p>
+        </div>
+      </article>
+
+      <!-- 8. Contacto -->
+      <article class="lamina ultima" aria-roledescription="lámina" aria-label="8 de 8">
+        <div class="ilus" aria-hidden="true">
+          <svg viewBox="0 0 400 300">
+            <rect width="400" height="300" fill="#84B953"/>
+            <circle cx="200" cy="150" r="92" fill="#FFFFFF" opacity=".25"/>
+            <circle cx="200" cy="150" r="66" fill="#FFFFFF"/>
+            <path d="M200 106a44 44 0 0 0-37.8 66.4L156 196l24.2-6.1A44 44 0 1 0 200 106z" fill="#25D366"/>
+            <path d="M182 136c2-4 5-4 7-1l4 8c1 2 0 4-2 6l-2 2c3 7 8 12 15 15l2-2c2-2 4-3 6-2l8 4c3 2 3 5-1 7-5 4-12 5-20 0-10-5-17-13-21-22-3-7-1-12 4-15z" fill="#FFFFFF"/>
+          </svg>
+        </div>
+        <div class="texto">
+          <span class="etiqueta">Estamos para ayudarte</span>
+          <h2>¿Te quemaste con pólvora?</h2>
+          <p>Escríbenos. Te atendemos en la Unidad o a domicilio.</p>
+          <a class="boton-wa" href="https://wa.me/584166181760?text=Hola%2C%20me%20quem%C3%A9%20con%20p%C3%B3lvora%20y%20quiero%20una%20cita%20(WEB-BLOG-QUEMADURAS)" target="_blank" rel="noopener">Escríbenos por WhatsApp</a>
+          <p class="nota">+58 416-618-1760</p>
+        </div>
+      </article>
+
+    </div>
+
+    <div class="controles">
+      <button class="flecha" type="button" data-ir="-1" aria-label="Lámina anterior"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
+      <div class="puntos" role="group" aria-label="Elegir lámina"></div>
+      <button class="flecha" type="button" data-ir="1" aria-label="Lámina siguiente"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+    </div>
+    <p class="contador" aria-live="polite"></p>
+  </section>
+
+  <p class="legal">Esta información es educativa y no sustituye la consulta con un profesional de la salud.</p>
+</main>
+
+<script>
+(function () {
+  var c = document.querySelector('.carrusel'); if (!c) return;
+  var pista = c.querySelector('.pista');
+  var laminas = Array.prototype.slice.call(pista.querySelectorAll('.lamina'));
+  var puntos = c.querySelector('.puntos');
+  var contador = c.querySelector('.contador');
+  var flechas = c.querySelectorAll('.flecha');
+  var actual = 0;
+  laminas.forEach(function (l, i) {
+    var b = document.createElement('button');
+    b.type = 'button'; b.className = 'punto'; b.setAttribute('aria-label', 'Lámina ' + (i + 1));
+    b.addEventListener('click', function () { ir(i); });
+    puntos.appendChild(b);
+  });
+  function ir(i) {
+    i = Math.max(0, Math.min(laminas.length - 1, i));
+    pista.scrollTo({ left: laminas[i].offsetLeft - pista.offsetLeft, behavior: 'smooth' });
+  }
+  function pintar() {
+    var i = Math.round(pista.scrollLeft / pista.clientWidth);
+    actual = Math.max(0, Math.min(laminas.length - 1, i));
+    Array.prototype.forEach.call(puntos.children, function (p, k) { p.setAttribute('aria-current', k === actual ? 'true' : 'false'); });
+    flechas[0].disabled = actual === 0;
+    flechas[1].disabled = actual === laminas.length - 1;
+    contador.textContent = (actual + 1) + ' de ' + laminas.length;
+  }
+  flechas.forEach(function (f) { f.addEventListener('click', function () { ir(actual + Number(f.getAttribute('data-ir'))); }); });
+  pista.addEventListener('keydown', function (e) {
+    if (e.key === 'ArrowRight') { e.preventDefault(); ir(actual + 1); }
+    if (e.key === 'ArrowLeft') { e.preventDefault(); ir(actual - 1); }
+  });
+  var t; pista.addEventListener('scroll', function () { clearTimeout(t); t = setTimeout(pintar, 60); });
+  window.addEventListener('resize', pintar);
+  pintar();
+})();
+</script>
+</body>
+</html>
