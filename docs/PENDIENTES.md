@@ -1,6 +1,6 @@
 # PENDIENTES — Rediseño web de CTH
 
-Última actualización: 17 dic 2026.
+Última actualización: 21 dic 2026.
 
 ## Productos y pedido (4 dic)
 
@@ -67,7 +67,7 @@ Del artículo de Graticle («Way too early 2027 web design predictions»; agenci
 - **Video del inicio en pausa:** hecho (7 dic).
 - **Imagen de portada del video:** hoy es un cuadro borroso con el texto «DE LOS PACIENTES». Elegirla bien cuando llegue el video nuevo (dos sedes y unidad móvil).
 - **Carga diferida de las imágenes** que están más abajo en cada página (ninguna de las 42 la tiene).
-- **Teléfono para llamar:** Jenny lo pide a CTH; no se sabe si es el mismo número del WhatsApp. Si existe, decidir dónde va (hoy la regla es un solo WhatsApp).
+- ~~**Teléfono para llamar.**~~ **21 dic (comité):** es el mismo número del WhatsApp; se mantiene un solo número.
 - **«Abierto ahora» (personalización ligera):** aprobado por Jenny. Estado de cada sede según el horario (lunes a viernes, 8:00 a. m. a 5:00 p. m.), en las sedes y junto al WhatsApp.
 - **Video guía a cada sede (idea de Jenny):** un mapa que se acerca hasta la sede, como guía para llegar. ~~Va con los enlaces de Google Maps de las dos sedes.~~ 14 dic: sin enlaces a Google Maps (ver abajo).
   - **14 dic:** CTH ya tiene un reel «Cómo llegar» de Altamira (Instagram, 31 ago, vertical, 47 s: recorrido real en carro hasta el edificio, la entrada y la puerta del consultorio) y uno de San Bernardino. Está pidiendo los dos archivos originales. Plan: unos segundos de mapa real que se acerca hasta la sede, con pin rojo, y después el video de CTH; sin IA para la llegada. Antes de publicarlo: difuminar las placas visibles, revisar si la música se puede usar fuera de Instagram y confirmar el nombre del edificio («Banco Orinoco» en el reel, «Banco del Orinoco» en la web). **Dónde va (Jenny, 14 dic):** en el encabezado de Unidad, en lugar de las dos fotos verticales; el espacio ya está hecho, con las fotos como portada provisional y «[video pendiente]». Al llegar cada archivo: comprimirlo (H.264, sin audio o con audio libre), ponerlo como `<source>` del video de su sede, usar un cuadro del propio video como portada y quitar «[video pendiente]». El mapa con el pin rojo queda como mejora opcional. En «Nuestras sedes», «Ver cómo llegar ↑» sube al video de esa sede y lo reproduce (sin enlace a Google Maps: Jenny, 14 dic).
@@ -85,6 +85,8 @@ Del artículo de Graticle («Way too early 2027 web design predictions»; agenci
 ## Tabla de preguntas para la Dra. Milagros y el comité (15 dic)
 
 Sheet de Claude «CTH · Preguntas pendientes para la página web (15 dic)»: https://claude.ai/artifact/WdSTqQjshDQPJ4dSpYN2jK (se descarga en Excel desde la hoja). Cada pregunta lleva su contexto. Jenny la envía; cuando vuelva respondida, se aplica y se cierran aquí los puntos.
+- **21 dic: respuestas del comité (las subió Duet a la hoja) y revisión de la Dra. Milagros de las preguntas frecuentes (20 dic), aplicadas.** Comité: videos, sí; escleroterapia y cicatrices, sí se hacen hoy en la Unidad (por colocar, ver «Videos»); a domicilio y en la Unidad atienden todas las especialidades, incluida fisiatría, y por telemedicina solo cuidado de heridas; direcciones, correctas (aplicadas); servicios en conversación: publicar estética facial y equipo de luminiscencia (sin dermatóloga ni jornada); telemedicina por videollamada de WhatsApp; teléfono para llamadas: el mismo del WhatsApp; seguros: se mantiene el texto. **Sin respuesta:** fichas de los médicos que faltan y de Carmen Ayala (7), zonas de cobertura a domicilio (8), Cuidamos tu piel (12, «?»), beneficios para empresas (14), material de la 16. **Sin respuesta de la Dra. Milagros:** otros pacientes de alto riesgo en la pregunta frecuente de la valoración antes de operarse.
+- **Por decidir con Jenny (21 dic):** dónde y con qué texto van la escleroterapia y el tratamiento de cicatrices (texto para validar con la Dra. Milagros); dónde se publican la estética facial y el equipo de luminiscencia mientras Cuidamos tu piel siga «Próximamente», y qué es el equipo de luminiscencia.
 - **17 dic: respuestas de la Dra. Milagros, aplicadas.** Textos nuevos: ecografía Doppler como herramienta de detección (Prevención) y el láser sin tratamiento de várices; Fisiatría y las etapas de Prevención, sin comentarios (aprobadas). Cantidad de líquido: la del fabricante (catálogo sin cambios; artículo corregido; Hydrocolloid en formato nuevo). Imagen del sacro: correcta. Videos (pregunta 5): «sí». **Siguen sin respuesta del comité las preguntas 6 a 16** de la versión que envió Jenny (escleroterapia y cicatrices, fichas de los médicos que faltan y de Carmen Ayala, atención a domicilio, direcciones con «anexo de Clínicas Caracas» y «diagonal al Centro Plaza», servicios en conversación, plataforma de telemedicina, Cuidamos tu piel, teléfono, beneficios para empresas, seguros, material). Jenny quitó las credenciales y dejó las direcciones como pregunta.
 - Dra. Milagros (1 a 5): revisión de los textos nuevos (Prevención, `laser.html`, `fisiatria.html`); cantidad de líquido de espumas e hidrocoloides; hidrocoloide en el pie diabético; imagen del sacro; dos cambios en sus textos (ecografía Doppler y láser «Próximamente»).
 - Comité (6 a 19): confirmación de los videos; escleroterapia y cicatrices; especialidades y médicos que CTH publica en Instagram; inicio del láser y quién hace el tratamiento de várices; atención a domicilio (especialidades, fisiatría, zonas); direcciones de las sedes; credenciales; servicios en conversación; plataforma de telemedicina; Cuidamos tu piel; teléfono para llamadas; beneficios para empresas y aseguradoras; seguros médicos; material (Cómo llegar, pieza de Carmen, fotos reales, videos nuevos de Fisiatría y Corporativo).
@@ -97,10 +99,10 @@ Sheet de Claude «CTH · Preguntas pendientes para la página web (15 dic)»: ht
 ## Videos de Instagram en la web (15 dic)
 
 Selección en `DECISIONES-VIGENTES.md` (15 dic). Siguen:
-- **Mensaje a Social Media:** subir los siete reels como Shorts y agregarlos a la lista «Web» (borrador dado a Jenny el 15 dic). Cuando estén, colocarlos con su portada y su título.
+- **Subir los siete reels como Shorts y agregarlos a la lista «Web»:** desde el 17 dic lo hace Jenny (CTH dio acceso al canal). Falta que CTH invite a `ethicalshields@gmail.com` como Editor (limitado) para entrar sin los códigos de sus teléfonos (mensaje enviado por WhatsApp). Cuando estén, colocarlos con su portada y su título, y subir también el video de la unidad (`Documents\CTH WEB\videos`).
 - ~~**Confirmación del comité:** pregunta 6 de la tabla.~~ **17 dic:** «sí» en la tabla.
 - **Campo de video en `assets/productos.js`** para el video del alginato (los dos CovaWound™ Alginate): por hacer al colocarlo.
-- **En espera:** escleroterapia y cicatrices (pregunta 7 de la tabla); caso de éxito del 14 oct (herida visible y especialidades no publicadas; los dos casos de la Dra. Milagros van primero).
+- **Escleroterapia y cicatrices:** el comité confirmó el 21 dic que se hacen hoy en la Unidad; falta decidir dónde van y su texto (ver arriba). **En espera:** caso de éxito del 14 oct (herida visible y especialidades no publicadas; los dos casos de la Dra. Milagros van primero).
 - **Faltan videos nuevos** para Fisiatría y Corporativo (en la tabla).
 - **Revisar cada video elegido** al colocarlo: «lesión» en los subtítulos, portada sin heridas, y aviso antes del de pie diabético y del de úlceras por presión (modelos de etapas avanzadas).
 

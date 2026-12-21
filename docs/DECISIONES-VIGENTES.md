@@ -332,3 +332,17 @@ Reemplaza, solo para los productos, «la web no vende ni muestra precios» (11 n
 - **Imagen del sacro:** confirmada.
 - **Fisiatría y las etapas de Prevención:** sin observaciones; quedan como están.
 - **Videos de Instagram:** el comité respondió «sí» a la selección del 15 dic.
+
+## Respuestas del comité y de la Dra. Milagros (20 y 21 dic 2026)
+
+- **Direcciones de las sedes (comité):** San Bernardino: «Centro Clínico Profesional Caracas (anexo de Clínicas Caracas), piso 13, consultorio 1308». Altamira: «Av. Francisco de Miranda, Edificio Banco del Orinoco, local 1, dentro de OH Laboratorio, diagonal al Centro Plaza, Urb. La Floresta». Iguales en todas las páginas.
+- **Especialidades por modalidad (comité):** en la Unidad y a domicilio, todas las especialidades, incluida fisiatría; por telemedicina, solo cuidado de heridas.
+- **Telemedicina:** por videollamada de WhatsApp; el paciente solo necesita un teléfono con WhatsApp.
+- **Teléfono:** el de llamadas es el mismo del WhatsApp; se mantiene un solo número.
+- **Seguros:** se mantiene «no tenemos convenios directos con aseguradoras».
+- **Servicios que se publican (comité):** estética facial y equipo de luminiscencia; no la dermatóloga ni la próxima jornada de ecografía. Escleroterapia y tratamiento de cicatrices se hacen hoy en la Unidad.
+- **Preguntas frecuentes (Dra. Milagros, 20 dic):** tipos de heridas empieza por las heridas posoperatorias; telemedicina: «El especialista revisa tu caso a distancia y te orienta en el cuidado y el seguimiento de tu herida. Si ya tienes quien te haga las curaciones, podemos coordinar las indicaciones con ese profesional»; primera consulta: «Incluye la valoración del médico, el diagnóstico y el plan de tratamiento. El precio cambia si necesitas una curación, un procedimiento avanzado o más de un apósito». Se mantiene «el especialista» (genérico, decisión del 10 dic) aunque su texto dice «la especialista», y «posoperatorias», como en el resto del sitio.
+- **YouTube (17 dic):** Jenny sube y programa los videos en el canal de CTH (antes, Social Media), con su propia cuenta invitada como Editor (limitado), no con la cuenta de CTH. En «Aprende» manda la fecha de publicación (el más nuevo primero, hasta 12); solo entran los videos públicos de la lista «Web».
+- **Panel de Cuidamos tu herida en el inicio (21 dic, Jenny):** sin la opción de fisiatría; quedan Unidad, Atención domiciliaria y Telemedicina. La fisiatría está en su propia tarjeta, «Terapia láser y fisiatría». Reemplaza lo de «además se incluye en Cuidamos tu herida».
+- **Menú (21 dic, Jenny):** sin «Fisiatría»; queda Corporativo · Cuidamos tu herida · Prevención · Productos · Aprende · Nosotros · Preguntas frecuentes. Reemplaza la regla anterior del menú con «Fisiatría».
+- **Carrito en el encabezado (21 dic, Jenny):** para que se sepa que se puede comprar en línea. Por ahora lleva a `pedido.html`, que envía el pedido por WhatsApp (la web no cobra). Muestra cuántos productos hay en el pedido.

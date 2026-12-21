@@ -210,6 +210,24 @@
     handlers['open' + i] = function () { set({ openStep: state.openStep === i ? 0 : i }); };
   });
   buildSpecButtons();
+  // Carrito del encabezado (21 dic 2026): lleva a pedido.html y muestra cuántos productos tiene el pedido
+  // (assets/pedido.js lo guarda en este navegador, clave 'cth-pedido'). Sin pedido, no muestra número.
+  function contarPedido() {
+    var n = 0;
+    try {
+      (JSON.parse(window.localStorage.getItem('cth-pedido') || '[]') || []).forEach(function (l) {
+        var k = parseInt(l && l.n, 10); if (k > 0) n += Math.min(k, 99);
+      });
+    } catch (e) { n = 0; }
+    document.querySelectorAll('[data-pedido-n]').forEach(function (el) {
+      el.textContent = n > 99 ? '99+' : String(n);
+      el.hidden = n === 0;
+      var a = el.closest('a'); if (a) a.setAttribute('aria-label', n ? 'Tu pedido: ' + n + (n === 1 ? ' producto' : ' productos') : 'Tu pedido: carrito de compras');
+    });
+  }
+  contarPedido();
+  window.addEventListener('storage', function (e) { if (!e.key || e.key === 'cth-pedido') contarPedido(); });
+  window.addEventListener('cth-pedido', contarPedido);
   // Menú desplegable en pantallas angostas
   document.querySelectorAll('.nav-toggle').forEach(function (btn) {
     var nav = document.getElementById(btn.getAttribute('aria-controls'));

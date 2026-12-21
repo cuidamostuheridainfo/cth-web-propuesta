@@ -184,3 +184,13 @@
 - Respuestas de la Dra. Milagros en la tabla de preguntas, aplicadas con la aprobación de Jenny: ecografía Doppler como herramienta de detección (Prevención), láser sin várices (`laser.html`, Unidad, inicio), los tres Hydrocolloid en el formato nuevo (catálogo con las 19 fichas) y el artículo «¿Qué es un apósito?» con la cantidad de líquido del fabricante.
 - Documentación corregida: la tarjeta del inicio en `ESTADO.md` y las quince páginas en `CLAUDE.md`.
 - Pruebas a 1280 y 390 px: sin errores ni desborde.
+
+## 21 dic 2026
+
+- Ritual de inicio: repositorio limpio en `e61a8c4`, sin cambios en GitHub. Lo «subido por Duet» son las respuestas del comité en la hoja de preguntas (Google Sheets), no commits.
+- Aplicado: preguntas frecuentes con la revisión de la Dra. Milagros del 20 dic (1, telemedicina y primera consulta); direcciones del comité en las 15 páginas; atención domiciliaria con todas las especialidades; fisiatría a domicilio; telemedicina por videollamada de WhatsApp.
+- Por decidir con Jenny: escleroterapia y cicatrices, estética facial y equipo de luminiscencia.
+- 17 dic (sin cierre ese día): video de la unidad de atención domiciliaria hecho con las fotos y el video de CTH (dos versiones; la segunda con textos grandes al estilo de los reels «Cómo llegar»); acceso al canal de YouTube y mensaje a CTH para invitar a `ethicalshields@gmail.com` como Editor (limitado).
+- Pruebas a 1280 y 390 px en las 16 páginas: sin errores ni desborde.
+- Inicio: sale «Fisiatría y terapia láser» del panel de Cuidamos tu herida (pedido de Jenny).
+- Menú sin «Fisiatría» y carrito en el encabezado de las 15 páginas, con el número de productos del pedido (pedido de Jenny). Probado a 1280, 1100, 1024, 390 y 320 px: el carrito se ve en todas; a 320 px el inicio y Unidad siguen saliéndose 4 px, como antes.

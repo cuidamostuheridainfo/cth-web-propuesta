@@ -54,6 +54,7 @@
     memoria = lista;
     try { window.localStorage.setItem(CLAVE, JSON.stringify(lista)); } catch (e) { /* queda en memoria */ }
     pintarBarra();
+    try { window.dispatchEvent(new Event('cth-pedido')); } catch (e) { /* navegadores viejos: se actualiza al cambiar de página */ }
   }
   // Líneas válidas: el código existe en assets/productos.js y la cantidad es un entero de 1 a 99.
   function lineas() {
