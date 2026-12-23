@@ -202,3 +202,10 @@
 - Historias reales en una fila con flechas, como los videos (pedido de Jenny: en el teléfono se amontonaban). Probado a 1280, 1024, 390 y 320 px: dos, tres, cuatro y cuatro clics hasta el último caso; sin errores. Siguen igual dos cosas de antes: la miniatura rota del Short `AZMBD2HJwrI` y los 4 px de más del inicio a 320 px.
 - Caso de biopolímeros (Jenny): título «Heridas de glúteos abiertas después de extracción de polímeros», y la foto de la tarjeta difuminada con «Imagen clínica · toca para ver» (también la misma foto en la galería: ahora todas están difuminadas).
 - Fisiatría: reel de CTH del Dr. Carlos Blanca leído en el Chrome de Jenny (texto y cuadros del video). Foto realista de la consulta en Magnific (GPT 2.6, 135 créditos, aprobados; salió bien a la primera) y textos nuevos sobre cicatrices que limitan el movimiento. Jenny pidió permiso para usar el reel en la página.
+
+## 23 dic 2026 (cierre)
+
+- Repositorio limpio y publicado en `6d4dcc4`. Commits del 21 dic: `929bd29` y `7dd2763` (comité y Dra. Milagros, menú y carrito), `6b42c42`, `ceb47ee` y `3df0e3a` (casos de biopolímeros y úlcera sacra, cabecera fija), `16c1cf1` (maqueta del carrusel de quemaduras), `5d8d28a` (Historias reales con flechas; caso de glúteos) y `6d4dcc4` (Fisiatría).
+- Créditos de Magnific gastados el 21 dic: 945 (seis ilustraciones del carrusel, 810; foto de Fisiatría, 135). Todo con su prompt en `trabajo/`.
+- Queda abierto, en `PENDIENTES.md`: validación de la Dra. Milagros (artículos cortos y carrusel de quemaduras, textos nuevos de Fisiatría); decisión de Jenny sobre «¿Qué es un apósito?» (propio, como el 9 dic, o unido a «¿Qué apósito usar en una herida?»); carruseles de los otros dos artículos; permiso para usar el reel del Dr. Carlos Blanca; invitación al canal de YouTube; fotos originales de los casos de biopolímeros y úlcera sacra.
+- Nada de estos días afecta a las otras marcas: no hay entrada nueva en el Registro de cambios del plan común.
