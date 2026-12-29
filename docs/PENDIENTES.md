@@ -1,6 +1,6 @@
 # PENDIENTES — Rediseño web de CTH
 
-Última actualización: 21 dic 2026.
+Última actualización: 29 dic 2026.
 
 ## Productos y pedido (4 dic)
 
@@ -87,7 +87,7 @@ Del artículo de Graticle («Way too early 2027 web design predictions»; agenci
 Sheet de Claude «CTH · Preguntas pendientes para la página web (15 dic)»: https://claude.ai/artifact/WdSTqQjshDQPJ4dSpYN2jK (se descarga en Excel desde la hoja). Cada pregunta lleva su contexto. Jenny la envía; cuando vuelva respondida, se aplica y se cierran aquí los puntos.
 - **21 dic: respuestas del comité (las subió Duet a la hoja) y revisión de la Dra. Milagros de las preguntas frecuentes (20 dic), aplicadas.** Comité: videos, sí; escleroterapia y cicatrices, sí se hacen hoy en la Unidad (por colocar, ver «Videos»); a domicilio y en la Unidad atienden todas las especialidades, incluida fisiatría, y por telemedicina solo cuidado de heridas; direcciones, correctas (aplicadas); servicios en conversación: publicar estética facial y equipo de luminiscencia (sin dermatóloga ni jornada); telemedicina por videollamada de WhatsApp; teléfono para llamadas: el mismo del WhatsApp; seguros: se mantiene el texto. **Sin respuesta:** fichas de los médicos que faltan y de Carmen Ayala (7), zonas de cobertura a domicilio (8), Cuidamos tu piel (12, «?»), beneficios para empresas (14), material de la 16. **Sin respuesta de la Dra. Milagros:** otros pacientes de alto riesgo en la pregunta frecuente de la valoración antes de operarse.
 - **Caso de úlcera por presión sacra (21 dic):** Jenny aprueba los textos. Fotos muy pequeñas (240 px): pedir a CTH las originales. La úlcera testicular está en el diagnóstico pero el documento no muestra su evolución: confirmar si también cicatrizó.
-- **Caso de biopolímeros (21 dic):** textos aprobados por Jenny; sin datos personales de la paciente, como los demás casos. Jenny indicará otro caso de la web actual para pasarlo al mismo formato. Fotos de baja resolución (500 × 307 px): pedir a CTH las originales. **La página actual de Shopify del caso muestra el nombre y el número de cédula de la paciente:** quitarlos ya (Jenny administra Shopify) y confirmar que hay consentimiento para publicar las fotos.
+- **Caso de biopolímeros (21 dic):** textos aprobados por Jenny; sin datos personales de la paciente, como los demás casos. Jenny indicará otro caso de la web actual para pasarlo al mismo formato. Fotos de baja resolución (500 × 307 px): pedir a CTH las originales. ~~**La página actual de Shopify del caso muestra el nombre y el número de cédula de la paciente:** quitarlos ya (Jenny administra Shopify) y confirmar que hay consentimiento para publicar las fotos.~~ **Cerrado el 23 dic:** quitados de Shopify y de Google (comprobado el 29 dic); Jenny confirma el permiso, sin exponer el nombre.
 - **Por decidir con Jenny (21 dic):** dónde y con qué texto van la escleroterapia y el tratamiento de cicatrices (texto para validar con la Dra. Milagros); dónde se publican la estética facial y el equipo de luminiscencia mientras Cuidamos tu piel siga «Próximamente», y qué es el equipo de luminiscencia.
 - **17 dic: respuestas de la Dra. Milagros, aplicadas.** Textos nuevos: ecografía Doppler como herramienta de detección (Prevención) y el láser sin tratamiento de várices; Fisiatría y las etapas de Prevención, sin comentarios (aprobadas). Cantidad de líquido: la del fabricante (catálogo sin cambios; artículo corregido; Hydrocolloid en formato nuevo). Imagen del sacro: correcta. Videos (pregunta 5): «sí». **Siguen sin respuesta del comité las preguntas 6 a 16** de la versión que envió Jenny (escleroterapia y cicatrices, fichas de los médicos que faltan y de Carmen Ayala, atención a domicilio, direcciones con «anexo de Clínicas Caracas» y «diagonal al Centro Plaza», servicios en conversación, plataforma de telemedicina, Cuidamos tu piel, teléfono, beneficios para empresas, seguros, material). Jenny quitó las credenciales y dejó las direcciones como pregunta.
 - Dra. Milagros (1 a 5): revisión de los textos nuevos (Prevención, `laser.html`, `fisiatria.html`); cantidad de líquido de espumas e hidrocoloides; hidrocoloide en el pie diabético; imagen del sacro; dos cambios en sus textos (ecografía Doppler y láser «Próximamente»).
@@ -114,21 +114,27 @@ Selección en `DECISIONES-VIGENTES.md` (15 dic). Siguen:
 - **Reel del Dr. Carlos Blanca** sobre cicatrices que limitan el movimiento: Jenny pidió permiso para usarlo en la página. Si dicen que sí, es el video de Fisiatría que faltaba (subirlo al canal de YouTube cuando llegue la invitación).
 - El Dr. Carlos Blanca (Medicina Física) no está en el equipo de la web: entra en la pregunta 7 del comité (fichas de los médicos que faltan).
 
-## Artículos de Aprende en carrusel (21 dic)
+## Artículos de Aprende en carrusel (21 dic; en el inicio desde el 29 dic)
 
-- **Dra. Milagros:** validar los textos del Doc «CTH — Tres artículos cortos: apósitos y quemaduras (borrador)». En quemaduras: agua fresca en lugar de «tibia» (como dice el carrusel de Medical Shields), cuándo ir de inmediato al médico, pólvora en un ojo, y si se dice «hasta 2.º grado» para Platsul-A. Se le muestra la maqueta del carrusel.
-- **Jenny:** «¿Qué es un apósito?» quedó como artículo propio el 9 dic; en el Doc se unió a «¿Qué apósito usar en una herida?». Falta que Jenny confirme cuál de las dos queda.
-- Hacer en carrusel «¿Qué apósito usar en una herida?» y «¿Cuál es la diferencia entre una gasa y un apósito?», con ilustraciones nuevas (costo antes de generar).
+- ~~**Dra. Milagros:** validar los textos de los tres artículos cortos.~~ **Cerrado el 23 dic:** aprobados (Jenny).
+- ~~**Jenny:** «¿Qué es un apósito?», propio o unido a «¿Qué apósito usar en una herida?».~~ **Cerrado el 23 dic:** artículo propio, como se decidió el 9 dic.
+- ~~Hacer en carrusel los otros dos artículos.~~ **Hecho el 23 dic;** los tres están en «Aprende» del inicio desde el 29 dic.
+- **«¿Qué es un apósito?»:** texto aprobado (Doc de Claude), sin página en la propuesta. Decidir si va en carrusel como los otros (costo de las ilustraciones antes de generar).
+- **Doc «CTH — Tres artículos cortos»:** su tabla de datos para Google todavía dice que «¿Qué es un apósito?» y «¿Qué compone a un apósito?» se unen a «¿Qué apósito usar en una herida?». No aplica: vale `docs/MIGRACION-CTH.md` (D4). El Doc propone otras dos uniones que no están decididas: «Los apósitos: el cuidado esencial» y «¿De qué están hechos los apósitos de tecnología avanzada?» con «¿Qué apósito usar en una herida?», y «Apósitos tradicionales versus tecnología avanzada» con el de la gasa.
+- **Cabecera y pie de los artículos:** las tres páginas llevan una cabecera corta (logo y «← Aprende»), sin menú, carrito, pie ni piezas del grupo. Decidir si llevan las del resto del sitio; si no antes, al migrar.
+- **«Ver todos los artículos»** del inicio no lleva a ninguna página: falta la lista de artículos.
+- **Tarjetas que salieron del inicio:** «Causas de las úlceras por presión y cómo prevenirlas» y «Guía para el cuidado de heridas» vuelven cuando tengan página.
 - Al migrar: cada carrusel en su ruta conservada (`/blogs/aprenda-mas/<slug>`), con título y descripción para Google.
 - Opcional: exportar las láminas como imágenes para el Instagram de CTH.
 
 ## Historias reales (16 dic)
 
-- **Validación:** los textos de los tres casos son de Jenny, resumidos de los documentos de la Dra. Milagros. No se decidió si ella los revisa antes de publicar.
+- ~~**Validación:** los textos de los tres casos son de Jenny, resumidos de los documentos de la Dra. Milagros. No se decidió si ella los revisa antes de publicar.~~ **Cerrado el 23 dic:** la Dra. Milagros ya evaluó y aprobó los casos (Jenny).
 - **Caso del pie diabético:** Jenny confirma el cierre completo, pero la última foto del documento muestra una pequeña abertura. Pedir a la Dra. Milagros una foto del cierre, si la tiene.
 - **Caso del sismo:** solo fotos de antes y después (así las envió la Dra. Milagros); no hay de durante el tratamiento.
 - **Más casos:** los que edite la Dra. Milagros y los 11 del sitio actual (D6), con el mismo formato (`assets/casos.js`).
-- **Consentimiento:** Jenny confirma que hay consentimiento de los tres pacientes.
+- **Consentimiento:** Jenny confirma que hay consentimiento de los tres pacientes. **23 dic:** Jenny confirma el permiso para usar los casos sin exponer nombres; se entiende que incluye biopolímeros y úlcera sacra.
+- **Caso «Quemadura de Tercer Grado» del sitio actual:** es de un niño de 7 años. No muestra su nombre. Confirmar con CTH la autorización de sus padres o representantes antes de pasarlo a la web nueva; mientras tanto, decidir si sigue visible en Shopify.
 
 ## Revisión página por página (15 dic)
 

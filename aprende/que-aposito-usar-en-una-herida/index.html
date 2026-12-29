@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>¿Qué apósito usar en una herida? · CTH · Propuesta en carrusel</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&amp;display=swap">
+<!--
+  23 dic 2026. Artículo «¿Qué apósito usar en una herida?» en carrusel (ruta que se conserva: /blogs/aprenda-mas/que-aposito-usar-en-una-herida).
+  Mismo formato del carrusel de quemaduras (21 dic): el texto va en HTML, no dentro de la imagen.
+  Textos: Doc de Claude «CTH — Tres artículos cortos: apósitos y quemaduras», aprobados por la Dra. Milagros (Jenny, 23 dic).
+-->
+<style>
+:root{--navy:#013451;--green:#84B953;--cel:#46B7E0;--pet:#167E89;--suave:#EEF6F9;--linea:#E3ECEF}
+*{box-sizing:border-box}
+body{margin:0;background:#FFFFFF;color:var(--navy);font-family:Roboto,Arial,sans-serif}
+a{color:var(--pet)}
+.aviso{background:#FFF6D6;color:#5A4A00;font-size:14px;text-align:center;padding:8px 16px}
+header{border-bottom:1px solid var(--linea);background:#FFFFFF;position:sticky;top:0;z-index:40}
+.cab{max-width:1100px;margin:0 auto;padding:14px 20px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.cab img{height:46px;display:block}
+.cab a.volver{font-weight:700;text-decoration:none;font-size:15px}
+main{max-width:1100px;margin:0 auto;padding:24px 20px 64px}
+.miga{font-size:14px;color:#4A6A7D;margin:0 0 10px}
+h1{font-size:clamp(26px,4vw,38px);line-height:1.15;margin:0 0 10px;font-weight:900}
+.entrada{font-size:18px;line-height:1.5;max-width:720px;margin:0 0 24px;color:#21485F}
+
+/* Carrusel */
+.carrusel{max-width:560px;margin:0 auto;position:relative}
+.pista{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;border-radius:22px;box-shadow:0 10px 30px rgba(1,52,81,.14);scrollbar-width:none;background:#FFFFFF}
+.pista::-webkit-scrollbar{display:none}
+.lamina{flex:0 0 100%;scroll-snap-align:start;display:flex;flex-direction:column;background:#FFFFFF}
+.ilus{flex:0 0 auto;aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;background:var(--suave);overflow:hidden}
+.ilus img{width:100%;height:100%;object-fit:cover;display:block}
+.ilus svg{width:100%;height:100%;max-height:420px;display:block}
+.texto{padding:24px 28px 30px;flex:1 1 auto;display:flex;flex-direction:column}
+.etiqueta{display:inline-block;align-self:flex-start;background:var(--green);color:var(--navy);font-weight:900;font-size:13px;letter-spacing:.06em;text-transform:uppercase;padding:6px 12px;border-radius:999px;margin-bottom:12px}
+.etiqueta.no{background:#F6D3CF;color:#8E1F14}
+.etiqueta.alerta{background:#FFE3A3;color:#6B4A00}
+.lamina h2{font-size:28px;line-height:1.15;margin:0 0 10px;font-weight:900}
+.lamina p{font-size:18px;line-height:1.5;margin:0 0 10px;color:#21485F}
+.lamina ul{margin:4px 0 0;padding-left:22px;font-size:17px;line-height:1.45;color:#21485F}
+.lamina li{margin-bottom:6px}
+.lamina strong{color:var(--navy)}
+.portada{background:var(--navy)}
+.portada .ilus{background:var(--navy)}
+.portada .texto h2{color:#FFFFFF;font-size:40px;text-transform:uppercase;letter-spacing:.01em}
+.portada .texto h2 span{color:var(--cel)}
+.portada .texto p{color:#DCEFF6;font-size:21px}
+.desliza{margin-top:auto;color:var(--green);font-weight:700;font-size:16px}
+.prods{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:6px 0 12px}
+.prod{border:1px solid var(--linea);border-radius:14px;padding:10px;text-align:center;text-decoration:none;color:var(--navy);font-size:14px;font-weight:700;line-height:1.25;background:#FFFFFF}
+.prod img{width:100%;height:84px;object-fit:contain;display:block;margin-bottom:6px}
+.nota{font-size:14px !important;color:#4A6A7D !important}
+.boton-wa{display:inline-flex;align-items:center;gap:10px;align-self:flex-start;background:#25D366;color:#FFFFFF;text-decoration:none;font-weight:900;font-size:18px;padding:14px 22px;border-radius:999px;margin:8px 0 12px}
+.boton-wa:hover{filter:brightness(.95)}
+.ultima .ilus{background:var(--green)}
+
+.ilus.pend{color:#4A6A7D;font-size:15px;text-align:center;padding:24px;line-height:1.4}
+.ilus.foto{background:#FFFFFF}
+.escala{display:grid;gap:8px;margin:6px 0 12px}
+.paso{display:grid;grid-template-columns:46px 1fr;gap:12px;align-items:center;border:1px solid var(--linea);border-radius:14px;padding:10px 12px}
+.paso span{font-size:15px;line-height:1.35;color:#21485F}
+.paso b{display:block;color:var(--navy);font-size:17px}
+.vaso{width:34px;height:46px;border:2px solid var(--navy);border-radius:4px 4px 12px 12px;position:relative;overflow:hidden;background:#FFFFFF;margin:0 auto}
+.vaso i{position:absolute;left:0;right:0;bottom:0;background:var(--cel)}
+.aviso-p{background:#FFF6D6;color:#5A4A00;border-radius:12px;padding:10px 12px;font-size:15px !important}
+.comp{width:100%;border-collapse:collapse;font-size:16px;line-height:1.35;color:#21485F;margin:4px 0 0}
+.comp th,.comp td{padding:12px 8px;border-bottom:1px solid var(--linea);text-align:left;vertical-align:top}
+.comp thead th{font-size:16px;color:var(--navy);background:var(--suave)}
+.comp tbody th{color:var(--navy);font-weight:700}
+.comp td:last-child,.comp thead th:last-child{background:#EDF5E3}
+.prods{grid-template-columns:repeat(3,minmax(0,1fr))}
+.prods.dos{grid-template-columns:repeat(2,minmax(0,1fr))}
+.prods .prod img.lleno{object-fit:cover;border-radius:8px;height:130px}
+.prods.dos .prod img.lleno{height:170px}
+.ilus.pend{color:inherit}
+.portada .ilus.pend{color:#DCEFF6}
+
+.controles{display:flex;align-items:center;justify-content:center;gap:16px;margin-top:16px}
+.flecha{width:48px;height:48px;border-radius:999px;border:2px solid var(--navy);background:#FFFFFF;color:var(--navy);cursor:pointer;display:inline-flex;align-items:center;justify-content:center}
+.flecha:hover:not(:disabled),.flecha:focus-visible{background:var(--navy);color:#FFFFFF;outline:none}
+.flecha:disabled{opacity:.3;cursor:default}
+.puntos{display:flex;gap:8px}
+.punto{width:10px;height:10px;border-radius:999px;border:0;padding:0;background:#C7DCE4;cursor:pointer}
+.punto[aria-current="true"]{background:var(--navy);width:26px}
+.contador{font-size:14px;color:#4A6A7D;text-align:center;margin-top:8px}
+.legal{max-width:560px;margin:28px auto 0;font-size:14px;font-style:italic;color:#4A6A7D;text-align:center}
+@media (max-width:600px){
+  main{padding:16px 12px 48px}
+  .texto{padding:20px 20px 24px}
+  .lamina h2{font-size:25px}
+  .portada .texto h2{font-size:34px}
+}
+@media (prefers-reduced-motion: reduce){.pista{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="aviso">Propuesta de diseño para revisión interna</div>
+<header>
+  <div class="cab">
+    <a href="../../index.html" aria-label="Cuidamos tu herida: ir al inicio"><img src="../../assets/logo-cth.png" alt="Cuidamos tu herida"></a>
+    <a class="volver" href="../../index.html#aprende">← Aprende</a>
+  </div>
+</header>
+
+<main>
+  <p class="miga">Aprende · Apósitos</p>
+  <h1>¿Qué apósito usar en una herida?</h1>
+  <p class="entrada">Depende sobre todo de cuánto líquido tiene la herida y de si hay infección. Pasa las láminas para ver cuál suele usarse en cada caso.</p>
+
+  <section class="carrusel" aria-roledescription="carrusel" aria-label="Qué apósito usar en una herida">
+    <div class="pista" tabindex="0">
+
+      <article class="lamina portada" aria-roledescription="lámina" aria-label="1 de 8">
+        <div class="ilus"><img src="img/aposito-portada.jpg" alt="Manos con guantes colocando un apósito en un antebrazo" width="1200" height="900"></div>
+        <div class="texto">
+          <span class="etiqueta">Guía rápida</span>
+          <h2>¿Qué apósito <span>usar?</span></h2>
+          <p>Depende sobre todo del líquido de tu herida.</p>
+          <p class="desliza">Desliza para ver cuál se usa →</p>
+        </div>
+      </article>
+
+      <article class="lamina" aria-roledescription="lámina" aria-label="2 de 8">
+        <div class="texto">
+          <span class="etiqueta">Elige según tu herida</span>
+          <h2>¿Cuánto líquido tiene?</h2>
+          <div class="escala"><div class="paso"><div class="vaso" aria-hidden="true"><i style="height:6%"></i></div><span><b>Hidrogel</b>Seca o con muy poco líquido</span></div><div class="paso"><div class="vaso" aria-hidden="true"><i style="height:38%"></i></div><span><b>Hidrocoloide</b>Líquido leve a moderado, sin infección</span></div><div class="paso"><div class="vaso" aria-hidden="true"><i style="height:64%"></i></div><span><b>Espuma</b>Líquido leve a abundante, según el modelo</span></div><div class="paso"><div class="vaso" aria-hidden="true"><i style="height:88%"></i></div><span><b>Alginato o superabsorbente</b>Líquido moderado a abundante</span></div></div>
+          <p class="nota">El apósito correcto protege la herida, mantiene la humedad que necesita y se retira sin dañarla.</p>
+        </div>
+      </article>
+
+      <article class="lamina" aria-roledescription="lámina" aria-label="3 de 8">
+        <div class="texto">
+          <span class="etiqueta">Líquido leve a moderado</span>
+          <h2>Hidrocoloide</h2>
+          <p>Forma un gel que mantiene húmeda la herida. Se usa <strong>si no hay infección</strong>.</p>
+          <div class="prods dos"><a class="prod" href="../../productos.html?m=covalon&amp;f=covawound&amp;s=hydrocolloid-sin-borde"><img class="lleno" src="../../assets/productos/covawound-hydrocolloid-sin-borde-detalle-ambiente.jpg" alt="">CovaWound™ Hydrocolloid sin borde</a><a class="prod" href="../../productos.html?m=covalon&amp;f=covawound&amp;s=hydrocolloid-con-borde"><img class="lleno" src="../../assets/productos/covawound-hydrocolloid-con-borde-en-uso-ambiente.jpg" alt="">CovaWound™ Hydrocolloid con borde</a></div>
+          <p class="aviso-p">En úlceras del pie diabético, úsalo solo con la indicación de un especialista.</p>
+        </div>
+      </article>
+
+      <article class="lamina" aria-roledescription="lámina" aria-label="4 de 8">
+        <div class="texto">
+          <span class="etiqueta">Más líquido</span>
+          <h2>Espuma, alginato o superabsorbente</h2>
+          <p><strong>Espuma:</strong> leve a abundante, según el modelo. <strong>Alginato y superabsorbente:</strong> moderado a abundante.</p>
+          <div class="prods"><a class="prod" href="../../productos.html?m=covalon&amp;f=covawound&amp;s=silicone-con-borde"><img class="lleno" src="../../assets/productos/covawound-silicone-con-borde-ambiente.jpg" alt="">CovaWound™ Silicone</a><a class="prod" href="../../productos.html?m=covalon&amp;f=covawound&amp;s=alginate-sin-plata"><img class="lleno" src="../../assets/productos/covawound-alginate-sin-plata-ambiente.jpg" alt="">CovaWound™ Alginate</a><a class="prod" href="../../productos.html?m=covalon&amp;f=covawound&amp;s=super-absorbent"><img class="lleno" src="../../assets/productos/covawound-superabsorbent-5x7-5-en-uso-ambiente.jpg" alt="">CovaWound™ Super&shy;Absorbent</a></div>
+        </div>
+      </article>
+
+      <article class="lamina" aria-roledescription="lámina" aria-label="5 de 8">
+        <div class="texto">
+          <span class="etiqueta">Herida crónica</span>
+          <h2>¿Es crónica o no mejora?</h2>
+          <p>El apósito de <strong>colágeno</strong> suele usarse en heridas crónicas o que no mejoran.</p>
+          <p>Algunos apósitos llevan <strong>plata</strong>, que ayuda a controlar las bacterias.</p>
+          <div class="prods dos"><a class="prod" href="../../productos.html?m=covalon&amp;f=colactive-plus&amp;s=sin-plata"><img class="lleno" src="../../assets/productos/colactive-plus-sin-plata-ambiente.jpg" alt="">ColActive® PLUS</a><a class="prod" href="../../productos.html?m=covalon&amp;f=colactive-plus&amp;s=con-plata"><img class="lleno" src="../../assets/productos/colactive-plus-con-plata-ambiente.jpg" alt="">ColActive® PLUS Ag, con plata</a></div>
+          <p class="aviso-p">No se usan en quemaduras de tercer grado ni si hay alergia al colágeno. El que lleva plata, tampoco si hay alergia a la plata.</p>
+        </div>
+      </article>
+
+      <article class="lamina" aria-roledescription="lámina" aria-label="6 de 8">
+        <div class="ilus"><img src="img/aposito-equilibrio.jpg" alt="Especialista mostrando a un paciente el apósito que necesita" width="1200" height="900"></div>
+        <div class="texto">
+          <span class="etiqueta">Ten en cuenta</span>
+          <h2>No hay uno para todo</h2>
+          <ul>
+            <li>Una herida no siempre sana mejor «al aire»: necesita un <strong>equilibrio de humedad</strong>.</li>
+            <li>La indicación <strong>cambia</strong> a medida que la herida mejora.</li>
+            <li>Un especialista te dice cuál usar y <strong>cada cuánto cambiarlo</strong>.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="lamina" aria-roledescription="lámina" aria-label="7 de 8">
+        <div class="ilus"><img src="../consejos-en-caso-de-quemaduras/img/quemaduras-medico.jpg" alt="Médica con una lista de señales de alerta" loading="lazy"></div>
+        <div class="texto">
+          <span class="etiqueta alerta">Atención</span>
+          <h2>Consulta pronto si</h2>
+          <ul>
+            <li>El <strong>dolor aumenta</strong> después del primer día.</li>
+            <li>La piel está más <strong>roja, hinchada o caliente</strong>.</li>
+            <li>Sale <strong>pus</strong> o hay mal olor.</li>
+            <li>No mejora, o no ha cicatrizado después de <strong>21 a 28 días</strong>.</li>
+            <li>Tienes <strong>diabetes y una herida en el pie</strong>, aunque no te duela.</li>
+          </ul>
+          <p class="nota" style="margin-top:8px">Si tienes fiebre, o si el enrojecimiento se extiende rápido, busca atención médica el mismo día.</p>
+        </div>
+      </article>
+
+      <article class="lamina ultima" aria-roledescription="lámina" aria-label="8 de 8">
+<div class="ilus" aria-hidden="true">
+          <svg viewBox="0 0 400 300">
+            <rect width="400" height="300" fill="#84B953"/>
+            <circle cx="200" cy="150" r="92" fill="#FFFFFF" opacity=".25"/>
+            <circle cx="200" cy="150" r="66" fill="#FFFFFF"/>
+            <path d="M200 106a44 44 0 0 0-37.8 66.4L156 196l24.2-6.1A44 44 0 1 0 200 106z" fill="#25D366"/>
+            <path d="M182 136c2-4 5-4 7-1l4 8c1 2 0 4-2 6l-2 2c3 7 8 12 15 15l2-2c2-2 4-3 6-2l8 4c3 2 3 5-1 7-5 4-12 5-20 0-10-5-17-13-21-22-3-7-1-12 4-15z" fill="#FFFFFF"/>
+          </svg>
+        </div>
+        <div class="texto">
+          <span class="etiqueta">Estamos para ayudarte</span>
+          <h2>¿No sabes qué apósito usar?</h2>
+          <p>Te orientamos y, si hace falta, agendamos tu cita en la Unidad, a domicilio o por telemedicina.</p>
+          <a class="boton-wa" href="https://wa.me/584166181760?text=Hola%2C%20quiero%20agendar%20una%20cita%20(WEB-APRENDE-1)" target="_blank" rel="noopener">Escríbenos por WhatsApp</a>
+          <p class="nota">+58 416-618-1760</p>
+        </div>
+      </article>
+
+    </div>
+
+    <div class="controles">
+      <button class="flecha" type="button" data-ir="-1" aria-label="Lámina anterior"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
+      <div class="puntos" role="group" aria-label="Elegir lámina"></div>
+      <button class="flecha" type="button" data-ir="1" aria-label="Lámina siguiente"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+    </div>
+    <p class="contador" aria-live="polite"></p>
+  </section>
+
+  <p class="legal">Esta información es educativa y no sustituye la consulta con un profesional de la salud.</p>
+</main>
+
+<script>
+(function () {
+  var c = document.querySelector('.carrusel'); if (!c) return;
+  var pista = c.querySelector('.pista');
+  var laminas = Array.prototype.slice.call(pista.querySelectorAll('.lamina'));
+  var puntos = c.querySelector('.puntos');
+  var contador = c.querySelector('.contador');
+  var flechas = c.querySelectorAll('.flecha');
+  var actual = 0;
+  laminas.forEach(function (l, i) {
+    var b = document.createElement('button');
+    b.type = 'button'; b.className = 'punto'; b.setAttribute('aria-label', 'Lámina ' + (i + 1));
+    b.addEventListener('click', function () { ir(i); });
+    puntos.appendChild(b);
+  });
+  function ir(i) {
+    i = Math.max(0, Math.min(laminas.length - 1, i));
+    pista.scrollTo({ left: laminas[i].offsetLeft - pista.offsetLeft, behavior: 'smooth' });
+  }
+  function pintar() {
+    var i = Math.round(pista.scrollLeft / pista.clientWidth);
+    actual = Math.max(0, Math.min(laminas.length - 1, i));
+    Array.prototype.forEach.call(puntos.children, function (p, k) { p.setAttribute('aria-current', k === actual ? 'true' : 'false'); });
+    flechas[0].disabled = actual === 0;
+    flechas[1].disabled = actual === laminas.length - 1;
+    contador.textContent = (actual + 1) + ' de ' + laminas.length;
+  }
+  flechas.forEach(function (f) { f.addEventListener('click', function () { ir(actual + Number(f.getAttribute('data-ir'))); }); });
+  pista.addEventListener('keydown', function (e) {
+    if (e.key === 'ArrowRight') { e.preventDefault(); ir(actual + 1); }
+    if (e.key === 'ArrowLeft') { e.preventDefault(); ir(actual - 1); }
+  });
+  var t; pista.addEventListener('scroll', function () { clearTimeout(t); t = setTimeout(pintar, 60); });
+  window.addEventListener('resize', pintar);
+  pintar();
+})();
+</script>
+</body>
+</html>

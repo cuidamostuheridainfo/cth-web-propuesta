@@ -1,5 +1,7 @@
 # Artículo de quemaduras en carrusel (21 dic 2026)
 
+> 29 dic 2026: el carrusel (página e ilustraciones) está en `aprende/consejos-en-caso-de-quemaduras/`, enlazado desde «Aprende» en el inicio. Aquí quedan los prompts.
+
 Maqueta del artículo «¿Qué ponerse en una quemadura por fuegos artificiales?» (ruta que se conserva: `/blogs/aprenda-mas/consejos-en-caso-de-quemaduras`), en formato carrusel, para mostrársela a la Dra. Milagros. Pedido de Jenny.
 
 - `index.html`: la maqueta. Ocho láminas; el texto de cada una va en HTML (no dentro de la imagen), para que Google lo lea, se pueda ampliar y se corrija sin rehacer la imagen.

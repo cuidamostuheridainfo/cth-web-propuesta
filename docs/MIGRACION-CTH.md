@@ -44,6 +44,10 @@ Exportación de 16 meses (fuera del repositorio: `Documents\CTH WEB\linea-base-s
 - **Cuatro direcciones con clics fuera del mapa del sitio**, agregadas al inventario (`Por decidir`).
 - **Fragmentos de productos:** 958 de los 2.702 clics vienen de los resultados con precio de Shopify. Las páginas de producto del sitio nuevo deben llevar datos estructurados de producto (precio y disponibilidad) para no perderlos.
 
+## Artículos ya hechos en la propuesta (29 dic)
+
+`aprende/consejos-en-caso-de-quemaduras/`, `aprende/que-aposito-usar-en-una-herida/` y `aprende/diferencia-entre-aposito-y-gasa/`: al migrar pasan a `/blogs/aprenda-mas/<slug>`, sin redirección. El texto de «¿Qué es un apósito?» (`diferencias-aposito-gasa`) está aprobado y falta su página.
+
 ## Qué falta para cerrar el mapa
 
 1. **Search Console:** visitas exportadas y analizadas el 8 dic (arriba). Faltan las decisiones de Jenny y revisar los enlaces externos (informe «Enlaces» de Search Console).

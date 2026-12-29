@@ -8,7 +8,9 @@ Material de trabajo para las fotos de los productos que vende CTH (por ahora, Co
 |---|---|
 | `marcas/covalon.json` | Perfil de marca de Covalon: colores, tono, palabras prohibidas, estilo visual, lo que se evita y las decisiones de Jenny. Se lee y se aplica en cada foto de Covalon. |
 | `2026-12-21-consulta-fisiatria/` | Consulta de fisiatría: una fisiatra mide con un goniómetro la movilidad de la rodilla de un paciente con una cicatriz vieja (ejemplo: reel del Dr. Carlos Blanca); prompt y resultado. |
-| `2026-12-21-articulo-quemaduras-carrusel/` | Maqueta del artículo de quemaduras por pólvora en formato carrusel, con seis ilustraciones nuevas de Magnific y sus prompts. |
+| `2026-12-23-articulo-que-aposito-usar-carrusel/` | Prompts de las ilustraciones del artículo «¿Qué apósito usar en una herida?»; la página está en `aprende/que-aposito-usar-en-una-herida/`. |
+| `2026-12-23-articulo-gasa-y-aposito-carrusel/` | Prompts de las ilustraciones del artículo «¿Cuál es la diferencia entre una gasa y un apósito?»; la página está en `aprende/diferencia-entre-aposito-y-gasa/`. |
+| `2026-12-21-articulo-quemaduras-carrusel/` | Prompts de las seis ilustraciones del artículo de quemaduras; la página está en `aprende/consejos-en-caso-de-quemaduras/` (el `index.html` de aquí solo redirige). |
 | `2026-12-16-producto-covawound-silicone-con-borde-lite/` | CovaWound Silicone con borde Lite: colocándose en la espalda de una mujer boca abajo (sin rostro, sin herida); referencia, prompt y resultado. |
 | `2026-12-16-producto-covawound-silicone-sin-borde/` | CovaWound Silicone sin borde: en uso sobre la espinilla, pierna completa (sin herida); referencias, prompt y resultado. |
 | `2026-12-16-producto-covawound-hydrocolloid-sin-borde/` | CovaWound Hydrocolloid sin borde: colocándose sobre una quemadura leve del antebrazo (primera foto con herida a la vista, decisión de Jenny); la del codo, descartada; referencias de Shopify, prompts y resultados. |

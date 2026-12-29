@@ -209,3 +209,14 @@
 - Créditos de Magnific gastados el 21 dic: 945 (seis ilustraciones del carrusel, 810; foto de Fisiatría, 135). Todo con su prompt en `trabajo/`.
 - Queda abierto, en `PENDIENTES.md`: validación de la Dra. Milagros (artículos cortos y carrusel de quemaduras, textos nuevos de Fisiatría); decisión de Jenny sobre «¿Qué es un apósito?» (propio, como el 9 dic, o unido a «¿Qué apósito usar en una herida?»); carruseles de los otros dos artículos; permiso para usar el reel del Dr. Carlos Blanca; invitación al canal de YouTube; fotos originales de los casos de biopolímeros y úlcera sacra.
 - Nada de estos días afecta a las otras marcas: no hay entrada nueva en el Registro de cambios del plan común.
+
+## 23 dic 2026 (sesión nueva) y 29 dic 2026 (cierre)
+
+- Ritual de inicio: repositorio limpio en `1ad6e98`; nada nuevo del grupo que afecte a CTH.
+- Shopify (sitio actual), en el Chrome de Jenny y con su aprobación: nombre y cédula de la paciente retirados del caso de biopolímeros, y descripción para Google escrita. Search Console: «Borrar fragmento» y «Solicitar indexación» para ese caso y para «Casos Clínicos de Éxito», cuya copia en Google también los tenía. Comprobado el 29 dic: las dos solicitudes aparecen como «Borrada», último rastreo el 23 dic, sin la cédula.
+- Jenny confirma que la Dra. Milagros ya aprobó los casos y todos los artículos, y que «¿Qué es un apósito?» queda como artículo propio.
+- Carruseles de «¿Qué apósito usar en una herida?» y «¿Cuál es la diferencia entre una gasa y un apósito?», con cinco ilustraciones de Magnific (675 créditos, aprobados; todas a la primera). Ajuste del mensaje de WhatsApp del de quemaduras.
+- 29 dic: los tres artículos pasan de `trabajo/` a `aprende/<slug>/` y quedan enlazados desde «Aprende» en el inicio. Probado a 1280 y 390 px, sin errores.
+- Inventario SEO: los 11 casos clínicos pasan de «Por decidir» a «Conservar» (decisión del 9 dic, que no se había pasado a la tabla).
+- Siguen esperando: validación de Fisiatría, permiso del reel del Dr. Carlos Blanca, invitación al canal de YouTube, fotos originales de los dos casos y respuestas del comité (7, 8, 12, 14 y 16).
+- Nada de esto afecta a las otras marcas: no hay entrada nueva en el Registro de cambios del plan común.

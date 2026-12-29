@@ -348,3 +348,12 @@ Reemplaza, solo para los productos, «la web no vende ni muestra precios» (11 n
 - **Carrito en el encabezado (21 dic, Jenny):** para que se sepa que se puede comprar en línea. Por ahora lleva a `pedido.html`, que envía el pedido por WhatsApp (la web no cobra). Muestra cuántos productos hay en el pedido.
 - **Casos de éxito de otros centros (21 dic):** cuando parte del tratamiento la hizo otro servicio (como la cirugía plástica en el caso de biopolímeros), el texto lo dice; no se presenta el resultado como solo de CTH. **«Historias reales» en una fila con flechas (Jenny, 21 dic; reemplaza la rejilla):** como los videos, los casos se pasan con flechas o con el dedo y no se apilan en el teléfono. Tres a la vista en computadora, dos en tableta y uno en teléfono (se asoma el borde del siguiente). Las flechas se ocultan si todos caben.
 - **Cabecera fija (21 dic, Jenny):** la cabecera de CTH (logo, menú y carrito) queda siempre visible al desplazarse, sobre todo por el teléfono; tocar el logo lleva al inicio. La barra del grupo no queda fija.
+
+## Artículos de «Aprende» y casos (23 y 29 dic 2026, Jenny)
+
+- **Aprobaciones:** los casos y todos los artículos, los de la página actual y los de la nueva, están evaluados y aprobados por la Dra. Milagros. No se le vuelven a enviar. Los textos nuevos de Fisiatría (21 dic) no son un artículo y siguen pendientes.
+- **Permiso de los pacientes:** se usan sus casos sin exponer sus nombres.
+- **«¿Qué es un apósito?» queda como artículo propio** (se reconfirma lo del 9 dic).
+- **«Aprende» en el inicio:** tres artículos en carrusel, en este orden: quemaduras por fuegos artificiales, qué apósito usar y diferencia entre gasa y apósito. Reemplazan las tres tarjetas anteriores.
+- **Los artículos viven en `aprende/<slug>/`,** con el slug del blog actual, para que la ruta se conserve al migrar.
+- **Datos personales en el sitio actual:** si aparece el nombre o la cédula de un paciente en Shopify, se corrige de inmediato, con aprobación de Jenny, sin esperar a la migración; y se pide a Google que borre el fragmento y vuelva a leer la página.

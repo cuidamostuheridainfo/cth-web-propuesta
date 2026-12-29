@@ -64,18 +64,18 @@ página	/pages/presentes-en-hospitales-clinicas	Presentes en más de 50 Hospital
 página	/pages/servicio-de-atencion-de-heridas-a-domicilio	Servicio de atención de heridas a domicilio en Caracas	301	/atencion-domiciliaria	Propuesto	Equivalente directo
 página	/pages/testimonios	Testimonios	301	/#historias	Propuesto	Equivale a la portada para Google; revisar con Search Console
 página	/pages/eventos	Eventos	301	/#cumbre	Propuesto	Equivale a la portada para Google; revisar con Search Console
-página	/pages/casos-clinicos-de-exito	Úlcera varicosa en miembro inferior derecho	Por decidir		Requiere decisión	Caso clínico: conservar, redirigir o retirar (D6)
-página	/pages/casos-clinicos-de-exito-1	Casos Clínicos de Éxito	Por decidir		Requiere decisión	Caso clínico: conservar, redirigir o retirar (D6)
-página	/pages/caso-ulcera-venosa-en-cara-anterior-de-pierna-derecha	Úlcera Venosa en cara anterior de pierna derecha	Por decidir		Requiere decisión	Caso clínico: conservar, redirigir o retirar (D6)
+página	/pages/casos-clinicos-de-exito	Úlcera varicosa en miembro inferior derecho	Conservar	/pages/casos-clinicos-de-exito	Decidido	9 dic: se conserva, editado (D6)
+página	/pages/casos-clinicos-de-exito-1	Casos Clínicos de Éxito	Conservar	/pages/casos-clinicos-de-exito-1	Decidido	9 dic: se conserva, editado (D6)
+página	/pages/caso-ulcera-venosa-en-cara-anterior-de-pierna-derecha	Úlcera Venosa en cara anterior de pierna derecha	Conservar	/pages/caso-ulcera-venosa-en-cara-anterior-de-pierna-derecha	Decidido	9 dic: se conserva, editado (D6)
 página	/pages/colactive-plus	ColActive Plus	301	/productos	Depende	ColActive Plus sin plata no tiene ficha; depende del catálogo (D3)
-página	/pages/ulcera-por-presion-en-gluteo-izquierdo	Úlcera por presión en glúteo Izquierdo	Por decidir		Requiere decisión	Caso clínico: conservar, redirigir o retirar (D6)
-página	/pages/ulcera-por-presion-isquiatica-cronica-grado-ii	Úlcera por presión isquiática crónica grado II	Por decidir		Requiere decisión	Caso clínico: conservar, redirigir o retirar (D6)
-página	/pages/ulcera-por-presion-sacra-y-testicular	Úlcera por presión sacra y testicular	Por decidir		Requiere decisión	Caso clínico: conservar, redirigir o retirar (D6)
-página	/pages/upp-isquiatica-derecha-grado-iv	UPP isquiática derecha grado IV	Por decidir		Requiere decisión	Caso clínico: conservar, redirigir o retirar (D6)
-página	/pages/ulcera-por-presion-sacra-grado-iv	Úlcera por presión sacra grado IV	Por decidir		Requiere decisión	Caso clínico: conservar, redirigir o retirar (D6)
-página	/pages/quemadura-3er-grado	Quemadura de Tercer Grado	Por decidir		Requiere decisión	Caso clínico: conservar, redirigir o retirar (D6)
-página	/pages/ulcera-venosa-en-mid-grado-4	Úlcera venosa en MID grado 4	Por decidir		Requiere decisión	Caso clínico: conservar, redirigir o retirar (D6)
-página	/pages/heridas-gluteas-bilateral-abiertas-dehiscente	Heridas glúteas bilateral abiertas dehiscente	Por decidir		Requiere decisión	Caso clínico: conservar, redirigir o retirar (D6)
+página	/pages/ulcera-por-presion-en-gluteo-izquierdo	Úlcera por presión en glúteo Izquierdo	Conservar	/pages/ulcera-por-presion-en-gluteo-izquierdo	Decidido	9 dic: se conserva, editado (D6)
+página	/pages/ulcera-por-presion-isquiatica-cronica-grado-ii	Úlcera por presión isquiática crónica grado II	Conservar	/pages/ulcera-por-presion-isquiatica-cronica-grado-ii	Decidido	9 dic: se conserva, editado (D6)
+página	/pages/ulcera-por-presion-sacra-y-testicular	Úlcera por presión sacra y testicular	Conservar	/pages/ulcera-por-presion-sacra-y-testicular	Decidido	9 dic: se conserva, editado (D6)
+página	/pages/upp-isquiatica-derecha-grado-iv	UPP isquiática derecha grado IV	Conservar	/pages/upp-isquiatica-derecha-grado-iv	Decidido	9 dic: se conserva, editado (D6)
+página	/pages/ulcera-por-presion-sacra-grado-iv	Úlcera por presión sacra grado IV	Conservar	/pages/ulcera-por-presion-sacra-grado-iv	Decidido	9 dic: se conserva, editado (D6)
+página	/pages/quemadura-3er-grado	Quemadura de Tercer Grado	Conservar	/pages/quemadura-3er-grado	Decidido	9 dic: se conserva, editado (D6)
+página	/pages/ulcera-venosa-en-mid-grado-4	Úlcera venosa en MID grado 4	Conservar	/pages/ulcera-venosa-en-mid-grado-4	Decidido	9 dic: se conserva, editado (D6)
+página	/pages/heridas-gluteas-bilateral-abiertas-dehiscente	Heridas glúteas bilateral abiertas dehiscente	Conservar	/pages/heridas-gluteas-bilateral-abiertas-dehiscente	Decidido	9 dic: se conserva, editado (D6)
 página	/pages/unidad-cuidado-avanzado-de-heridas	Unidad Cuidado Avanzado de Heridas	301	/unidad	Propuesto	Equivalente directo
 producto	/	Cuidamos tus heridas	Conservar	/	Decidido	Portada
 producto	/products/covalon-colactive-ag-aposito-alginato-plata	Covalon | ColActive® Plus Ag | 5 en 1: Apósito de Matriz de Colágeno,	Conservar	/products/covalon-colactive-ag-aposito-alginato-plata	Depende	Ficha en la propuesta: colactive-plus-ag. Página estática en esta misma ruta o 301 a la ficha (D1)
