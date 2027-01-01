@@ -137,7 +137,54 @@ html{scroll-padding-top:100px}
 </div>
 </section>
 
-<section id="empresas" aria-labelledby="empresas-t" style="background: #FFFFFF; scroll-margin-top: 16px;">
+<!-- BENEFICIOS, como preguntas de quien decide (1 ene 2027, idea de Jenny): un gerente y una aseguradora. Cada una: el problema y cómo ayuda CTH.
+Solo servicios y modelos que ya están en esta página. Sin cifras ni promesas clínicas; no se dice que un convenio sea un seguro (medicina prepagada, ver PENDIENTES.md). -->
+<style>
+.dec{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;align-items:start}
+.dec-col{padding:30px 28px 18px;border-radius:20px;background:#F6F7F7}
+.dec-rot{margin:0;font-size:14px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#167E89}
+.dec-col h3{margin:6px 0 12px;font-size:23px;line-height:1.25;font-weight:700;color:#013451}
+.dec-gana{margin:0 0 10px;padding:14px 16px;border-radius:12px;background:#E3F1D5;color:#013451;font-size:16px;line-height:1.5}
+.dec-col details{border-top:1px solid #D4E0E4}.dec-gana + details{border-top:0}
+.dec-col summary{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:64px;padding:8px 0;font-size:18px;line-height:1.35;font-weight:700;color:#013451}
+.dec-col summary::after{content:"+";flex:none;width:30px;height:30px;border-radius:999px;background:#FFFFFF;border:1px solid #C9D9DE;color:#167E89;font-size:20px;line-height:28px;text-align:center}
+.dec-col details[open] summary::after{content:"−"}
+.dec-col summary:focus-visible{outline:3px solid #00A0D0;outline-offset:2px;border-radius:8px}
+.dec-col details div{padding:0 46px 16px 0}.dec-col details p{margin:0 0 10px;font-size:16px;line-height:1.55;color:#514C4C}.dec-col details strong{color:#013451}
+@media (max-width:900px){.dec{grid-template-columns:minmax(0,1fr)}.dec-col{padding:24px 20px 12px}.dec-col details div{padding-right:0}}
+</style>
+<section aria-labelledby="benef-t" style="background: #FFFFFF;">
+<div style="max-width: 1200px; margin: 0 auto; padding: 72px 24px; display: flex; flex-direction: column; gap: 32px;">
+<div style="display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center;">
+<h2 id="benef-t" style="margin: 0; font-size: 32px; line-height: 1.2; font-weight: 700;">Lo que gana <em style="color: #00A0D0;">la organización</em></h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #514C4C; max-width: 680px;">Las preguntas que se hace quien toma la decisión, y cómo podemos ayudar.</p>
+</div>
+<div class="dec">
+<div class="dec-col">
+<p class="dec-rot">Empresas</p>
+<h3>Si diriges una empresa</h3>
+<p class="dec-gana"><strong>Lo que ganas:</strong> menos imprevistos, un costo acordado y un beneficio real para tu gente.</p>
+<details open><summary>¿Cuánto me cuesta que un trabajador falte por una herida?</summary><div><p><strong>El problema.</strong> No es solo el reposo. También es el turno que hay que cubrir y el trabajo que se atrasa.</p><p><strong>Cómo te ayudamos.</strong> Atendemos cortes, quemaduras y heridas en la sede, a domicilio o por telemedicina, y damos seguimiento hasta el cierre del tratamiento.</p></div></details>
+<details><summary>Si alguien se corta o se quema hoy, ¿a dónde lo mando?</summary><div><p><strong>El problema.</strong> Sin un plan, se pierde tiempo buscando quién lo atiende y cuánto va a costar.</p><p><strong>Cómo te ayudamos.</strong> Tu empresa tiene un contacto dedicado y un canal prioritario, así que tu equipo sabe a quién escribir. Si es una emergencia, primero va al centro de emergencias más cercano.</p></div></details>
+<details><summary>¿Cómo controlo un gasto que nunca sé cuándo llega?</summary><div><p><strong>El problema.</strong> Cada accidente aparece como un imprevisto en el presupuesto.</p><p><strong>Cómo te ayudamos.</strong> Contratas un paquete de servicios con un costo acordado desde el inicio y recibes un reporte de lo que se usó.</p></div></details>
+<details><summary>¿Qué beneficio le ofrezco a mi gente si una póliza para todos no me alcanza?</summary><div><p><strong>El problema.</strong> Tu personal valora que la empresa cuide su salud, pero un seguro colectivo no siempre cabe en el presupuesto.</p><p><strong>Cómo te ayudamos.</strong> Un convenio le da a tu personal atención especializada con tarifa preferencial. No es un seguro ni lo sustituye: es un beneficio concreto que puedes ofrecer.</p></div></details>
+<details><summary>¿Cómo evito que vuelva a pasar?</summary><div><p><strong>El problema.</strong> Atender el accidente resuelve el caso, pero no el riesgo.</p><p><strong>Cómo te ayudamos.</strong> Hacemos jornadas de prevención en tu empresa sobre el cuidado de heridas y quemaduras.</p></div></details>
+</div>
+<div class="dec-col">
+<p class="dec-rot">Aseguradoras</p>
+<h3>Si trabajas en una aseguradora</h3>
+<p class="dec-gana"><strong>Lo que ganas:</strong> una tarifa acordada por caso y un equipo especializado que le da seguimiento.</p>
+<details open><summary>¿Por qué una herida pequeña termina en un caso costoso?</summary><div><p><strong>El problema.</strong> Una herida que no se atiende bien puede complicarse y necesitar más consultas, más tratamientos o una hospitalización.</p><p><strong>Cómo te ayudamos.</strong> La atiende un equipo especializado desde el inicio, con controles para detectar a tiempo si algo no va bien.</p></div></details>
+<details><summary>¿Cómo sé cuánto va a costar cada caso?</summary><div><p><strong>El problema.</strong> Con curaciones sueltas en lugares distintos, es difícil prever el gasto.</p><p><strong>Cómo te ayudamos.</strong> Acordamos una tarifa por caso antes de empezar.</p></div></details>
+<details><summary>¿Quién me dice cómo va el asegurado?</summary><div><p><strong>El problema.</strong> Después de la primera atención, puede ser difícil saber cómo sigue el caso.</p><p><strong>Cómo te ayudamos.</strong> Le damos seguimiento hasta el cierre del tratamiento y coordinamos contigo los reportes, con la autorización del asegurado.</p></div></details>
+<details><summary>¿Qué hace diferente a mi póliza?</summary><div><p><strong>El problema.</strong> Las coberturas se parecen. Lo que el asegurado recuerda es cómo lo atendieron.</p><p><strong>Cómo te ayudamos.</strong> Tu asegurado recibe atención especializada en nuestras sedes, en su casa o por telemedicina.</p></div></details>
+</div>
+</div>
+<a href="#propuesta" style="align-self: center; display: inline-flex; align-items: center; min-height: 52px; padding: 0 30px; border-radius: 999px; background: #84B953; color: #013451; font-weight: 700; font-size: 17px; text-decoration: none;">Solicitar una propuesta</a>
+</div>
+</section>
+
+<section id="empresas" aria-labelledby="empresas-t" style="background: #F6F7F7; scroll-margin-top: 16px;">
 <div style="max-width: 1200px; margin: 0 auto; padding: 64px 24px; display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-start;">
 <div style="flex: 1 1 380px; display: flex; flex-direction: column; gap: 12px;">
 <p style="margin: 0; font-size: 14px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #167E89;">Empresas</p>
@@ -148,18 +195,18 @@ html{scroll-padding-top:100px}
 </div>
 </section>
 
-<section id="aseguradoras" aria-labelledby="aseguradoras-t" style="background: #F6F7F7; scroll-margin-top: 16px;">
+<section id="aseguradoras" aria-labelledby="aseguradoras-t" style="background: #FFFFFF; scroll-margin-top: 16px;">
 <div style="max-width: 1200px; margin: 0 auto; padding: 64px 24px; display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-start;">
 <div style="flex: 1 1 380px; display: flex; flex-direction: column; gap: 12px;">
 <p style="margin: 0; font-size: 14px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #167E89;">Aseguradoras</p>
 <h2 id="aseguradoras-t" style="margin: 0; font-size: 30px; line-height: 1.2; font-weight: 700;">Manejo especializado de los casos de heridas</h2>
-<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #514C4C;">Atención especializada para sus asegurados, con coordinación administrativa y reportes de evolución.</p>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #514C4C;">Atención especializada para sus asegurados, con coordinación administrativa y reportes de evolución, siempre con la autorización del asegurado.</p>
 </div>
 <ul style="flex: 1 1 420px; margin: 0; padding: 28px; list-style: none; border-radius: 18px; background: #FFFFFF; border: 1px solid #DCE6EA; display: flex; flex-direction: column; gap: 14px;"><li style="display: flex; gap: 10px; align-items: flex-start; font-size: 16px; line-height: 1.5; color: #514C4C;"><span aria-hidden="true" style="color: #84B953; font-weight: 700;">✓</span><span>Atención en nuestras sedes, a domicilio y por telemedicina.</span></li><li style="display: flex; gap: 10px; align-items: flex-start; font-size: 16px; line-height: 1.5; color: #514C4C;"><span aria-hidden="true" style="color: #84B953; font-weight: 700;">✓</span><span>Seguimiento de cada caso hasta el cierre del tratamiento.</span></li><li style="display: flex; gap: 10px; align-items: flex-start; font-size: 16px; line-height: 1.5; color: #514C4C;"><span aria-hidden="true" style="color: #84B953; font-weight: 700;">✓</span><span>Convenio con tarifa por caso. [Condiciones por definir con CTH]</span></li></ul>
 </div>
 </section>
 
-<section id="instituciones" aria-labelledby="instituciones-t" style="background: #FFFFFF; scroll-margin-top: 16px;">
+<section id="instituciones" aria-labelledby="instituciones-t" style="background: #F6F7F7; scroll-margin-top: 16px;">
 <div style="max-width: 1200px; margin: 0 auto; padding: 64px 24px; display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-start;">
 <div style="flex: 1 1 380px; display: flex; flex-direction: column; gap: 12px;">
 <p style="margin: 0; font-size: 14px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #167E89;">Instituciones</p>
@@ -170,7 +217,7 @@ html{scroll-padding-top:100px}
 </div>
 </section>
 
-<section id="clinicas" aria-labelledby="clinicas-t" style="background: #F6F7F7; scroll-margin-top: 16px;">
+<section id="clinicas" aria-labelledby="clinicas-t" style="background: #FFFFFF; scroll-margin-top: 16px;">
 <div style="max-width: 1200px; margin: 0 auto; padding: 64px 24px; display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-start;">
 <div style="flex: 1 1 380px; display: flex; flex-direction: column; gap: 12px;">
 <p style="margin: 0; font-size: 14px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #167E89;">Aliados clínicos</p>
@@ -197,19 +244,7 @@ html{scroll-padding-top:100px}
 <div style="padding: 26px; border-radius: 16px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.2); display: flex; flex-direction: column; gap: 8px;"><span style="font-size: 19px; font-weight: 700;">Programas de prevención</span><span style="font-size: 15px; line-height: 1.5; color: #D4E7EE;">Jornadas y charlas en la organización sobre el cuidado de heridas y quemaduras.</span></div>
 <div style="padding: 26px; border-radius: 16px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.2); display: flex; flex-direction: column; gap: 8px;"><span style="font-size: 19px; font-weight: 700;">Convenios con aseguradoras</span><span style="font-size: 15px; line-height: 1.5; color: #D4E7EE;">Atención de los casos de heridas de sus asegurados con una tarifa acordada.</span></div>
 </div>
-<p style="margin: 0; text-align: center; font-size: 15px; line-height: 1.6; color: #D4E7EE;">La organización recibe un reporte de uso, nunca diagnósticos ni datos clínicos de las personas atendidas.</p>
-</div>
-</section>
-
-<!-- BENEFICIOS -->
-<section aria-labelledby="benef-t" style="background: #FFFFFF;">
-<div style="max-width: 1200px; margin: 0 auto; padding: 72px 24px; display: flex; flex-direction: column; gap: 28px;">
-<h2 id="benef-t" style="margin: 0; font-size: 32px; line-height: 1.2; font-weight: 700; text-align: center;">Lo que gana <em style="color: #00A0D0;">la organización</em></h2>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px;">
-<div style="padding: 26px; border-radius: 16px; background: #F6F7F7; display: flex; flex-direction: column; gap: 8px;"><span style="font-size: 19px; font-weight: 700;">[Beneficio 1]</span><span style="font-size: 15px; line-height: 1.5; color: #514C4C;">[Texto por definir con CTH]</span></div>
-<div style="padding: 26px; border-radius: 16px; background: #F6F7F7; display: flex; flex-direction: column; gap: 8px;"><span style="font-size: 19px; font-weight: 700;">[Beneficio 2]</span><span style="font-size: 15px; line-height: 1.5; color: #514C4C;">[Texto por definir con CTH]</span></div>
-<div style="padding: 26px; border-radius: 16px; background: #F6F7F7; display: flex; flex-direction: column; gap: 8px;"><span style="font-size: 19px; font-weight: 700;">[Beneficio 3]</span><span style="font-size: 15px; line-height: 1.5; color: #514C4C;">[Texto por definir con CTH]</span></div>
-</div>
+<p style="margin: 0; text-align: center; font-size: 15px; line-height: 1.6; color: #D4E7EE;">Las empresas e instituciones reciben un reporte de uso, nunca diagnósticos ni datos clínicos de las personas atendidas. Las aseguradoras reciben reportes de evolución solo con la autorización del asegurado.</p>
 </div>
 </section>
 

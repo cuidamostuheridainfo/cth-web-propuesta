@@ -214,7 +214,7 @@ Se envió el 19 nov con la planilla en Excel. Los puntos 1 a 9 están en la plan
 | Fisiatría | Si hay sesiones a domicilio o por telemedicina; foto de una sesión |
 | Prevención de complicaciones | Otros casos en los que aplica la prevención; uso del láser y de la ecografía en la prevención; foto |
 | Cuidamos tu piel | Tratamientos y beneficios del láser en cosmetología; dermatóloga; otros tratamientos de cosmetología; qué incluyen los péptidos y cómo se indican; si siguen «cicatrices y marcas» y «colágeno»; fecha de apertura; foto |
-| Corporativo e instituciones | Beneficios y lo que se busca lograr (Daniel lo va a enviar); condiciones con aseguradoras; modalidades para instituciones; alcance de la capacitación a hospitales y clínicas |
+| Corporativo e instituciones | ~~Beneficios~~ (1 ene 2027: escritos como preguntas; que Daniel los revise); condiciones con aseguradoras; modalidades para instituciones; alcance de la capacitación a hospitales y clínicas |
 
 ## Corporativo (9 nov)
 
