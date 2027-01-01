@@ -103,7 +103,7 @@ Sheet de Claude «CTH · Preguntas pendientes para la página web (15 dic)»: ht
 ## Videos de Instagram en la web (15 dic)
 
 Selección en `DECISIONES-VIGENTES.md` (15 dic). Siguen:
-- **Subir los siete reels como Shorts y agregarlos a la lista «Web»:** desde el 17 dic lo hace Jenny (CTH dio acceso al canal). Falta que CTH invite a `ethicalshields@gmail.com` como Editor (limitado) para entrar sin los códigos de sus teléfonos (mensaje enviado por WhatsApp). Cuando estén, colocarlos con su portada y su título, y subir también el video de la unidad (`Documents\CTH WEB\videos`).
+- **Videos en las páginas: seis de siete, colocados el 1 ene 2027** (en el canal desde el 17 al 20 dic): Unidad `XhJzf1nlKQw`, Atención domiciliaria `E93d7P_AznU`, Telemedicina `-Uj5npVzquk` y Prevención `O4ZrmOwYPjQ` (cirugía), `-BpbHFuXS1M` (pie diabético) y `v45PsD408D8` (úlceras por presión); los dos últimos, con aviso. **Falta** el del alginato con plata o sin plata, que no está en el canal. Ninguno está en la lista «Web» de YouTube: no salen en «Aprende» hasta que se agreguen.
 - ~~**Confirmación del comité:** pregunta 6 de la tabla.~~ **17 dic:** «sí» en la tabla.
 - **Campo de video en `assets/productos.js`** para el video del alginato (los dos CovaWound™ Alginate): por hacer al colocarlo.
 - **Escleroterapia y cicatrices:** el comité confirmó el 21 dic que se hacen hoy en la Unidad; falta decidir dónde van y su texto (ver arriba). **En espera:** caso de éxito del 14 oct (herida visible y especialidades no publicadas; los dos casos de la Dra. Milagros van primero).
@@ -153,7 +153,7 @@ Selección en `DECISIONES-VIGENTES.md` (15 dic). Siguen:
 
 ## Unidad (14 dic)
 
-- **Videos «Cómo llegar»:** CTH envía los originales de San Bernardino y Altamira (ver «Video guía a cada sede»).
+- **Videos «Cómo llegar»:** CTH envía los originales de San Bernardino y Altamira (ver «Video guía a cada sede»). **1 ene 2027:** Altamira ya abre su reel de Instagram (`DcuV2ncJjlr`); falta el enlace de San Bernardino. Con los originales, se verán dentro de la página.
 - **Láser:** cuando CTH avise que está armado, quitar «Próximamente» de la sección del láser de Unidad y revisar los textos con la Dra. Milagros (¿Para qué sirve?: várices y cuidado de la piel todavía no tienen texto validado).
 - **Avisar a la Dra. Milagros** de los dos cambios en sus textos: «ecografía Doppler» en la pregunta frecuente y el láser en «Próximamente» en Unidad. **15 dic:** va en la tabla de preguntas (pregunta 5).
 - ~~**Enfermera Carmen:** Jenny pide a CTH su pieza (foto), su nombre completo y, si se publican, sus días y horario. Va en «Cuidado de heridas», con «Enfermería» y sin especialidad médica. No es la Carmen que atiende los correos de Shopify, salvo que CTH diga lo contrario.~~ **Cerrado el 1 ene 2027:** llegó su pieza (Carmen Ayala) y está en Unidad.

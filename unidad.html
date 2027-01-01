@@ -93,6 +93,7 @@ html{scroll-padding-top:100px}
 .laser-d { font-size: 15px; line-height: 1.6; color: #024448; }
 .laser-l { margin: 0; padding-left: 20px; font-size: 15px; line-height: 1.7; color: #024448; }
 .laser-l a { color: #167E89; font-weight: 700; }
+.llegar-ig{position:absolute;inset:0;display:block}.llegar-ig img{width:100%;height:100%;object-fit:cover;display:block}.llegar-play{position:absolute;left:50%;top:50%;width:54px;height:54px;margin:-27px 0 0 -27px;border-radius:999px;background:rgba(1,52,81,.82);display:flex;align-items:center;justify-content:center}.llegar-ig:focus-visible{outline:3px solid #00A0D0;outline-offset:-3px}
 </style>
 <link rel="stylesheet" href="assets/grupo.css">
 </head>
@@ -135,10 +136,11 @@ html{scroll-padding-top:100px}
 </div>
 </div>
 <!-- CÓMO LLEGAR (14 dic, Jenny): dos videos verticales de CTH, uno por sede. Se quedan en pausa y no se descargan hasta que la persona toca reproducir (preload="none").
-     Mientras llegan los archivos originales, cada video muestra una foto de la Unidad como portada y no reproduce nada. Al llegar: agregar <source src="assets/como-llegar-....mp4" type="video/mp4">, poner de portada un cuadro del propio video y quitar «[video pendiente]». -->
+     Mientras llegan los archivos originales, cada video muestra una foto de la Unidad como portada y no reproduce nada. Al llegar: agregar <source src="assets/como-llegar-....mp4" type="video/mp4">, poner de portada un cuadro del propio video y quitar «[video pendiente]».
+     1 ene 2027: Altamira abre el reel de Instagram mientras llega su archivo original; San Bernardino espera el enlace. -->
 <div style="flex: 1 1 300px; min-width: 0; max-width: 560px; height: 420px; display: flex; gap: 12px;">
 <figure class="llegar" id="llegar-san-bernardino" style="margin: 0; flex: 1 1 0; min-width: 0; height: 100%;"><video controls playsinline preload="none" poster="assets/tira-consultorio.webp" aria-label="Video: cómo llegar a la sede San Bernardino"></video><figcaption>Cómo llegar<strong>San Bernardino</strong><span>[video pendiente]</span></figcaption></figure>
-<figure class="llegar" id="llegar-altamira" style="margin: 36px 0 0; flex: 1 1 0; min-width: 0; height: calc(100% - 36px);"><video controls playsinline preload="none" poster="assets/tira-equipo.webp" aria-label="Video: cómo llegar a la sede Altamira"></video><figcaption>Cómo llegar<strong>Altamira</strong><span>[video pendiente]</span></figcaption></figure>
+<figure class="llegar" id="llegar-altamira" style="margin: 36px 0 0; flex: 1 1 0; min-width: 0; height: calc(100% - 36px);"><a class="llegar-ig" href="https://www.instagram.com/reel/DcuV2ncJjlr/" target="_blank" rel="noopener" aria-label="Ver el video de cómo llegar a la sede Altamira en Instagram"><img src="assets/tira-equipo.webp" alt=""><span class="llegar-play" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="#FFFFFF"><path d="M8 5v14l11-7z"></path></svg></span></a><figcaption>Cómo llegar<strong>Altamira</strong><span>Ver en Instagram</span></figcaption></figure>
 </div>
 </div>
 </div>
@@ -164,7 +166,7 @@ html{scroll-padding-top:100px}
 <span style="font-size: 24px; font-weight: 700;">Altamira</span>
 <span style="font-size: 16px; line-height: 1.6; color: #514C4C;">Av. Francisco de Miranda, Edificio Banco del Orinoco, local 1, dentro de OH Laboratorio, diagonal al Centro Plaza, Urb. La Floresta.</span>
 <span data-abierto="claro" hidden></span>
-<a href="#llegar-altamira" data-reproducir style="align-self: flex-start; font-size: 15px; font-weight: 700; color: #167E89;">Ver cómo llegar ↑</a>
+<a href="https://www.instagram.com/reel/DcuV2ncJjlr/" target="_blank" rel="noopener" style="align-self: flex-start; font-size: 15px; font-weight: 700; color: #167E89;">Ver cómo llegar →</a>
 </div>
 </div>
 
@@ -183,6 +185,18 @@ html{scroll-padding-top:100px}
 <a href="#cita" style="display: flex; flex-direction: column; gap: 10px; padding: 26px; border-radius: 16px; background: #024448; color: #FFFFFF; text-decoration: none;"><span style="font-size: 20px; font-weight: 700;">Úlceras por presión</span><span style="font-size: 15px; line-height: 1.5;">Atención de heridas por inmovilidad o reposo prolongado, en la Unidad o en casa.</span><span style="font-size: 15px; font-weight: 700; color: #84B953;">Saber más →</span></a>
 <a href="#cita" style="display: flex; flex-direction: column; gap: 10px; padding: 26px; border-radius: 16px; background: #024448; color: #FFFFFF; text-decoration: none;"><span style="font-size: 20px; font-weight: 700;">Quemaduras y heridas postquirúrgicas</span><span style="font-size: 15px; line-height: 1.5;">Cuidado de tejidos dañados por accidentes o cirugías que se complicaron.</span><span style="font-size: 15px; font-weight: 700; color: #84B953;">Saber más →</span></a>
 <a href="#cita" style="display: flex; flex-direction: column; gap: 10px; padding: 26px; border-radius: 16px; border: 1px solid #C9D9DE; color: #013451; text-decoration: none;"><span style="font-size: 20px; font-weight: 700;">Úlceras vasculares</span><span style="font-size: 15px; line-height: 1.5; color: #514C4C;">Tratamiento enfocado en la insuficiencia circulatoria para reducir la inflamación y proteger la piel.</span><span style="font-size: 15px; font-weight: 700; color: #167E89;">Saber más →</span></a>
+</div>
+</div>
+</section>
+
+<!-- VIDEO (1 ene 2027): Short del canal de CTH, aprobado por el comité (17 dic). La portada la da YouTube; abre en otra pestaña, la página no carga el reproductor. -->
+<section aria-labelledby="video-t" style="background: #FFFFFF;">
+<div style="max-width: 900px; margin: 0 auto; padding: 64px 24px; display: flex; flex-wrap: wrap; gap: 32px 48px; align-items: center; justify-content: center;">
+<a href="https://www.youtube.com/shorts/XhJzf1nlKQw" target="_blank" rel="noopener" aria-label="Ver el video «Cerrar una herida no depende de una pomada» en YouTube" style="position: relative; flex: 0 0 210px; display: block; aspect-ratio: 9 / 16; border-radius: 18px; overflow: hidden; background: #D4E7EE;"><img src="https://i.ytimg.com/vi/XhJzf1nlKQw/oardefault.jpg" alt="" width="270" height="480" loading="lazy" decoding="async" style="width: 100%; height: 100%; object-fit: cover; display: block;"><span aria-hidden="true" style="position: absolute; left: 50%; top: 50%; width: 56px; height: 56px; margin: -28px 0 0 -28px; border-radius: 999px; background: rgba(1,52,81,.82); display: flex; align-items: center; justify-content: center;"><svg width="22" height="22" viewBox="0 0 24 24" fill="#FFFFFF" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span></a>
+<div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 14px; align-items: flex-start;">
+<h2 id="video-t" style="margin: 0; font-size: 30px; line-height: 1.2; font-weight: 700;">Cerrar una herida no depende de una pomada</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #514C4C;">Cuando una herida no cicatriza, seguir probando remedios es un error muy común. Te lo explicamos en un minuto.</p>
+<a href="https://www.youtube.com/shorts/XhJzf1nlKQw" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border-radius: 999px; border: 2px solid #167E89; color: #167E89; background: #FFFFFF; font-weight: 700; font-size: 16px; text-decoration: none;">Ver video</a>
 </div>
 </div>
 </section>
