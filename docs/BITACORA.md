@@ -234,4 +234,7 @@
 - Videos: los seis Shorts aprobados por el comité que ya están en el canal, colocados en Unidad, Atención domiciliaria, Telemedicina y Prevención. «Cómo llegar» de las dos sedes abre su reel de Instagram.
 - Corporativo: «Lo que gana la organización» con nueve preguntas (cinco de empresa y cuatro de aseguradora). Va de primera. Sin corchetes en la página, y el formulario abre WhatsApp o el correo.
 - Cuidamos tu piel: fuera péptidos, otros servicios y beneficios; quedan tres áreas. Foto del encabezado con IA (Magnific, GPT 2.6): láser en la cara, en el consultorio de CTH.
-- Nada de esto afecta a las otras marcas: no hay entrada nueva en el Registro de cambios del plan común.
+- Últimos espacios vacíos: Prevención, zonas de Atención domiciliaria, fecha de la Cumbre en el inicio y foto de `laser.html` con IA (135 créditos).
+- Enlaces: «Conocer la Cumbre», el logo del grupo, Ethical Shields AI y las cuatro tarjetas de heridas del inicio, que no llevaban a ninguna parte.
+- Cierre: documentos al día y lista «Qué falta para publicar» en `PENDIENTES.md`.
+- Para las otras marcas: en CTH, el logo del grupo y Ethical Shields AI ya llevan enlace. Queda a criterio de Jenny si la Cumbre hace lo mismo (ese chat lo lleva ella).

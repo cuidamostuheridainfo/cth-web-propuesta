@@ -11,6 +11,7 @@
   var G = RAIZ + 'assets/grupo/';
   var LOGO_COMPACTO = G + 'logo-esg-compacto-claro.svg';     // encabezado: sin descriptor
   var LOGO_COMPLETO = G + 'logo-esg-horizontal-claro.svg';   // lista y pie: con «Salud · Tecnología · Innovación»
+  var SITIO_GRUPO = 'https://ethicalshieldsgroup.com';        // el logo del grupo abre su página (Jenny, 1 ene 2027)
   var DESCRIPTOR = 'Salud · Tecnología · Innovación';
 
   // Las cuatro marcas, en el mismo orden que la Cumbre (Jenny, 19 nov 2026).
@@ -21,15 +22,15 @@
       url: RAIZ + 'index.html', actual: true, logo: RAIZ + 'assets/logo-cth.png' },
     { id: 'cumbre', nombre: 'II Cumbre Internacional para el Cuidado Avanzado de Heridas, Piel y Longevidad', corto: 'Cumbre',
       desc: 'Educación médica continua', url: 'https://cumbrechp.org', logo: G + 'logo-cumbre-27-oscuro-1000.webp' },
-    // Sin dirección todavía: se muestra sin enlace, como en la Cumbre.
-    { id: 'es', nombre: 'Ethical Shields AI', desc: 'Inteligencia artificial para empresas', pendiente: true, es: true }
+    { id: 'es', nombre: 'Ethical Shields AI', desc: 'Inteligencia artificial para empresas',
+      url: 'https://ethicalshields.ai', es: true }   // con enlace desde el 1 ene 2027 (Jenny)
   ];
 
   function esc(t) {
     return String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
   }
   function logoGrupo(archivo, alto, alt) {
-    return '<span class="glogo" style="--gl-h:' + alto + 'px"><img src="' + archivo + '" width="687" height="140" alt="' + alt + '"></span>';
+    return '<a class="glogo" href="' + SITIO_GRUPO + '" target="_blank" rel="noopener" style="--gl-h:' + alto + 'px"><img src="' + archivo + '" width="687" height="140" alt="' + alt + '"></a>';
   }
   function logoMarca(m) {
     if (m.es) return '<span class="es-logo"><img src="' + G + 'es-marca-96.webp" alt="">Ethical Shields AI</span>';

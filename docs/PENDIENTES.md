@@ -1,6 +1,19 @@
 # PENDIENTES — Rediseño web de CTH
 
-Última actualización: 1 ene 2027.
+Última actualización: 1 ene 2027 (cierre).
+
+## Qué falta para publicar (1 ene 2027)
+
+De nuestro lado no queda nada por adelantar hasta que llegue algo de esta lista. Los pasos del día de la publicación están en `MIGRACION-CTH.md`.
+
+| Falta | Quién | Al llegar |
+|---|---|---|
+| Ocho respuestas para los textos legales (enviadas el 1 ene) | CTH | Completar los corchetes en las dos páginas y en los dos Docs |
+| Revisión de la política y los términos | Abogado | Quitar el aviso de borrador y poner la fecha |
+| Validación de los textos de Fisiatría y lectura de las preguntas de Corporativo que hablan de heridas que se complican | Dra. Milagros | Aplicar sus cambios |
+| Fecha de publicación | Jenny y CTH | Seguir `MIGRACION-CTH.md` |
+
+No impiden publicar: el video del alginato en YouTube (va en CovaWound Alginate y Alginate Ag); los archivos originales de «Cómo llegar»; el permiso del reel del Dr. Carlos Blanca; la lista de zonas a domicilio; la revisión de Daniel de las preguntas de Corporativo; una foto real del equipo láser.
 
 ## Productos y pedido (4 dic)
 
@@ -148,7 +161,7 @@ Selección en `DECISIONES-VIGENTES.md` (15 dic). Siguen:
 - **Cuidamos tu piel (1 ene 2027):** foto del encabezado lista. Cuando abra el área: dermatóloga, tratamientos y fecha.
 - **Unidad:** el panel de Medicina física y rehabilitación (`assets/equipo.js`) dice «Conoce Fisiatría avanzada y terapia láser →» y lleva a la consulta de fisiatría; proponer «Conoce la consulta de fisiatría →».
 - ~~**Nombre del módulo**~~ **Cerrado el 16 dic:** «Terapia láser y fisiatría» también en el pie de las 15 páginas.
-- **Láser:** foto del equipo en la sede de San Bernardino para `laser.html`; cuando funcione, quitar «Próximamente» en `laser.html`, Unidad, Fisiatría, Prevención y la tarjeta del inicio. El tratamiento de várices no se publica hasta que haya quirófano (Dra. Milagros, 17 dic).
+- **Láser:** `laser.html` ya tiene foto ilustrativa (1 ene 2027); cuando haya una real del equipo, se cambia. Cuando funcione, quitar «Próximamente» en `laser.html`, Unidad, Fisiatría, Prevención y la tarjeta del inicio. El tratamiento de várices no se publica hasta que haya quirófano (Dra. Milagros, 17 dic).
 - **Fisiatría:** las dos preguntas frecuentes de la página son del láser; ver si CTH tiene preguntas de la consulta.
 
 ## Unidad (14 dic)
@@ -209,10 +222,10 @@ Se envió el 19 nov con la planilla en Excel. Los puntos 1 a 9 están en la plan
 |---|---|
 | Todas | Beneficios de cada servicio (validar con la Dra. Milagros Jaimes) y fotos propias |
 | Unidad | Los dos videos «Cómo llegar» (CTH envía los originales); credenciales, días y fotos de los especialistas |
-| Atención domiciliaria | Zonas de cobertura en Caracas; foto real de la unidad móvil para el carrusel |
+| Atención domiciliaria | Lista de zonas (la página ya invita a preguntar por WhatsApp); foto real de la unidad móvil para el carrusel |
 | Telemedicina | Plataforma y requisitos para conectarse (textos y foto listos el 10 dic) |
 | Fisiatría | Si hay sesiones a domicilio o por telemedicina; foto de una sesión |
-| Prevención de complicaciones | Otros casos en los que aplica la prevención; uso del láser y de la ecografía en la prevención; foto |
+| Prevención de complicaciones | Opcionales, sin espacio vacío en la página: otros casos, uso del láser y de la ecografía en la prevención, foto del encabezado |
 | Cuidamos tu piel | Para cuando abra el área: tratamientos del láser en cosmetología, dermatóloga, otros tratamientos de cosmetología y fecha de apertura |
 | Corporativo e instituciones | ~~Beneficios~~ (1 ene 2027: escritos como preguntas; que Daniel los revise). La página ya no muestra corchetes; cuando CTH defina condiciones con aseguradoras, otras modalidades para instituciones y el alcance de la capacitación, se agregan |
 
@@ -227,7 +240,7 @@ Se envió el 19 nov con la planilla en Excel. Los puntos 1 a 9 están en la plan
 - **Plan común:** actualizarlo con los cambios del 16 al 19 nov (nombre, logo, regla del encabezado y del pie, líneas de las marcas, hosting) en una sesión aparte. Mientras tanto, la fuente es `cumbre-web/docs/DECISIONES-VIGENTES.md`.
 - **Encabezado y pie del grupo:** visibles siempre (cerrado el 20 nov), con las medidas de la Cumbre (`assets/grupo.js` y `assets/grupo.css`). Si la Cumbre cambia las marcas, sus textos, el logo del grupo o las medidas, copiar el cambio aquí.
 - **Aplicar al migrar CTH a Cloudflare Pages:** la sección «Un solo ecosistema», los puentes y el bloque del grupo en Corporativo, en los espacios reservados (`data-grupo`). Logo completo del grupo en `assets/grupo/`.
-- **Ethical Shields AI:** va sin enlace hasta que esté su nueva web. (Nombres de las empresas en los documentos: Cumbre CHP y Ethical Shields AI, nunca «Ethical Shields» solo; 20 nov.)
+- ~~**Ethical Shields AI:** va sin enlace hasta que esté su nueva web.~~ **1 ene 2027:** con enlace a ethicalshields.ai, por pedido de Jenny; está en demo y se deja así. (Nombres de las empresas en los documentos: Cumbre CHP y Ethical Shields AI, nunca «Ethical Shields» solo; 20 nov.)
 - Textos de los puentes hacia productos: validación de la Dra. Milagros Jaimes.
 - Consentimiento del formulario de Corporativo: hoy lleva la casilla obligatoria «Autorizo a CTH a contactarme para atender esta solicitud». Cuando Daniel y Gerencia Comercial aprueben la base única de contactos del grupo, revisar si la casilla cambia al texto del grupo, con la opción de no recibir ofertas.
 - Nombre y logo de la Cumbre: cambiar cuando Jenny lo indique (inicio, pie de las doce páginas y textos alternativos). El logo nuevo es `logo-cumbre-27-blanco.png` en `cumbre-web`.

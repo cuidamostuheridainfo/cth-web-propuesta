@@ -14,6 +14,9 @@
 
 /* ---------- Logo del grupo ---------- */
 .glogo{display:inline-flex;align-items:center;line-height:1}
+/* Es un enlace a la página del grupo; en la lista no toma el formato de las marcas. */
+.gsel a.glogo{display:inline-flex;padding:0;border-radius:4px}.gsel a.glogo:hover{background:none}
+a.glogo:focus-visible{outline:2px solid var(--grp-navy);outline-offset:3px;border-radius:4px}
 .glogo img{display:block;height:var(--gl-h,32px);width:auto;flex:none}
 
 /* ---------- Encabezado del grupo ---------- */
