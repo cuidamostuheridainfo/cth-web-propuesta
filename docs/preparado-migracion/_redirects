@@ -1,0 +1,103 @@
+# Redirecciones permanentes de la tienda de Shopify a la web nueva de cuidamostuherida.com.
+# Lo crea herramientas/generar-redirecciones.js con docs/seo/inventario-shopify.tsv: no se edita a mano.
+# Al publicar se copia a la raíz, con 404.html. Solo lo aplica Cloudflare Pages. Lo que no está aquí y no existe responde 404.
+
+# Páginas y casos clínicos
+/pages/contact /#contacto 301
+/pages/como-comprar-en-cuidamostuherida-com /productos 301
+/pages/privacy /politica-de-privacidad 301
+/pages/presentes-en-hospitales-clinicas /corporativo#clinicas 301
+/pages/servicio-de-atencion-de-heridas-a-domicilio /atencion-domiciliaria 301
+/pages/testimonios /#historias 301
+/pages/eventos /#cumbre 301
+/pages/casos-clinicos-de-exito /caso?c=ulcera-tobillo 301
+/pages/casos-clinicos-de-exito-1 /#historias 301
+/pages/caso-ulcera-venosa-en-cara-anterior-de-pierna-derecha /caso?c=ulcera-tobillo 301
+/pages/colactive-plus /products/covalon-colactive-aposito-colageno-plata 301
+/pages/ulcera-por-presion-en-gluteo-izquierdo /caso?c=upp-sacra 301
+/pages/ulcera-por-presion-isquiatica-cronica-grado-ii /caso?c=upp-sacra 301
+/pages/ulcera-por-presion-sacra-y-testicular /caso?c=upp-sacra 301
+/pages/upp-isquiatica-derecha-grado-iv /caso?c=upp-sacra 301
+/pages/ulcera-por-presion-sacra-grado-iv /caso?c=upp-sacra 301
+/pages/ulcera-venosa-en-mid-grado-4 /caso?c=ulcera-tobillo 301
+/pages/heridas-gluteas-bilateral-abiertas-dehiscente /caso?c=gluteas-biopolimeros 301
+/pages/unidad-cuidado-avanzado-de-heridas /unidad 301
+
+# Artículos del blog que no pasan a la web nueva
+/blogs/aprenda-mas/cuidado-de-vias-centrales-cateter-venoso-central-fortaleciendo-la-proteccion-contra-infecciones-adquiridas-en-hospitales-hai /products/covalon-iv-clear-aposito-antimicrobiano-para-cateter 301
+/blogs/aprenda-mas/protegiendo-cateter-de-infecciones /products/covalon-iv-clear-aposito-antimicrobiano-para-cateter 301
+/blogs/aprenda-mas/como-diferenciar-tipos-quemaduras /blogs/aprenda-mas/consejos-en-caso-de-quemaduras 301
+/blogs/aprenda-mas/lo-que-las-quemaduras-hacen-a-tu-piel /blogs/aprenda-mas/consejos-en-caso-de-quemaduras 301
+/blogs/aprenda-mas/medidas-de-emergencia-para-tratar-quemaduras /blogs/aprenda-mas/consejos-en-caso-de-quemaduras 301
+/blogs/aprenda-mas/como-saber-si-mi-herida-de-cesarea-esta-cicatrizando-bien /prevencion-de-complicaciones 301
+/blogs/aprenda-mas/cuidar-de-una-herida-postoperatoria /prevencion-de-complicaciones 301
+/blogs/aprenda-mas/como-se-clasifican-las-quemaduras /blogs/aprenda-mas/consejos-en-caso-de-quemaduras 301
+/blogs/aprenda-mas/cual-es-la-diferencia-entre-una-gasa-y-un-aposito /blogs/aprenda-mas/diferencias-aposito-gasa 301
+/blogs/aprenda-mas/como-usar-un-aposito /blogs/aprenda-mas/que-aposito-usar-en-una-herida 301
+/blogs/aprenda-mas/las-mmp-y-la-cicatrizacion /productos?m=covalon&f=colactive-plus 301
+/blogs/aprenda-mas/heridas-tardan-en-cicatrizar /unidad 301
+/blogs/aprenda-mas/apositos-de-colageno-aceleran-curacion /productos?m=covalon&f=colactive-plus 301
+/blogs/aprenda-mas/colageno-acelera-cicatrizacion /productos?m=covalon&f=colactive-plus 301
+/blogs/aprenda-mas/infecciones-sitio-quirurgico /prevencion-de-complicaciones 301
+/blogs/aprenda-mas/apositos-son-esenciales-en-heridas /blogs/aprenda-mas/diferencias-aposito-gasa 301
+/blogs/aprenda-mas/apositos-tradicionales-versus-tecnologia-avanzada /blogs/aprenda-mas/diferencia-entre-aposito-y-gasa 301
+/blogs/aprenda-mas/de-que-estan-hechos-los-apositos-de-tecnologia-avanzada /blogs/aprenda-mas/diferencias-aposito-gasa 301
+/blogs/aprenda-mas/colocar-aposito-es-sencillo /blogs/aprenda-mas/que-aposito-usar-en-una-herida 301
+/blogs/aprenda-mas/guia-cuidado-heridas /unidad 301
+/blogs/aprenda-mas/causas-de-ulceras-por-presion-y-como-prevenirlas /prevencion-de-complicaciones 301
+/blogs/aprenda-mas/control-de-infecciones-en-accesos-vasculares-una-guia-completa /products/covalon-iv-clear-aposito-antimicrobiano-para-cateter 301
+
+# Colecciones de la tienda
+/collections/frontpage / 301
+/collections/en-existencia /productos 301
+/collections/covawound /productos?m=covalon&f=covawound 301
+/collections/covaview-iv /products/covalon-iv-clear-aposito-antimicrobiano-para-cateter 301
+/collections/iv-clear /products/covalon-iv-clear-aposito-antimicrobiano-para-cateter 301
+/collections/covaguard /productos 301
+/collections/todos-los-productos /productos 301
+/collections/apositos-de-alginato /productos?m=covalon&f=covawound 301
+/collections/apositos-antimicrobianos /productos 301
+/collections/apositos-de-colageno /productos?m=covalon&f=colactive-plus 301
+/collections/apositos-de-espuma-foam /productos?m=covalon&f=covawound 301
+/collections/apositos-hidrocoloides /productos?m=covalon&f=covawound 301
+/collections/apositos-para-dispositivos-iv /products/covalon-iv-clear-aposito-antimicrobiano-para-cateter 301
+/collections/apositos-de-silicon /productos?m=covalon&f=covawound 301
+/collections/apositos-de-acceso-vascular /products/covalon-iv-clear-aposito-antimicrobiano-para-cateter 301
+/collections/apositos-para-quemaduras /productos 301
+/collections/apositos-para-ulceras-diabeticas /productos 301
+/collections/cuidado-avanzado-de-heridas /productos 301
+/collections/limpiadores-de-heridas /productos 301
+/collections/platsul /productos?m=platsul 301
+/collections/all /productos 301
+
+# Productos que no están en las listas de CTH
+/products/covaguard-desinfectante-antimicrobiano /productos 301
+/products/covalon-covaview-aposito-para-iv /productos 301
+
+# Direcciones viejas con visitas o impresiones en Google, fuera del mapa del sitio
+/products/covawound-hydrocolloid-aposito-1 /products/covalon-covawound-hydrocolloid-aposito-1 301
+/products/covawound-hydrocolloid-aposito /products/covalon-covawound-hydrocolloid-aposito 301
+/products/covawound-aposito-alginato-calcio-plata /products/covalon-covawound-aposito-alginato-calcio-plata 301
+/products/covawound-foam-aposito-1 /products/covalon-covawound-foam-aposito-1 301
+/products/covalon-covawound-aposito-1 /productos?m=covalon&f=covawound 301
+/products/platsul-a%C2%AE-crema-de-application-topica-dermica /products/platsul-a%C2%AE-crema-de-aplicacion-topica-dermica 301
+/blogs/aprenda-mas/diferencia-entre-aposito-gasa /blogs/aprenda-mas/diferencia-entre-aposito-y-gasa 301
+/blogs/aprenda-mas/diferencia-en-tre-aposito-gasa /blogs/aprenda-mas/diferencia-entre-aposito-y-gasa 301
+/blogs/aprenda-mas/diferencia-en-tre-aposito-y-gasa /blogs/aprenda-mas/diferencia-entre-aposito-y-gasa 301
+/blogs/aprenda-mas/diferencia-mejor-aposito-gasa /blogs/aprenda-mas/diferencia-entre-aposito-y-gasa 301
+
+# Direcciones propias de Shopify
+/collections /productos 301
+/products /productos 301
+/cart /pedido 301
+/search /productos 301
+/policies/privacy-policy /politica-de-privacidad 301
+/policies/terms-of-service /terminos-y-condiciones 301
+/policies/refund-policy /terminos-y-condiciones 301
+/policies/shipping-policy /terminos-y-condiciones 301
+
+# Con comodín
+/collections/:coleccion/products/covaguard-desinfectante-antimicrobiano /productos 301
+/collections/:coleccion/products/covalon-covaview-aposito-para-iv /productos 301
+/collections/:coleccion/products/:producto /products/:producto 301
+/blogs/aprenda-mas/tagged/* /blogs/aprenda-mas 301

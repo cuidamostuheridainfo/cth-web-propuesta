@@ -1,6 +1,6 @@
 # MIGRACIÓN DE CTH — Inventario SEO y mapa de redirecciones
 
-Inventario del sitio actual (Shopify) hecho el 24 nov 2026, solo con la parte pública. Sirve para llevar cuidamostuherida.com a Cloudflare Pages sin perder posicionamiento. **No hay `_redirects` todavía:** se arma cuando estén las decisiones de abajo y los datos de Search Console.
+Inventario del sitio actual (Shopify) hecho el 24 nov 2026, solo con la parte pública. Sirve para llevar cuidamostuherida.com a Cloudflare Pages sin perder posicionamiento. **`_redirects` preparado el 1 ene 2027** en `docs/preparado-migracion/`, con `404.html` (ver «Redirecciones preparadas»).
 
 Reglas vigentes (no se reabren): se conservan las rutas del blog `/blogs/aprenda-mas/<slug>` de los cuatro artículos de «Aprende» (1 ene 2027); 301 de servidor, sin cadenas; 404 o 410 si no hay equivalente real; nunca todas a la portada; decisión dirección por dirección con datos de Search Console.
 
@@ -28,7 +28,7 @@ Reglas vigentes (no se reabren): se conservan las rutas del blog `/blogs/aprenda
 - **D2. La tienda de Shopify después de la migración: decidido (24 nov).** Al publicar la web nueva, **CTH deja de vender en línea por Shopify** y todas las compras se atienden por WhatsApp. La cuenta y la tienda se conservan por el historial y los pagos (decisión del mismo día). No hace falta un subdominio para la tienda: los productos, las colecciones y «¿Cómo comprar?» siguen el inventario (catálogo nuevo o 410). Antes de cambiar el dominio, cerrar los pedidos y pagos pendientes.
 - **D3. Catálogo completo.** Hay 11 productos de Covalon y Platsul sin ficha. Depende de la planilla (fila 11): con ficha, se conservan; sin ficha, 301 a `/productos`. (7 dic: el catálogo ya tiene todos los productos de Covalon y Platsul de las listas de CTH, por subfamilia; D3 se resuelve junto con D1.)
 - **D4. Artículos con el mismo tema.** Tres artículos sobre la diferencia entre gasa y apósito, y dos sobre colágeno y cicatrización. Con Search Console se decide si se unen (301 al que tenga más visitas) o se quedan los dos. **Cerrado el 9 dic:** ver «Datos de Search Console».
-- **D5. Página de privacidad.** El sitio nuevo no la tiene: el enlace del pie va a `#inicio`. Shopify tiene `/pages/privacy` y `/policies/privacy-policy`. Hace falta la página y el texto vigente de CTH.
+- **D5. Página de privacidad. 1 ene 2027: borrador hecho** (`politica-de-privacidad.html` y Doc https://claude.ai/artifact/NTqoWtvuvWXx9wPdYsPW1k); Jenny lo pasa al abogado de CTH. Las dos políticas de Shopify no se copian: la larga describe Google Analytics, cookies y publicidad, que la web nueva no usa. Antes: el sitio nuevo no la tiene: el enlace del pie va a `#inicio`. Shopify tiene `/pages/privacy` y `/policies/privacy-policy`. Hace falta la página y el texto vigente de CTH.
 - **D6. Casos clínicos (11 páginas).** Ejemplos: «Úlcera por presión sacra grado IV» y «Quemadura de tercer grado». **Cerrado el 1 ene 2027 (reemplaza lo del 9 dic):** no se pasan; en la web nueva van solo los de Historias reales. Opciones que se vieron:
   - conservarlos como páginas propias, con la validación de la Dra. Milagros y el consentimiento de cada paciente;
   - 301 a «Historias reales» (para Google equivale a la portada);
@@ -47,6 +47,20 @@ Exportación de 16 meses (fuera del repositorio: `Documents\CTH WEB\linea-base-s
 ## Artículos ya hechos en la propuesta (29 dic)
 
 `aprende/consejos-en-caso-de-quemaduras/`, `aprende/que-aposito-usar-en-una-herida/` y `aprende/diferencia-entre-aposito-y-gasa/`: al migrar pasan a `/blogs/aprenda-mas/<slug>`, sin redirección. El texto de «¿Qué es un apósito?» (`diferencias-aposito-gasa`) está aprobado y su página está hecha (1 ene 2027).
+
+## Redirecciones preparadas (1 ene 2027)
+
+- `docs/preparado-migracion/_redirects`: 86 reglas 301, creadas con `node herramientas/generar-redirecciones.js` desde `docs/seo/inventario-shopify.tsv`. Un cambio de destino se hace en el inventario y se vuelve a correr; el generador revisa que cada destino exista y que no haya cadenas.
+- **410:** Cloudflare Pages no lo admite en `_redirects`. Las 28 direcciones marcadas 410 responden 404 con `404.html` (para Google es equivalente).
+- **Probado con el simulador de Cloudflare (`wrangler pages dev`):** las direcciones del inventario y las de comodín llegan en un solo salto a una página que existe, también las que llevan «®».
+- `/pages/privacy` y `/policies/privacy-policy` van a `politica-de-privacidad.html`, que es un borrador en revisión legal: **no se publica la web hasta que esté aprobada.** Igual con `terminos-y-condiciones.html`, adonde van las políticas de términos, reembolsos y envíos de Shopify.
+
+**El día de la publicación, en la carpeta que se publica:**
+1. Copiar `_redirects` y `404.html` a la raíz.
+2. Pasar los artículos de `aprende/` a `blogs/aprenda-mas/<slug>.html` y la lista a `blogs/aprenda-mas.html` (sin barra final, como en Shopify), con sus enlaces e imágenes, y cambiar los enlaces a «Aprende» del sitio.
+3. `PUBLICADA = true` en `herramientas/generar-productos.js` y volver a crear las páginas de producto.
+4. Quitar `noindex` y la franja «Propuesta de diseño» de todas las páginas; crear `sitemap.xml` y `robots.txt`.
+5. Después: enviar el mapa del sitio en Search Console y probar las direcciones en el dominio real.
 
 ## Qué falta para cerrar el mapa
 

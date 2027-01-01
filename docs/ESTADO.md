@@ -207,6 +207,8 @@ Páginas nuevas (19 nov), con la misma cabecera y el mismo pie:
 | `cita.html` | «Solicita tu cita» para pacientes y familiares: abre WhatsApp o el correo con el mensaje listo | `WEB-CITA` |
 | `productos.html` | Catálogo por niveles: marcas › familias › subfamilias › productos (4 dic) | `WEB-PRODUCTOS` |
 | `products/<ruta>.html` (19, 1 ene 2027) | Una página por producto, con sus presentaciones, precios y pedido. Las crea `herramientas/generar-productos.js` | `WEB-PRODUCTOS` |
+| `politica-de-privacidad.html` (1 ene 2027) | Borrador en revisión legal | `WEB-PRIVACIDAD` |
+| `terminos-y-condiciones.html` (1 ene 2027) | Borrador en revisión legal | `WEB-TERMINOS` |
 | `producto.html` | Ya no se usa (4 dic): lleva al catálogo | — |
 | `caso.html?c=<id>` (16 dic) | Ficha de un caso de éxito de Historias reales, armada con `assets/casos.js` | `WEB-CASOS` |
 
@@ -230,7 +232,7 @@ Revisión del 11 nov: las nueve páginas sin enlaces internos rotos, sin errores
 4g. **Tabla de preguntas para la Dra. Milagros y el comité (15 dic):** la Dra. Milagros respondió el 17 dic (aplicado); el comité respondió solo los videos. El resto llega después (ver `PENDIENTES.md`).
 4h. **Historias reales (16 dic):** publicadas con cinco casos (21 dic). Siguen solo los casos nuevos que envíe la Dra. Milagros; las 11 páginas de casos del sitio actual no se pasan (Jenny, 1 ene 2027).
 4i. **Artículos de «Aprende» (29 dic):** los tres carruseles están en la propuesta. «¿Qué es un apósito?» y la lista de artículos, hechos el 1 ene. Los otros 26 del blog no se pasan (1 ene).
-5. Inventario SEO y mapa de redirecciones: **inventario hecho el 24 nov** (`docs/MIGRACION-CTH.md` y `docs/seo/inventario-shopify.tsv`, 111 direcciones con su propuesta). Falta la decisión D5, la política de privacidad (D1 y D3, cerradas el 1 ene 2027) y los datos del administrador de Shopify; después se arma `_redirects`.
+5. Inventario SEO y mapa de redirecciones: **inventario hecho el 24 nov** (`docs/MIGRACION-CTH.md` y `docs/seo/inventario-shopify.tsv`, 111 direcciones con su propuesta). Falta la decisión D5, la política de privacidad (D1 y D3, cerradas el 1 ene 2027) y los datos del administrador de Shopify; `_redirects` y `404.html`, preparados el 1 ene 2027 en `docs/preparado-migracion/`.
 6. Al migrar CTH a Cloudflare Pages (después de la Cumbre): evaluación de seguridad de los datos médicos, envío de los formularios y aplicación de las piezas del grupo.
 
 ## Fases del proyecto
