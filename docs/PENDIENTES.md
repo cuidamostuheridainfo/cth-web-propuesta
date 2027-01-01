@@ -66,9 +66,9 @@ Del artículo de Graticle («Way too early 2027 web design predictions»; agenci
 
 - **Video del inicio en pausa:** hecho (7 dic).
 - **Imagen de portada del video:** hoy es un cuadro borroso con el texto «DE LOS PACIENTES». Elegirla bien cuando llegue el video nuevo (dos sedes y unidad móvil).
-- **Carga diferida de las imágenes** que están más abajo en cada página (ninguna de las 42 la tiene).
+- ~~**Carga diferida de las imágenes** que están más abajo en cada página (ninguna de las 42 la tiene).~~ **Hecho el 1 ene 2027,** con las fotos grandes en WebP.
 - ~~**Teléfono para llamar.**~~ **21 dic (comité):** es el mismo número del WhatsApp; se mantiene un solo número.
-- **«Abierto ahora» (personalización ligera):** aprobado por Jenny. Estado de cada sede según el horario (lunes a viernes, 8:00 a. m. a 5:00 p. m.), en las sedes y junto al WhatsApp.
+- ~~**«Abierto ahora» (personalización ligera):** aprobado por Jenny. Estado de cada sede según el horario (lunes a viernes, 8:00 a. m. a 5:00 p. m.), en las sedes y junto al WhatsApp.~~ **Hecho el 1 ene 2027.** Feriados sin atención (Jenny, 1 ene): 1 de enero, 1 de mayo, 24 de junio, 5 de julio, 12 de octubre y 25 de diciembre.
 - **Video guía a cada sede (idea de Jenny):** un mapa que se acerca hasta la sede, como guía para llegar. ~~Va con los enlaces de Google Maps de las dos sedes.~~ 14 dic: sin enlaces a Google Maps (ver abajo).
   - **14 dic:** CTH ya tiene un reel «Cómo llegar» de Altamira (Instagram, 31 ago, vertical, 47 s: recorrido real en carro hasta el edificio, la entrada y la puerta del consultorio) y uno de San Bernardino. Está pidiendo los dos archivos originales. Plan: unos segundos de mapa real que se acerca hasta la sede, con pin rojo, y después el video de CTH; sin IA para la llegada. Antes de publicarlo: difuminar las placas visibles, revisar si la música se puede usar fuera de Instagram y confirmar el nombre del edificio («Banco Orinoco» en el reel, «Banco del Orinoco» en la web). **Dónde va (Jenny, 14 dic):** en el encabezado de Unidad, en lugar de las dos fotos verticales; el espacio ya está hecho, con las fotos como portada provisional y «[video pendiente]». Al llegar cada archivo: comprimirlo (H.264, sin audio o con audio libre), ponerlo como `<source>` del video de su sede, usar un cuadro del propio video como portada y quitar «[video pendiente]». El mapa con el pin rojo queda como mejora opcional. En «Nuestras sedes», «Ver cómo llegar ↑» sube al video de esa sede y lo reproduce (sin enlace a Google Maps: Jenny, 14 dic).
 - **Transiciones entre páginas:** opcional, de terminación, respetando «reducir movimiento».
@@ -121,11 +121,12 @@ Selección en `DECISIONES-VIGENTES.md` (15 dic). Siguen:
 - ~~**Dra. Milagros:** validar los textos de los tres artículos cortos.~~ **Cerrado el 23 dic:** aprobados (Jenny).
 - ~~**Jenny:** «¿Qué es un apósito?», propio o unido a «¿Qué apósito usar en una herida?».~~ **Cerrado el 23 dic:** artículo propio, como se decidió el 9 dic.
 - ~~Hacer en carrusel los otros dos artículos.~~ **Hecho el 23 dic;** los tres están en «Aprende» del inicio desde el 29 dic.
-- **«¿Qué es un apósito?»:** texto aprobado (Doc de Claude), sin página en la propuesta. Decidir si va en carrusel como los otros (costo de las ilustraciones antes de generar).
+- ~~**«¿Qué es un apósito?»:** página.~~ **Hecho el 1 ene 2027.**
+- **Los otros 26 artículos:** en la lista abren la web actual (Shopify). Falta pasar cada uno a `aprende/<slug>/`, sin el número de WhatsApp viejo que llevan 12 de ellos.
 - **Doc «CTH — Tres artículos cortos»:** su tabla de datos para Google todavía dice que «¿Qué es un apósito?» y «¿Qué compone a un apósito?» se unen a «¿Qué apósito usar en una herida?». No aplica: vale `docs/MIGRACION-CTH.md` (D4). El Doc propone otras dos uniones que no están decididas: «Los apósitos: el cuidado esencial» y «¿De qué están hechos los apósitos de tecnología avanzada?» con «¿Qué apósito usar en una herida?», y «Apósitos tradicionales versus tecnología avanzada» con el de la gasa.
-- **Cabecera y pie de los artículos:** las tres páginas llevan una cabecera corta (logo y «← Aprende»), sin menú, carrito, pie ni piezas del grupo. Decidir si llevan las del resto del sitio; si no antes, al migrar.
-- **«Ver todos los artículos»** del inicio no lleva a ninguna página: falta la lista de artículos.
-- **Tarjetas que salieron del inicio:** «Causas de las úlceras por presión y cómo prevenirlas» y «Guía para el cuidado de heridas» vuelven cuando tengan página.
+- ~~Cabecera y pie de los artículos.~~ **Hecho el 1 ene 2027.**
+- ~~«Ver todos los artículos».~~ **Hecho el 1 ene 2027:** lleva a `aprende/index.html`.
+- **Tarjetas que salieron del inicio:** «Causas de las úlceras por presión y cómo prevenirlas» y «Guía para el cuidado de heridas» vuelven cuando tengan página. Mientras tanto, están en la lista.
 - Al migrar: cada carrusel en su ruta conservada (`/blogs/aprenda-mas/<slug>`), con título y descripción para Google.
 - Opcional: exportar las láminas como imágenes para el Instagram de CTH.
 

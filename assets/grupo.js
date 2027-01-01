@@ -6,7 +6,9 @@
 (function () {
   'use strict';
 
-  var G = 'assets/grupo/';
+  // Carpeta raíz del sitio vista desde la página (en aprende/<slug>/ es «../../»; 1 ene 2027).
+  var RAIZ = ((document.currentScript && document.currentScript.getAttribute('src')) || '').replace(/assets\/grupo\.js.*$/, '');
+  var G = RAIZ + 'assets/grupo/';
   var LOGO_COMPACTO = G + 'logo-esg-compacto-claro.svg';     // encabezado: sin descriptor
   var LOGO_COMPLETO = G + 'logo-esg-horizontal-claro.svg';   // lista y pie: con «Salud · Tecnología · Innovación»
   var DESCRIPTOR = 'Salud · Tecnología · Innovación';
@@ -16,7 +18,7 @@
     { id: 'ms', nombre: 'Medical Shields', desc: 'Casa de representación',
       url: 'https://medicalshields.com', logo: G + 'logo-medical-shields-claro.svg' },
     { id: 'cth', nombre: 'Cuidamos tu Herida', desc: 'Atención médica especializada',
-      url: 'index.html', actual: true, logo: 'assets/logo-cth.png' },
+      url: RAIZ + 'index.html', actual: true, logo: RAIZ + 'assets/logo-cth.png' },
     { id: 'cumbre', nombre: 'II Cumbre Internacional para el Cuidado Avanzado de Heridas, Piel y Longevidad', corto: 'Cumbre',
       desc: 'Educación médica continua', url: 'https://cumbrechp.org', logo: G + 'logo-cumbre-27-oscuro-1000.webp' },
     // Sin dirección todavía: se muestra sin enlace, como en la Cumbre.
@@ -30,7 +32,7 @@
     return '<span class="glogo" style="--gl-h:' + alto + 'px"><img src="' + archivo + '" width="687" height="140" alt="' + alt + '"></span>';
   }
   function logoMarca(m) {
-    if (m.es) return '<span class="es-logo"><img src="' + G + 'es-marca.png" alt="">Ethical Shields AI</span>';
+    if (m.es) return '<span class="es-logo"><img src="' + G + 'es-marca-96.webp" alt="">Ethical Shields AI</span>';
     return '<img src="' + m.logo + '" alt="' + esc(m.nombre) + '">';
   }
   // Abre la etiqueta de una marca: enlace si tiene dirección; si no, texto sin enlace.

@@ -225,3 +225,5 @@
 
 - Fichas de la Dra. Marianela Rojas, el Dr. Jesús Lozada y Carmen Ayala (piezas de CTH enviadas por Jenny) en `assets/equipo.js`, con sus retratos; vuelven los botones «Cirugía plástica» y «Medicina interna e infectología». `equipo.js?v=20270101` en las tres páginas que lo cargan.
 - Mensaje de Jenny sobre los médicos sin ficha; la Dra. Milagros responde que todavía no se publican: el equipo queda con las siete personas que ya tienen ficha.
+- «Aprende»: cabecera y pie en los artículos, página de «¿Qué es un apósito?» y lista de los 30 artículos que se conservan. «Abierto ahora» en Unidad y en el pie. Fotos grandes en WebP y carga diferida. «Escríbenos» de Preguntas frecuentes abre WhatsApp. `app.js`, `equipo.js` y `grupo.js` con `?v=20270101`.
+- Nada de esto afecta a las otras marcas: no hay entrada nueva en el Registro de cambios del plan común.

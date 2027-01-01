@@ -1,6 +1,6 @@
 # ESTADO — Rediseño web de CTH
 
-Última actualización: 1 ene 2027 (fichas de la Dra. Marianela Rojas, el Dr. Jesús Lozada y la enfermera Carmen Ayala).
+Última actualización: 1 ene 2027 (artículos de «Aprende» completos, «Abierto ahora», imágenes más livianas y tres fichas del equipo).
 
 ## Dónde estamos
 
@@ -19,6 +19,11 @@
 - **Tres personas más en el equipo de Unidad,** con las piezas que envió CTH: Dr. Jesús Lozada (cirugía plástica, jueves de 8:00 a. m. a 12:00 p. m.), Dra. Marianela Rojas (medicina interna e infectología, jueves de 8:00 a. m. a 12:00 p. m.) y Carmen Ayala (enfermera, coordinadora de la Unidad, lunes a viernes de 8:00 a. m. a 5:00 p. m.). Son siete personas publicadas.
 - Vuelven los botones «Cirugía plástica» y «Medicina interna e infectología». Los tres salen también en «Cuidado de heridas».
 - Servicios: los de sus piezas. Retratos recortados de las piezas, en `assets/equipo/`.
+- **«Aprende» completo:** los tres artículos en carrusel llevan la cabecera, el menú, el carrito y el pie del sitio; página nueva de «¿Qué es un apósito?» (texto aprobado por la Dra. Milagros, más el aviso del hidrocoloide en el pie diabético), y lista de todos los artículos en `aprende/index.html`, adonde lleva «Ver todos los artículos». La lista tiene los 30 artículos que se conservan: cuatro con página nueva y 26 que, por ahora, abren la web actual.
+- **«Abierto ahora»:** en las dos sedes de Unidad y en el pie de todas las páginas, con la hora de Caracas. CTH no atiende el 1 de enero, el 1 de mayo, el 24 de junio, el 5 de julio, el 12 de octubre ni el 25 de diciembre: esos días dice «Cerrado hoy por feriado» y cuándo abre.
+- **Imágenes más livianas:** fotos grandes en WebP (las de Atención domiciliaria, Telemedicina, Fisiatría, Corporativo, Cumbre y los artículos pesan menos de la mitad), carga diferida de las que están más abajo y medidas declaradas.
+- **Arreglos menores:** «Escríbenos» de Preguntas frecuentes abre WhatsApp (antes apuntaba a su propia sección); año del pie, 2027.
+- Pruebas con Playwright en las 20 páginas a 1280 y 390 px: sin errores, sin desborde, sin enlaces internos ni imágenes rotas.
 
 ## 23 y 29 dic 2026
 
@@ -223,7 +228,7 @@ Revisión del 11 nov: las nueve páginas sin enlaces internos rotos, sin errores
 4f. **Videos de Instagram (15 dic):** Social Media los sube como Shorts a la lista «Web»; al llegar, se colocan en cada página (selección en `DECISIONES-VIGENTES.md`).
 4g. **Tabla de preguntas para la Dra. Milagros y el comité (15 dic):** la Dra. Milagros respondió el 17 dic (aplicado); el comité respondió solo los videos. El resto llega después (ver `PENDIENTES.md`).
 4h. **Historias reales (16 dic):** publicadas con cinco casos (21 dic). Siguen los demás casos que edite la Dra. Milagros y los 11 del sitio actual (D6).
-4i. **Artículos de «Aprende» (29 dic):** los tres carruseles están en la propuesta. Siguen «¿Qué es un apósito?» (texto aprobado, artículo propio, sin página todavía) y los demás artículos del blog.
+4i. **Artículos de «Aprende» (29 dic):** los tres carruseles están en la propuesta. «¿Qué es un apósito?» y la lista de artículos, hechos el 1 ene. Siguen los otros 26 artículos del blog, al migrar.
 5. Inventario SEO y mapa de redirecciones: **inventario hecho el 24 nov** (`docs/MIGRACION-CTH.md` y `docs/seo/inventario-shopify.tsv`, 111 direcciones con su propuesta). Faltan las decisiones D1, D3 y D5 (D4 y D6, cerradas el 9 dic) y los datos del administrador de Shopify; después se arma `_redirects`.
 6. Al migrar CTH a Cloudflare Pages (después de la Cumbre): evaluación de seguridad de los datos médicos, envío de los formularios y aplicación de las piezas del grupo.
 

@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Aprende sobre el cuidado de heridas · CTH · Propuesta para revisión</title>
+<meta name="description" content="Artículos de Cuidamos Tu Herida sobre apósitos, quemaduras, úlceras por presión y cuidados después de una cirugía.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,500;0,700;0,900;1,700&amp;display=swap">
+<style>
+body{margin:0;background:#FFFFFF}
+a{color:#167E89}a:hover{color:#013451}
+.wa-float{position:fixed;right:24px;bottom:24px;z-index:50;width:62px;height:62px;border-radius:999px;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 22px rgba(1,52,81,.28);transition:transform .2s ease, box-shadow .2s ease}
+.wa-float::before{content:"";position:absolute;inset:0;border-radius:999px;border:3px solid #25D366;animation:waPulse 2.4s ease-out infinite}
+.wa-float:hover,.wa-float:focus-visible{transform:scale(1.08);box-shadow:0 12px 28px rgba(1,52,81,.35);outline:none}
+.wa-tip{position:absolute;right:74px;white-space:nowrap;background:#013451;color:#FFFFFF;font-size:14px;font-weight:700;padding:8px 14px;border-radius:999px;opacity:0;transform:translateX(8px);transition:opacity .2s ease, transform .2s ease;pointer-events:none}
+.wa-float:hover .wa-tip,.wa-float:focus-visible .wa-tip{opacity:1;transform:none}
+@keyframes waPulse{0%{transform:scale(1);opacity:.7}100%{transform:scale(1.55);opacity:0}}
+@media (prefers-reduced-motion: reduce){.wa-float::before{animation:none;opacity:0}.wa-float{transition:none}}
+.nav-link{position:relative;padding:8px 0 10px;transition:color .2s ease}
+.nav-link::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;border-radius:3px;background:#D4E7EE;transition:background .2s ease, box-shadow .2s ease}
+.nav-link:hover,.nav-link:focus-visible{color:#167E89 !important;outline:none}
+.nav-link:hover::after,.nav-link:focus-visible::after{background:#00A0D0;box-shadow:0 0 10px rgba(0,160,208,.8)}
+.nav-faq{transition:background .2s ease, color .2s ease}
+.nav-faq:hover,.nav-faq:focus-visible{background:#013451 !important;color:#FFFFFF !important}
+.nav-toggle{display:none;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:999px;border:2px solid #013451;background:#FFFFFF;color:#013451;font-family:Roboto,Arial,sans-serif;font-size:15px;font-weight:700;cursor:pointer}
+@media (max-width: 1099px){.nav-toggle{display:inline-flex}.nav-main{display:none !important;width:100%;flex-direction:column;align-items:stretch !important;gap:0 !important;padding:4px 0 8px;border-top:1px solid #E3ECEF}.nav-main.is-open{display:flex !important}.nav-main .nav-link{padding:14px 0}.nav-main .nav-faq{align-self:flex-start;margin-top:12px}}
+.nav-cart{order:2;position:relative;display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:999px;border:2px solid #013451;background:#FFFFFF;color:#013451;text-decoration:none;transition:background .2s ease, color .2s ease}.nav-cart:hover,.nav-cart:focus-visible{background:#013451;color:#FFFFFF}.nav-cart-n{position:absolute;top:-7px;right:-7px;min-width:21px;height:21px;padding:0 5px;border-radius:999px;background:#84B953;color:#013451;font-size:12px;font-weight:800;line-height:21px;text-align:center}.nav-cart-n[hidden]{display:none}#nav-principal{order:1;margin-left:auto}
+.cab-fija{position:sticky;top:0;z-index:40}
+html{scroll-padding-top:100px}
+@media (max-width: 1099px){.nav-cart{order:0;margin-left:auto}.nav-toggle{order:0}#nav-principal{margin-left:0}}
+:root{--navy:#013451;--green:#84B953;--cel:#46B7E0;--pet:#167E89;--suave:#EEF6F9;--linea:#E3ECEF}
+*{box-sizing:border-box}
+main{max-width:1100px;margin:0 auto;padding:28px 24px 64px}
+.miga{font-size:14px;color:#4A6A7D;margin:0 0 10px}
+.miga a{font-weight:700;text-decoration:none}
+h1{font-size:clamp(28px,4vw,40px);line-height:1.15;margin:0 0 10px;font-weight:700}
+.entrada{font-size:18px;line-height:1.6;max-width:720px;margin:0 0 24px;color:#514C4C}
+.mas-art{text-align:center;margin:20px 0 0;font-size:16px;font-weight:700}
+main{max-width:1200px}
+.lista-cab{max-width:760px;margin:12px 0 28px}
+.destacados{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;margin:0 0 48px;padding:0;list-style:none}
+.destacados a{display:flex;flex-direction:column;gap:10px;color:var(--navy);text-decoration:none}
+.destacados img{width:100%;aspect-ratio:4/3;height:auto;object-fit:cover;border-radius:16px;display:block;background:#EEF6F9}
+.tema{align-self:flex-start;background:#EDF5E3;color:var(--navy);font-size:12px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;border-radius:999px;padding:4px 10px}
+.destacados .t{font-size:18px;font-weight:700;line-height:1.35}
+.destacados a:hover .t{color:var(--pet)}
+.grupos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.grupos details{border:1px solid #C9D9DE;border-radius:18px;padding:0 22px;align-self:start}
+.grupos summary{cursor:pointer;list-style:none;min-height:60px;display:flex;align-items:center;justify-content:space-between;font-size:19px;font-weight:700}
+.grupos summary::-webkit-details-marker{display:none}
+.grupos summary span{flex:0 0 auto;white-space:nowrap;margin-left:12px;font-size:14px;font-weight:700;color:var(--pet)}
+.grupos ul{margin:0 0 18px;padding:0;list-style:none}
+.grupos li a{display:block;padding:11px 0;border-top:1px solid var(--linea);font-size:16px;line-height:1.45;text-decoration:none}
+.grupos li a:hover{text-decoration:underline}
+.sub{font-size:25px;font-weight:700;margin:0 0 6px}
+.sub-p{margin:0 0 18px;font-size:16px;color:#514C4C}
+@media (max-width:1000px){.destacados{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:700px){main{padding:18px 18px 48px}.grupos{grid-template-columns:minmax(0,1fr);gap:12px}.destacados{gap:20px 14px}.destacados .t{font-size:16px}}
+</style>
+<link rel="stylesheet" href="../assets/grupo.css">
+</head>
+<body>
+<!-- ETHICAL SHIELDS GROUP · ENCABEZADO DEL GRUPO. Visible en la propuesta desde el 19 nov 2026 (pedido de Jenny, para que el equipo lo revise). Lo arma assets/grupo.js con assets/grupo.css; un cambio se hace allí, no en las doce páginas. Regla del grupo del 19 nov (cumbre-web/docs/DECISIONES-VIGENTES.md): en computadora y tablet, «Parte de» + logo compacto + línea divisoria + «Salud · Tecnología · Innovación» + «Conoce el grupo»; en teléfono, sin descriptor. «Conoce el grupo» no es un enlace: abre la lista de las cuatro marcas con «Estás aquí» en CTH. -->
+<div data-grupo="barra" class="gbar"></div>
+<div role="note" style="background:#013451;color:#FFFFFF;font-family:Roboto,Arial,sans-serif;font-size:14px;text-align:center;padding:10px 16px;">Propuesta de diseño para revisión interna · Los textos entre corchetes son contenido pendiente</div>
+<div style="font-family: Roboto, Arial, sans-serif; color: #013451; background: #FFFFFF;">
+
+<header class="cab-fija" style="border-bottom: 1px solid #E3ECEF; background: #FFFFFF;">
+<div style="max-width: 1200px; margin: 0 auto; padding: 16px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px;">
+<a href="../index.html" style="display: flex; align-items: center;"><img width="200" height="81" src="../assets/logo-cth.png" alt="Cuidamos Tu Herida" style="height: 52px; width: auto; display: block;"></a>
+<a class="nav-cart" href="../pedido.html" aria-label="Tu pedido: carrito de compras" title="Tu pedido"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1.4"></circle><circle cx="18" cy="20" r="1.4"></circle><path d="M2.5 3h2.6l2.4 11.6a1.6 1.6 0 0 0 1.6 1.3h8.6a1.6 1.6 0 0 0 1.6-1.2L21 7.5H6.1"></path></svg><span class="nav-cart-n" data-pedido-n hidden>0</span></a>
+<button type="button" class="nav-toggle" aria-expanded="false" aria-controls="nav-principal"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#013451" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"></path></svg><span class="nav-toggle-t">Menú</span></button>
+<nav id="nav-principal" class="nav-main" aria-label="Principal" style="display: flex; flex-wrap: wrap; gap: 28px; align-items: center; font-size: 15px; font-weight: 500;">
+<a class="nav-link" href="../index.html#corporativo" style="color: #013451; text-decoration: none;">Corporativo</a>
+<a class="nav-link" href="../index.html#cuidamos-tu-herida" style="color: #013451; text-decoration: none;">Cuidamos tu herida</a>
+<a class="nav-link" href="../index.html#prevencion-y-piel" style="color: #013451; text-decoration: none;">Prevención</a>
+<a class="nav-link" href="../productos.html" style="color: #013451; text-decoration: none;">Productos</a>
+<a class="nav-link" href="../index.html#aprende" style="color: #013451; text-decoration: none;">Aprende</a>
+<a class="nav-link" href="../index.html#cumbre" style="color: #013451; text-decoration: none;">Nosotros</a>
+<a class="nav-faq" href="../preguntas-frecuentes.html" style="display: inline-flex; align-items: center; min-height: 40px; padding: 0 18px; border-radius: 999px; border: 2px solid #013451; color: #013451; text-decoration: none; font-weight: 700;">Preguntas frecuentes</a>
+</nav>
+</div>
+</header>
+
+<!-- 1 ene 2027. Lista de todos los artículos. Arriba, los que ya tienen página en la web nueva. Abajo, los demás que se conservan (docs/seo/inventario-shopify.tsv): mientras no tengan su página, abren el artículo de la web actual. Al crear la página de uno, su enlace pasa a <slug>/index.html. -->
+<main>
+<div class="lista-cab">
+<h1><em style="color: #00A0D0;">Aprende</em> sobre el cuidado de heridas</h1>
+<p class="entrada" style="margin:0">Artículos cortos para cuidar tu herida y saber cuándo consultar.</p>
+</div>
+<ul class="destacados">
+<li><a href="consejos-en-caso-de-quemaduras/index.html"><img src="consejos-en-caso-de-quemaduras/img/quemaduras-portada-tarjeta.webp" alt="" width="800" height="600"><span class="tema">Quemaduras</span><span class="t">¿Qué ponerse en una quemadura por fuegos artificiales?</span></a></li>
+<li><a href="diferencias-aposito-gasa/index.html"><img src="que-aposito-usar-en-una-herida/img/aposito-equilibrio-tarjeta.webp" alt="" width="800" height="600"><span class="tema">Apósitos</span><span class="t">¿Qué es un apósito?</span></a></li>
+<li><a href="que-aposito-usar-en-una-herida/index.html"><img src="que-aposito-usar-en-una-herida/img/aposito-portada-tarjeta.webp" alt="" width="800" height="600"><span class="tema">Apósitos</span><span class="t">¿Qué apósito usar en una herida?</span></a></li>
+<li><a href="diferencia-entre-aposito-y-gasa/index.html"><img src="diferencia-entre-aposito-y-gasa/img/gasa-portada-tarjeta.webp" alt="" width="800" height="600"><span class="tema">Apósitos</span><span class="t">¿Cuál es la diferencia entre una gasa y un apósito?</span></a></li>
+</ul>
+<h2 class="sub">Más artículos por tema</h2>
+<p class="sub-p">Toca un tema para ver sus artículos.</p>
+<div class="grupos">
+<details><summary>Cuidado de heridas<span>6 artículos</span></summary><ul>
+<li><a href="https://cuidamostuherida.com/blogs/aprenda-mas/guia-cuidado-heridas" target="_blank" rel="noopener">Guía para el cuidado diario de tus heridas</a></li>
+<li><a href="https://cuidamostuherida.com/blogs/aprenda-mas/heridas-tardan-en-cicatrizar" target="_blank" rel="noopener">¿Por qué algunas heridas tardan en sanar, o no cicatrizan?</a></li>
+<li><a href="https://cuidamostuherida.com/blogs/aprenda-mas/causas-de-ulceras-por-presion-y-como-prevenirlas" target="_blank" rel="noopener">Causas de úlceras por presión y cómo prevenirlas</a></li>
+<li><a href="https://cuidamostuherida.com/blogs/aprenda-mas/kit-de-emergencia" target="_blank" rel="noopener">La importancia de tener un kit de emergencia</a></li>
+<li><a href="https://cuidamostuherida.com/blogs/aprenda-mas/las-mmp-y-la-cicatrizacion" target="_blank" rel="noopener">Qué son las MMP y su papel en la cicatrización</a></li>
+<li><a href="https://cuidamostuherida.com/blogs/aprenda-mas/colageno-acelera-cicatrizacion" target="_blank" rel="noopener">El poder del colágeno en la cicatrización</a></li>
+</ul></details>
+<details><summary>Después de una cirugía<span>3 artículos</span></summary><ul>
+<li><a href="https://cuidamostuherida.com/blogs/aprenda-mas/cuidar-de-una-herida-postoperatoria" target="_blank" rel="noopener">¿Cómo cuidar de una cirugía?</a></li>
+<li><a href="https://cuidamostuherida.com/blogs/aprenda-mas/como-saber-si-mi-herida-de-cesarea-esta-cicatrizando-bien" target="_blank" rel="noopener">¿Cómo saber si mi herida de cesárea está cicatrizando bien?</a></li>
+<li><a href="https://cuidamostuherida.com/blogs/aprenda-mas/infecciones-sitio-quirurgico" target="_blank" rel="noopener">¿Qué son las infecciones del sitio quirúrgico? ¿Son comunes?</a></li>
+</ul></details>
+<details><summary>Quemaduras<span>5 artículos</span></summary><ul>
+<li><a href="https://cuidamostuherida.com/blogs/aprenda-mas/medidas-de-emergencia-para-tratar-quemaduras" target="_blank" rel="noopener">Medidas de emergencia para tratar quemaduras</a></li>
+<li><a href="https://cuidamostuherida.com/blogs/aprenda-mas/como-diferenciar-tipos-quemaduras" target="_blank" rel="noopener">¿Cómo diferenciar los 3 tipos de quemaduras?</a></li>
+<li><a href="https://cuidamostuherida.com/blogs/aprenda-mas/como-se-clasifican-las-quemaduras" target="_blank" rel="noopener">¿Cómo se clasifican las quemaduras?</a></li>
+<li><a href="https://cuidamostuherida.com/blogs/aprenda-mas/lo-que-las-quemaduras-hacen-a-tu-piel" target="_blank" rel="noopener">Lo que las quemaduras hacen a tu piel</a></li>
+<li><a href="https://cuidamostuherida.com/blogs/aprenda-mas/impacto-psicologico-quemaduras" target="_blank" rel="noopener">El impacto psicológico de las quemaduras</a></li>
+</ul></details>
+<details><summary>Apósitos<span>5 artículos</span></summary><ul>
+<li><a href="https://cuidamostuherida.com/blogs/aprenda-mas/como-usar-un-aposito" target="_blank" rel="noopener">¿Qué cuidados se deben tener al usar un apósito?</a></li>
+<li><a href="https://cuidamostuherida.com/blogs/aprenda-mas/colocar-aposito-es-sencillo" target="_blank" rel="noopener">¿Es complicado colocar un apósito?</a></li>
+<li><a href="https://cuidamostuherida.com/blogs/aprenda-mas/apositos-son-esenciales-en-heridas" target="_blank" rel="noopener">Los apósitos: el cuidado esencial en heridas</a></li>
+<li><a href="https://cuidamostuherida.com/blogs/aprenda-mas/de-que-estan-hechos-los-apositos-de-tecnologia-avanzada" target="_blank" rel="noopener">¿De qué están hechos los apósitos de tecnología avanzada?</a></li>
+<li><a href="https://cuidamostuherida.com/blogs/aprenda-mas/apositos-tradicionales-versus-tecnologia-avanzada" target="_blank" rel="noopener">Apósitos tradicionales y de tecnología avanzada</a></li>
+</ul></details>
+<details><summary>Para profesionales de la salud<span>7 artículos</span></summary><ul>
+<li><a href="https://cuidamostuherida.com/blogs/aprenda-mas/prevencion-lesiones-por-adhesivo-medico" target="_blank" rel="noopener">Prevención de lesiones cutáneas por adhesivos médicos</a></li>
+<li><a href="https://cuidamostuherida.com/blogs/aprenda-mas/evitando-infecciones-hospitalizacion" target="_blank" rel="noopener">Evitando infecciones de heridas en entornos hospitalarios</a></li>
+<li><a href="https://cuidamostuherida.com/blogs/aprenda-mas/protegiendo-cateter-de-infecciones" target="_blank" rel="noopener">Protegiendo a los pacientes de infecciones asociadas a catéter</a></li>
+<li><a href="https://cuidamostuherida.com/blogs/aprenda-mas/cuidado-de-vias-centrales-cateter-venoso-central-fortaleciendo-la-proteccion-contra-infecciones-adquiridas-en-hospitales-hai" target="_blank" rel="noopener">Cuidado de vías centrales (catéter venoso central)</a></li>
+<li><a href="https://cuidamostuherida.com/blogs/aprenda-mas/control-de-infecciones-en-accesos-vasculares-una-guia-completa" target="_blank" rel="noopener">Control de infecciones en accesos vasculares</a></li>
+<li><a href="https://cuidamostuherida.com/blogs/aprenda-mas/ayudando-dinos-evitar-infecciones-cirugia-cardiaca" target="_blank" rel="noopener">Evitar infecciones en niños con afecciones cardíacas congénitas</a></li>
+<li><a href="https://cuidamostuherida.com/blogs/aprenda-mas/gracias-enfermeras" target="_blank" rel="noopener">Agradecimiento a todas las enfermeras</a></li>
+</ul></details>
+</div>
+</main>
+
+<footer style="background: #013451; color: #FFFFFF;">
+<div style="max-width: 1200px; margin: 0 auto; padding: 56px 24px 32px; display: flex; flex-direction: column; gap: 36px;">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 32px;">
+<div style="display: flex; flex-direction: column; gap: 14px;">
+<img loading="lazy" width="400" height="162" src="../assets/logo-cth-blanco.png" alt="Cuidamos Tu Herida" style="width: 180px; height: auto; display: block;">
+<p style="margin: 0; font-size: 14px; line-height: 1.6; color: #D4E7EE;">Organizadores de la Cumbre Internacional para el Cuidado Avanzado de Heridas y Piel.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px; font-size: 14px; line-height: 1.6;">
+<span style="font-size: 15px; font-weight: 700;">Sedes</span>
+<span style="color: #D4E7EE;">San Bernardino: Centro Clínico Profesional Caracas (anexo de Clínicas Caracas), piso 13, consultorio 1308.</span>
+<span style="color: #D4E7EE;">Altamira: Av. Francisco de Miranda, Edificio Banco del Orinoco, local 1, dentro de OH Laboratorio, diagonal al Centro Plaza, Urb. La Floresta.</span>
+<span style="color: #D4E7EE;">Lunes a viernes, 8:00 a. m. a 5:00 p. m.</span>
+<span data-abierto hidden></span>
+<span style="color: #D4E7EE;">WhatsApp +58 416-618-1760</span>
+</div>
+<nav aria-label="Pie de página" style="display: flex; flex-direction: column; gap: 10px; font-size: 14px;">
+<span style="font-size: 15px; font-weight: 700;">Navegación</span>
+<a href="../index.html" style="color: #FFFFFF; text-decoration: none;">Inicio</a>
+<a href="../index.html#corporativo" style="color: #FFFFFF; text-decoration: none;">Corporativo e instituciones</a>
+<a href="../index.html#cuidamos-tu-herida" style="color: #FFFFFF; text-decoration: none;">Cuidamos tu herida</a>
+<a href="../index.html#fisiatria" style="color: #FFFFFF; text-decoration: none;">Terapia láser y fisiatría</a>
+<a href="../index.html#prevencion-y-piel" style="color: #FFFFFF; text-decoration: none;">Prevención y cuidado de la piel</a>
+<a href="../productos.html" style="color: #FFFFFF; text-decoration: none;">Productos</a>
+<a href="../preguntas-frecuentes.html" style="color: #FFFFFF; text-decoration: none;">Preguntas frecuentes</a>
+</nav>
+<div style="display: flex; flex-direction: column; gap: 10px; font-size: 14px; line-height: 1.6;">
+<span style="font-size: 15px; font-weight: 700;">Legal</span>
+<a href="../index.html#inicio" style="color: #FFFFFF;">Política de privacidad</a>
+<a href="../index.html#inicio" style="color: #FFFFFF;">Términos y condiciones</a>
+<span style="color: #D4E7EE;">La información de este sitio es educativa y no sustituye la consulta con un profesional de la salud.</span>
+</div>
+</div>
+<p style="margin: 0; padding-top: 20px; border-top: 1px solid #1E4D6B; font-size: 13px; color: #D4E7EE;">© 2027 Cuidamos Tu Herida, S.A. · RIF J-50456402-8</p>
+</div>
+</footer>
+<!-- ETHICAL SHIELDS GROUP · PIE DEL GRUPO. Visible en la propuesta desde el 19 nov 2026 (pedido de Jenny). Debajo del pie de CTH, como en la Cumbre. Lo arma assets/grupo.js: logo completo del grupo en tamaño legible y los logos de las cuatro marcas. -->
+<div data-grupo="pie" class="gpie"></div>
+
+<a class="wa-float" href="https://wa.me/584166181760?text=Hola%2C%20quiero%20informaci%C3%B3n%20(WEB-APRENDE)" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp"><svg width="32" height="32" viewBox="0 0 24 24" fill="#FFFFFF" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.7 11.7 0 0 0 4.5 4c1.7.7 2.3.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"></path></svg><span class="wa-tip" aria-hidden="true">Escríbenos por WhatsApp</span></a>
+</div>
+
+<script src="../assets/app.js?v=20270101b"></script>
+<script src="../assets/grupo.js?v=20270101"></script>
+</body>
+</html>
