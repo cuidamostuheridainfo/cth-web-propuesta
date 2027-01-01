@@ -212,7 +212,7 @@ Páginas nuevas (19 nov), con la misma cabecera y el mismo pie:
 | `producto.html` | Ya no se usa (4 dic): lleva al catálogo | — |
 | `caso.html?c=<id>` (16 dic) | Ficha de un caso de éxito de Historias reales, armada con `assets/casos.js` | `WEB-CASOS` |
 
-Botones de WhatsApp (19 nov): un solo número; «quiero agendar una cita», «quisiera el enlace para IRIS» o «quiero información», con el código de la página. El formulario de Corporativo («Hablemos de una colaboración») todavía no envía: se define al migrar a Cloudflare Pages.
+Botones de WhatsApp (19 nov): un solo número; «quiero agendar una cita», «quisiera el enlace para IRIS» o «quiero información», con el código de la página. El formulario de Corporativo («Hablemos de una colaboración») abre WhatsApp o el correo con el mensaje listo (1 ene 2027).
 
 El contenido que CTH todavía no ha dado (beneficios, credenciales y días de los especialistas, zonas, dermatóloga, fotos) está entre corchetes. Detalle en `PENDIENTES.md`.
 

@@ -145,7 +145,7 @@ Selección en `DECISIONES-VIGENTES.md` (15 dic). Siguen:
 
 - **Prevención de complicaciones:** revisadas el encabezado, «Te acompañamos en cada etapa», «Cuándo prevenir», «Cómo funciona», «Ecografía Doppler» y el láser. Siguen «Dónde te atendemos» (Claude propone dejarla como está; Jenny no respondió), «Por qué prevenir», «Cuidamos tu piel» y el cierre. Jenny tiene una imagen para la página: pedírsela (ecografía Doppler o el encabezado, que sigue con «[Foto de una valoración preventiva]»).
 - **16 dic: Prevención cerrada.** «Dónde te atendemos» y el cierre quedan como estaban; «¿Por qué prevenir?» con texto de Jenny, después de «Cómo funciona». Falta: la imagen de Jenny para el encabezado («[Foto de una valoración preventiva]»); validación de la Dra. Milagros de «¿Por qué prevenir?» (infecciones, cicatrices); la tarjeta «Cuidamos tu piel» (texto y color) espera al comité.
-- **Cuidamos tu piel y Corporativo (16 dic):** no se tocan hasta tener la información del comité.
+- **Cuidamos tu piel (1 ene 2027):** foto del encabezado lista. Cuando abra el área: dermatóloga, tratamientos y fecha.
 - **Unidad:** el panel de Medicina física y rehabilitación (`assets/equipo.js`) dice «Conoce Fisiatría avanzada y terapia láser →» y lleva a la consulta de fisiatría; proponer «Conoce la consulta de fisiatría →».
 - ~~**Nombre del módulo**~~ **Cerrado el 16 dic:** «Terapia láser y fisiatría» también en el pie de las 15 páginas.
 - **Láser:** foto del equipo en la sede de San Bernardino para `laser.html`; cuando funcione, quitar «Próximamente» en `laser.html`, Unidad, Fisiatría, Prevención y la tarjeta del inicio. El tratamiento de várices no se publica hasta que haya quirófano (Dra. Milagros, 17 dic).
@@ -213,8 +213,8 @@ Se envió el 19 nov con la planilla en Excel. Los puntos 1 a 9 están en la plan
 | Telemedicina | Plataforma y requisitos para conectarse (textos y foto listos el 10 dic) |
 | Fisiatría | Si hay sesiones a domicilio o por telemedicina; foto de una sesión |
 | Prevención de complicaciones | Otros casos en los que aplica la prevención; uso del láser y de la ecografía en la prevención; foto |
-| Cuidamos tu piel | Tratamientos y beneficios del láser en cosmetología; dermatóloga; otros tratamientos de cosmetología; qué incluyen los péptidos y cómo se indican; si siguen «cicatrices y marcas» y «colágeno»; fecha de apertura; foto |
-| Corporativo e instituciones | ~~Beneficios~~ (1 ene 2027: escritos como preguntas; que Daniel los revise); condiciones con aseguradoras; modalidades para instituciones; alcance de la capacitación a hospitales y clínicas |
+| Cuidamos tu piel | Para cuando abra el área: tratamientos del láser en cosmetología, dermatóloga, otros tratamientos de cosmetología y fecha de apertura |
+| Corporativo e instituciones | ~~Beneficios~~ (1 ene 2027: escritos como preguntas; que Daniel los revise). La página ya no muestra corchetes; cuando CTH defina condiciones con aseguradoras, otras modalidades para instituciones y el alcance de la capacitación, se agregan |
 
 ## Corporativo (9 nov)
 
@@ -246,7 +246,6 @@ Se envió el 19 nov con la planilla en Excel. Los puntos 1 a 9 están en la plan
 ## CTH — Cuidado integral de la piel
 
 - Qué servicios tendrá el área y desde cuándo.
-- Si péptidos y colágeno son productos de Medical Shields.
 
 ## Material y autorizaciones
 
@@ -269,6 +268,6 @@ Se envió el 19 nov con la planilla en Excel. Los puntos 1 a 9 están en la plan
 - **Shopify y la migración (24 nov):** decidido: al publicar la web nueva, CTH deja de vender en línea por Shopify y las compras van por WhatsApp; la cuenta se conserva. Antes de cambiar el dominio, cerrar los pedidos y pagos pendientes. Inventario SEO y propuesta de 301 en `docs/MIGRACION-CTH.md` y `docs/seo/inventario-shopify.tsv` (faltan D1, D3 y D5, y los datos del administrador de Shopify).
 - **Shopify, revisión del 24 nov:** apps instaladas: solo Messaging, de Shopify (sin riesgo). Canal Google & YouTube conectado con la cuenta personal de la administradora anterior y sin acceso: no se toca hasta la migración (se desconecta entonces, porque CTH deja de vender por Shopify). Canal Facebook & Instagram: activo desde jul 2023, con el píxel de Meta conectado; la app pide permisos nuevos sobre datos de clientes y pedidos, que no se aceptaron. Falta ver en Meta Business Suite quién administra la página de CTH, el píxel y el catálogo (espera a que Jenny inicie sesión en Meta). Falta también el aviso «Acción necesaria» de Shop, y borrar los teléfonos que Genesis ya no use en las notificaciones a empleados. La verificación en dos pasos de la cuenta tiene un cambio pendiente que Jenny maneja fuera de este repositorio.
 - **Desborde a 320 px:** en el inicio y en Unidad la página se sale 4 px a lo ancho en teléfonos muy angostos (320 px). No viene del grupo; ya estaba. Revisar si Jenny lo pide.
-- **Envío del formulario de Corporativo:** pendiente. Hoy no envía nada. Se define al migrar, junto con la evaluación de seguridad. (El de pacientes no necesita servidor: abre WhatsApp o el correo.)
+- ~~**Envío del formulario de Corporativo**~~ **Cerrado el 1 ene 2027:** abre WhatsApp o el correo, como el de pacientes; no necesita servidor.
 - **Una dirección por producto para el SEO:** hoy la ficha es `producto.html?p=<id>`. Al migrar, generar una página estática por producto, con su propia dirección y su título (D1). Los 74 productos del catálogo (18 subfamilias) se cruzan entonces con las direcciones de Shopify del inventario SEO.
 - En el teléfono, el detalle de una especialidad en Unidad se abre debajo de todos los botones, no debajo del tocado (como antes). Mejorarlo si Jenny lo pide.

@@ -232,5 +232,6 @@
 - Política de privacidad: borrador para el abogado de CTH, en un Doc y en `politica-de-privacidad.html`, con el aviso «Borrador en revisión legal». El enlace del pie de todas las páginas lleva a ella.
 - Términos y condiciones: borrador con el mismo formato (`terminos-y-condiciones.html` y Doc), a partir de lo que publica Shopify (términos, reembolsos y envíos) y de cómo funcionan los pedidos por WhatsApp.
 - Videos: los seis Shorts aprobados por el comité que ya están en el canal, colocados en Unidad, Atención domiciliaria, Telemedicina y Prevención. «Cómo llegar» de las dos sedes abre su reel de Instagram.
-- Corporativo: «Lo que gana la organización» con nueve preguntas (cinco de empresa y cuatro de aseguradora).
+- Corporativo: «Lo que gana la organización» con nueve preguntas (cinco de empresa y cuatro de aseguradora). Va de primera. Sin corchetes en la página, y el formulario abre WhatsApp o el correo.
+- Cuidamos tu piel: fuera péptidos, otros servicios y beneficios; quedan tres áreas. Foto del encabezado con IA (Magnific, GPT 2.6): láser en la cara, en el consultorio de CTH.
 - Nada de esto afecta a las otras marcas: no hay entrada nueva en el Registro de cambios del plan común.
