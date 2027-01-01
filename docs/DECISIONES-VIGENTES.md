@@ -351,7 +351,7 @@ Reemplaza, solo para los productos, «la web no vende ni muestra precios» (11 n
 
 ## Artículos de «Aprende» y casos (23 y 29 dic 2026, Jenny)
 
-- **Aprobaciones:** los casos y todos los artículos, los de la página actual y los de la nueva, están evaluados y aprobados por la Dra. Milagros. No se le vuelven a enviar. Los textos nuevos de Fisiatría (21 dic) no son un artículo y siguen pendientes.
+- **Aprobaciones:** los casos y todos los artículos, los de la página actual y los de la nueva, están evaluados y aprobados por la Dra. Milagros. No se le vuelven a enviar. Los textos nuevos de Fisiatría (21 dic) también están validados (Jenny, 1 ene 2027).
 - **Permiso de los pacientes:** se usan sus casos sin exponer sus nombres.
 - **«¿Qué es un apósito?» queda como artículo propio** (se reconfirma lo del 9 dic).
 - **«Aprende» en el inicio:** tres artículos en carrusel, en este orden: quemaduras por fuegos artificiales, qué apósito usar y diferencia entre gasa y apósito. Reemplazan las tres tarjetas anteriores.

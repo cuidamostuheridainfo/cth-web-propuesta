@@ -10,7 +10,6 @@ De nuestro lado no queda nada por adelantar hasta que llegue algo de esta lista.
 |---|---|---|
 | Ocho respuestas para los textos legales (enviadas el 1 ene) | CTH | Completar los corchetes en las dos páginas y en los dos Docs |
 | Revisión de la política y los términos | Abogado | Quitar el aviso de borrador y poner la fecha |
-| Validación de los textos de Fisiatría y lectura de las preguntas de Corporativo que hablan de heridas que se complican | Dra. Milagros | Aplicar sus cambios |
 | Fecha de publicación | Jenny y CTH | Seguir `MIGRACION-CTH.md` |
 
 No impiden publicar: el video del alginato en YouTube (va en CovaWound Alginate y Alginate Ag); los archivos originales de «Cómo llegar»; el permiso del reel del Dr. Carlos Blanca; la lista de zonas a domicilio; la revisión de Daniel de las preguntas de Corporativo; una foto real del equipo láser.
@@ -125,7 +124,7 @@ Selección en `DECISIONES-VIGENTES.md` (15 dic). Siguen:
 
 ## Fisiatría (21 dic)
 
-- **Dra. Milagros:** validar los textos nuevos de `fisiatria.html`: «cicatrices que limitan el movimiento» en la lista, la tarjeta «Cicatrices que limitan el movimiento» y «mide cuánto se mueve cada articulación (evaluación funcional)».
+- ~~**Dra. Milagros:** validar los textos nuevos de `fisiatria.html`: «cicatrices que limitan el movimiento» en la lista, la tarjeta «Cicatrices que limitan el movimiento» y «mide cuánto se mueve cada articulación (evaluación funcional)».~~ **Cerrado el 1 ene 2027:** ya los validó (Jenny). No se le vuelven a enviar.
 - **Reel del Dr. Carlos Blanca** sobre cicatrices que limitan el movimiento: Jenny pidió permiso para usarlo en la página. Si dicen que sí, es el video de Fisiatría que faltaba (subirlo al canal de YouTube cuando llegue la invitación).
 - El Dr. Carlos Blanca (Medicina Física) no está en el equipo de la web: entra en la pregunta 7 del comité (fichas de los médicos que faltan). **1 ene 2027:** llegaron las fichas de la Dra. Marianela Rojas, el Dr. Jesús Lozada y Carmen Ayala (publicadas). **Cerrado el mismo día (respuesta de la Dra. Milagros al mensaje de Jenny):** el Dr. Carlos Blanca, la Dra. Julia Mendoza, la Dra. Lenys Peña y el Dr. José Gregorio Barrio no se publican todavía como parte del equipo. No se vuelve a preguntar por ellos.
 - **Estética facial del Dr. Lozada (1 ene 2027):** el comité pidió publicarla (21 dic), pero su pieza no la nombra y no está decidido dónde va mientras Cuidamos tu piel siga «Próximamente». No se agregó a su ficha.
