@@ -50,7 +50,8 @@ Exportación de 16 meses (fuera del repositorio: `Documents\CTH WEB\linea-base-s
 
 ## Redirecciones preparadas (1 ene 2027)
 
-- `docs/preparado-migracion/_redirects`: 86 reglas 301, creadas con `node herramientas/generar-redirecciones.js` desde `docs/seo/inventario-shopify.tsv`. Un cambio de destino se hace en el inventario y se vuelve a correr; el generador revisa que cada destino exista y que no haya cadenas.
+- `docs/preparado-migracion/_redirects`: 144 reglas 301, creadas con `node herramientas/generar-redirecciones.js` desde `docs/seo/inventario-shopify.tsv`. Un cambio de destino se hace en el inventario y se vuelve a correr; el generador revisa que cada destino exista y que no haya cadenas.
+- **Incluyen las redirecciones que ya tenía Shopify** (53, leídas del administrador el 1 ene 2027; `docs/seo/redirecciones-shopify.tsv`): 48 van directo a la página final, sin las cadenas de Shopify, y cinco eran de productos de farmacia retirados y responden 404. Cinco que terminaban en el apósito equivocado (con o sin plata) se corrigieron.
 - **410:** Cloudflare Pages no lo admite en `_redirects`. Las 28 direcciones marcadas 410 responden 404 con `404.html` (para Google es equivalente).
 - **Probado con el simulador de Cloudflare (`wrangler pages dev`):** las direcciones del inventario y las de comodín llegan en un solo salto a una página que existe, también las que llevan «®».
 - `/pages/privacy` y `/policies/privacy-policy` van a `politica-de-privacidad.html`, que es un borrador en revisión legal: **no se publica la web hasta que esté aprobada.** Igual con `terminos-y-condiciones.html`, adonde van las políticas de términos, reembolsos y envíos de Shopify.
@@ -66,7 +67,7 @@ Exportación de 16 meses (fuera del repositorio: `Documents\CTH WEB\linea-base-s
 
 1. **Search Console:** visitas exportadas y analizadas el 8 dic (arriba). Faltan las decisiones de Jenny y revisar los enlaces externos (informe «Enlaces» de Search Console).
 2. **Administrador de Shopify**:
-   - las redirecciones que ya existen (Tienda online → Navegación → Redirecciones de URL), para no crear cadenas;
+   - ~~las redirecciones que ya existen~~: leídas e incluidas el 1 ene 2027;
    - qué productos tiene cada colección (la consulta pública se cortó por límite de consultas);
    - las páginas ocultas que no aparecen en el mapa del sitio.
 3. ~~Contenido de los 32 artículos.~~ **Cerrado el 1 ene 2027:** solo van cuatro, ya hechos. Falta confirmar los destinos de los demás. Colágeno: los dos artículos van directo a `/productos`, para no crear una cadena.

@@ -11,10 +11,6 @@ var filas = fs.readFileSync(path.join(R, 'docs/seo/inventario-shopify.tsv'), 'ut
 });
 // Direcciones viejas que Google tuvo (Search Console, 16 meses) y no están en el mapa del sitio.
 var EXTRA = [
-  ['/products/covawound-hydrocolloid-aposito-1', '/products/covalon-covawound-hydrocolloid-aposito-1'],
-  ['/products/covawound-hydrocolloid-aposito', '/products/covalon-covawound-hydrocolloid-aposito'],
-  ['/products/covawound-aposito-alginato-calcio-plata', '/products/covalon-covawound-aposito-alginato-calcio-plata'],
-  ['/products/covawound-foam-aposito-1', '/products/covalon-covawound-foam-aposito-1'],
   ['/products/covalon-covawound-aposito-1', '/productos?m=covalon&f=covawound'],
   ['/products/platsul-a%C2%AE-crema-de-application-topica-dermica', '/products/platsul-a%C2%AE-crema-de-aplicacion-topica-dermica'],
   [B + '/diferencia-entre-aposito-gasa', B + '/diferencia-entre-aposito-y-gasa'],
@@ -22,6 +18,30 @@ var EXTRA = [
   [B + '/diferencia-en-tre-aposito-y-gasa', B + '/diferencia-entre-aposito-y-gasa'],
   [B + '/diferencia-mejor-aposito-gasa', B + '/diferencia-entre-aposito-y-gasa']
 ];
+// Redirecciones que ya tenía Shopify (53, leídas del administrador el 1 ene 2027): docs/seo/redirecciones-shopify.tsv.
+// Muchas van en cadena; aquí cada una lleva directo a la página final. Las que terminan en un producto retirado responden 404.
+var YA = {}, INV = {};
+filas.forEach(function (f) { INV[f.de] = f; });
+fs.readFileSync(path.join(R, 'docs/seo/redirecciones-shopify.tsv'), 'utf8').split(/\r?\n/).slice(1).filter(Boolean).forEach(function (l) { var c = l.split('\t'); YA[c[0]] = c[1]; });
+// En Shopify, estas cinco terminan en el apósito equivocado (con plata en lugar de sin plata, o al revés): aquí van según su nombre.
+var AG = '/products/covalon-covawound-aposito-alginato-calcio-plata', SIN = '/products/covalon-covawound-aposito-alginato-calcio';
+YA['/products/covawound-alginate-aposito'] = SIN;
+YA['/products/copia-de-covawound%E2%84%A2-alginate-aposito-de-alginato-de-calcio'] = SIN;
+YA['/products/covawound-aposito-con-plata'] = AG;
+YA['/products/aposito-de-alginato-de-calcio-con-plata-covawound-alginate-ag'] = AG;
+YA['/products/colactive%C2%AE-plus-ag-aposito-de-matriz-de-colageno-y-alginato'] = '/products/covalon-colactive-ag-aposito-alginato-plata';
+var VIEJAS = [], sinDestino = 0;
+Object.keys(YA).forEach(function (de) {
+  var a = YA[de], n = 0;
+  while (YA[a] && n++ < 10) a = YA[a];
+  var f = INV[a];
+  if (f && f.accion === '410') { sinDestino++; return; }
+  if (f && f.accion === '301') a = f.a;
+  VIEJAS.push([de, a]);
+  // «™» y «®» pueden llegar con el código en minúsculas.
+  var min = de.replace(/%[0-9A-F]{2}/g, function (x) { return x.toLowerCase(); });
+  if (min !== de) VIEJAS.push([min, a]);
+});
 // Direcciones propias de la tienda de Shopify.
 var TIENDA = [['/collections', '/productos'], ['/products', '/productos'], ['/cart', '/pedido'], ['/search', '/productos'], ['/policies/privacy-policy', '/politica-de-privacidad'],
   ['/policies/terms-of-service', '/terminos-y-condiciones'], ['/policies/refund-policy', '/terminos-y-condiciones'], ['/policies/shipping-policy', '/terminos-y-condiciones']];
@@ -53,7 +73,7 @@ function revisar(r) {
 var titulos = { 'página': 'Páginas y casos clínicos', 'artículo': 'Artículos del blog que no pasan a la web nueva', 'colección': 'Colecciones de la tienda', producto: 'Productos que no están en las listas de CTH' };
 var grupos = Object.keys(titulos).map(function (t) {
   return [titulos[t], filas.filter(function (f) { return f.tipo === t && f.accion === '301'; }).map(function (f) { return [f.de, f.a]; })];
-}).concat([['Direcciones viejas con visitas o impresiones en Google, fuera del mapa del sitio', EXTRA], ['Direcciones propias de Shopify', TIENDA], ['Con comodín', COMODIN]]);
+}).concat([['Direcciones viejas con visitas o impresiones en Google, fuera del mapa del sitio', EXTRA], ['Redirecciones que ya tenía Shopify', VIEJAS], ['Direcciones propias de Shopify', TIENDA], ['Con comodín', COMODIN]]);
 
 var todas = {}, n = 0, txt = '# Redirecciones permanentes de la tienda de Shopify a la web nueva de cuidamostuherida.com.\n' +
   '# Lo crea herramientas/generar-redirecciones.js con docs/seo/inventario-shopify.tsv: no se edita a mano.\n' +
@@ -71,6 +91,6 @@ grupos.forEach(function (g) {
 filas.forEach(function (f) { if (f.accion === 'Conservar' && (todas[f.de] || !fs.existsSync(path.join(R, archivo(f.de))))) fallas.push('Se conserva, pero no tiene página o tiene redirección: ' + f.de); });
 filas.forEach(function (f) { if (['Conservar', '301', '410'].indexOf(f.accion) < 0) fallas.push('Sin decidir: ' + f.de); });
 fs.writeFileSync(path.join(R, 'docs/preparado-migracion/_redirects'), txt);
-console.log(n + ' reglas activas; ' + filas.filter(function (f) { return f.accion === 'Conservar'; }).length + ' direcciones se conservan; ' + filas.filter(function (f) { return f.accion === '410'; }).length + ' responden 404');
+console.log(n + ' reglas activas; ' + filas.filter(function (f) { return f.accion === 'Conservar'; }).length + ' direcciones se conservan; ' + filas.filter(function (f) { return f.accion === '410'; }).length + ' responden 404; ' + sinDestino + ' redirecciones viejas de productos retirados, sin regla');
 if (faltan.length) console.log('En espera:\n  ' + faltan.join('\n  '));
 if (fallas.length) { console.log('FALLAS:\n  ' + fallas.join('\n  ')); process.exitCode = 1; }
