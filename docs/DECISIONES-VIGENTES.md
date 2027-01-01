@@ -49,7 +49,7 @@ Solo se agregan decisiones. Si una cambia, se marca la anterior como superada co
 
 ## SEO
 
-- Conservar las rutas del blog `/blogs/aprenda-mas/<slug>`. Decisión URL por URL con datos de Search Console. 301 de servidor, sin cadenas; 404 o 410 si no hay equivalente real.
+- Conservar las rutas del blog `/blogs/aprenda-mas/<slug>` (desde el 1 ene 2027, solo las de los cuatro artículos de «Aprende»). Decisión URL por URL con datos de Search Console. 301 de servidor, sin cadenas; 404 o 410 si no hay equivalente real.
 
 ## Estructura del sitio (9 nov 2026, pedido de Daniel a través de Jenny)
 
@@ -242,7 +242,7 @@ Reemplaza, solo para los productos, «la web no vende ni muestra precios» (11 n
 
 ## Casos clínicos, preguntas frecuentes y lista «Web» (9 dic 2026, Jenny)
 
-- **Casos clínicos (D6):** los 11 casos del sitio actual no se retiran. Se editan y se suman los nuevos que enviará la Dra. Milagros Jaimes.
+- **Casos clínicos (D6), cambiado el 1 ene 2027 (Jenny):** en la web nueva van solo los casos de Historias reales (hoy cinco) y los nuevos que envíe la Dra. Milagros Jaimes. Las 11 páginas de casos del sitio actual no se pasan: 27 visitas de Google en 16 meses. Reemplaza la decisión del 9 dic de conservarlas.
 - **Preguntas frecuentes, repartidas en tres:** servicios, en la página de preguntas frecuentes; productos, en la descripción de cada subfamilia del catálogo; cuidados, en los artículos que se conservan, con validación de la Dra. Milagros.
 - **Lista «Web» de YouTube:** existe desde el 9 dic (`PLaPXRoqKKLoQ`). Desde ahora solo salen en «Aprende» los Shorts que Social Media agregue a esa lista.
 - **Artículos repetidos (D4):** los dos de colágeno se unen en `colageno-acelera-cicatrizacion`. «¿Qué es un apósito?» (`diferencias-aposito-gasa`) se conserva como artículo propio y recibe el de «¿Qué compone a un apósito?» (`cual-es-la-diferencia-entre-una-gasa-y-un-aposito`). `diferencia-entre-aposito-y-gasa` se conserva. Redirecciones 301, al migrar.
@@ -367,5 +367,6 @@ Reemplaza, solo para los productos, «la web no vende ni muestra precios» (11 n
 
 - **Los artículos llevan la cabecera y el pie del sitio,** como las demás páginas.
 - **«¿Qué es un apósito?»** va como artículo normal, no en carrusel: responde la pregunta en la primera frase, que es lo que Google muestra.
-- **Lista de todos los artículos** en `aprende/index.html`, con los que se conservan según el inventario SEO.
+- **Una página por producto (Jenny, 1 ene):** 19, en `products/<ruta>.html`, con la dirección que Google ya conoce. La web nueva no usa Shopify: solo se conserva el texto de la dirección. La descripción va arriba, una sola vez, con «Ver más», y debajo «Desde USD …» y las presentaciones; antes se repetía en cada presentación. Los enlaces viejos del catálogo (`?m=&f=&s=`) llevan a estas páginas.
+- **«Aprende» queda con cuatro artículos:** quemaduras por fuegos artificiales, qué es un apósito, qué apósito usar y diferencia entre gasa y apósito. **Los otros 26 del blog no se pasan a la web nueva** (Jenny, 1 ene, con los datos de Search Console): sumaron 64 visitas de Google en 16 meses y llenan la página sin ser útiles. Siguen en la web actual hasta publicar; al migrar, cada dirección va con 301 a su equivalente o con 410 si no lo tiene. Reemplaza la lista por temas del mismo día y, para esos 26, la regla de conservar las rutas del blog (30 oct).
 - **«Abierto ahora»** en las sedes y en el pie, con la hora de Caracas. CTH no atiende el 1 de enero, el 1 de mayo, el 24 de junio, el 5 de julio, el 12 de octubre ni el 25 de diciembre; los demás feriados, atiende normal. **La web no dice «cerrado»** ni por feriado ni por horario, porque CTH responde por WhatsApp: cuando las sedes no atienden, el aviso no sale.

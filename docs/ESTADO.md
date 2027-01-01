@@ -19,7 +19,7 @@
 - **Tres personas más en el equipo de Unidad,** con las piezas que envió CTH: Dr. Jesús Lozada (cirugía plástica, jueves de 8:00 a. m. a 12:00 p. m.), Dra. Marianela Rojas (medicina interna e infectología, jueves de 8:00 a. m. a 12:00 p. m.) y Carmen Ayala (enfermera, coordinadora de la Unidad, lunes a viernes de 8:00 a. m. a 5:00 p. m.). Son siete personas publicadas.
 - Vuelven los botones «Cirugía plástica» y «Medicina interna e infectología». Los tres salen también en «Cuidado de heridas».
 - Servicios: los de sus piezas. Retratos recortados de las piezas, en `assets/equipo/`.
-- **«Aprende» completo:** los tres artículos en carrusel llevan la cabecera, el menú, el carrito y el pie del sitio; página nueva de «¿Qué es un apósito?» (texto aprobado por la Dra. Milagros, más el aviso del hidrocoloide en el pie diabético), y lista de todos los artículos en `aprende/index.html`, adonde lleva «Ver todos los artículos». La lista tiene los 30 artículos que se conservan: cuatro con página nueva y 26 que, por ahora, abren la web actual.
+- **«Aprende» completo:** los tres artículos en carrusel llevan la cabecera, el menú, el carrito y el pie del sitio; página nueva de «¿Qué es un apósito?» (texto aprobado por la Dra. Milagros, más el aviso del hidrocoloide en el pie diabético), y `aprende/index.html`, adonde lleva «Ver todos los artículos», con esos cuatro artículos. Los otros 26 del blog no se pasan a la web nueva (Jenny, 1 ene): 64 visitas de Google en 16 meses.
 - **«Abierto ahora»:** en las dos sedes de Unidad y en el pie de todas las páginas, con la hora de Caracas. CTH no atiende el 1 de enero, el 1 de mayo, el 24 de junio, el 5 de julio, el 12 de octubre ni el 25 de diciembre: esos días, los fines de semana y fuera de horario no se muestra nada.
 - **Imágenes más livianas:** fotos grandes en WebP (las de Atención domiciliaria, Telemedicina, Fisiatría, Corporativo, Cumbre y los artículos pesan menos de la mitad), carga diferida de las que están más abajo y medidas declaradas.
 - **Arreglos menores:** «Escríbenos» de Preguntas frecuentes abre WhatsApp (antes apuntaba a su propia sección); año del pie, 2027.
@@ -115,7 +115,7 @@
 
 - **Search Console, las cuatro decisiones cerradas:**
   - artículos repetidos: se unen los de colágeno; «¿Qué es un apósito?» se conserva como artículo propio (Google lo muestra para esa búsqueda, posición 5,7);
-  - casos clínicos: no se retiran, se editan y llegan otros nuevos de la Dra. Milagros;
+  - casos clínicos: no se retiran, se editan y llegan otros nuevos de la Dra. Milagros (cambiado el 1 ene 2027: solo van los de Historias reales);
   - los 16 productos de minoristas: 410 al migrar;
   - preguntas frecuentes: repartidas en servicios, productos y cuidados.
 - **Preguntas frecuentes:** 12 en una sola lista (antes 29, repartidas en siete temas). Los enlaces de otras páginas abren la pregunta que corresponde. Por validar con la Dra. Milagros: https://claude.ai/artifact/4pu71gSXBqzqUMFiCdVA4F.
@@ -206,6 +206,7 @@ Páginas nuevas (19 nov), con la misma cabecera y el mismo pie:
 | `pedido.html` (4 dic) | «Tu pedido»: productos, cantidades y total; lo envía por WhatsApp | `WEB-PEDIDO` |
 | `cita.html` | «Solicita tu cita» para pacientes y familiares: abre WhatsApp o el correo con el mensaje listo | `WEB-CITA` |
 | `productos.html` | Catálogo por niveles: marcas › familias › subfamilias › productos (4 dic) | `WEB-PRODUCTOS` |
+| `products/<ruta>.html` (19, 1 ene 2027) | Una página por producto, con sus presentaciones, precios y pedido. Las crea `herramientas/generar-productos.js` | `WEB-PRODUCTOS` |
 | `producto.html` | Ya no se usa (4 dic): lleva al catálogo | — |
 | `caso.html?c=<id>` (16 dic) | Ficha de un caso de éxito de Historias reales, armada con `assets/casos.js` | `WEB-CASOS` |
 
@@ -227,9 +228,9 @@ Revisión del 11 nov: las nueve páginas sin enlaces internos rotos, sin errores
 4e. **Páginas con beneficios vacíos (9 dic):** Atención domiciliaria, Telemedicina, Unidad, Fisiatría, `laser.html` y Prevención de complicaciones, revisadas (Prevención cerrada el 16 dic; falta su foto). **Cuidamos tu piel y Corporativo esperan la información del comité.** Unidad: cambiar el enlace «Conoce Fisiatría avanzada y terapia láser →» de `assets/equipo.js`.
 4f. **Videos de Instagram (15 dic):** Social Media los sube como Shorts a la lista «Web»; al llegar, se colocan en cada página (selección en `DECISIONES-VIGENTES.md`).
 4g. **Tabla de preguntas para la Dra. Milagros y el comité (15 dic):** la Dra. Milagros respondió el 17 dic (aplicado); el comité respondió solo los videos. El resto llega después (ver `PENDIENTES.md`).
-4h. **Historias reales (16 dic):** publicadas con cinco casos (21 dic). Siguen los demás casos que edite la Dra. Milagros y los 11 del sitio actual (D6).
-4i. **Artículos de «Aprende» (29 dic):** los tres carruseles están en la propuesta. «¿Qué es un apósito?» y la lista de artículos, hechos el 1 ene. Siguen los otros 26 artículos del blog, al migrar.
-5. Inventario SEO y mapa de redirecciones: **inventario hecho el 24 nov** (`docs/MIGRACION-CTH.md` y `docs/seo/inventario-shopify.tsv`, 111 direcciones con su propuesta). Faltan las decisiones D1, D3 y D5 (D4 y D6, cerradas el 9 dic) y los datos del administrador de Shopify; después se arma `_redirects`.
+4h. **Historias reales (16 dic):** publicadas con cinco casos (21 dic). Siguen solo los casos nuevos que envíe la Dra. Milagros; las 11 páginas de casos del sitio actual no se pasan (Jenny, 1 ene 2027).
+4i. **Artículos de «Aprende» (29 dic):** los tres carruseles están en la propuesta. «¿Qué es un apósito?» y la lista de artículos, hechos el 1 ene. Los otros 26 del blog no se pasan (1 ene).
+5. Inventario SEO y mapa de redirecciones: **inventario hecho el 24 nov** (`docs/MIGRACION-CTH.md` y `docs/seo/inventario-shopify.tsv`, 111 direcciones con su propuesta). Falta la decisión D5, la política de privacidad (D1 y D3, cerradas el 1 ene 2027) y los datos del administrador de Shopify; después se arma `_redirects`.
 6. Al migrar CTH a Cloudflare Pages (después de la Cumbre): evaluación de seguridad de los datos médicos, envío de los formularios y aplicación de las piezas del grupo.
 
 ## Fases del proyecto

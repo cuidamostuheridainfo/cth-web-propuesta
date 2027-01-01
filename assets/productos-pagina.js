@@ -4,7 +4,8 @@
      productos.html                         → las marcas (Covalon, Platsul)
      productos.html?m=<marca>               → las familias de la marca (CovaWound™, ColActive® PLUS…)
      productos.html?m=<marca>&f=<familia>   → las subfamilias (Hydrocolloid con borde…); si hay una sola, pasa directo
-     …&s=<subfamilia>                       → los productos: tarjeta con el nombre y «Ver y pedir»; al tocarla se abre
+     products/<ruta>.html                   → los productos de una subfamilia (1 ene 2027; antes, productos.html?…&s=,
+                                              que ahora lleva a esa página). La crea herramientas/generar-productos.js: tarjeta con el nombre y «Ver y pedir»; al tocarla se abre
                                               con descripción, presentación, precio y los botones.
    No se muestra la existencia. Botones: «Agregar al pedido» (assets/pedido.js), «Consultar disponibilidad» y
    «Consulta con un especialista» (WhatsApp, código WEB-PRODUCTOS). La web no cobra.
@@ -47,8 +48,14 @@
     productosDe(x).forEach(function (p) { if (p.precio != null && (min === null || p.precio < min)) min = p.precio; });
     return min;
   }
+  // En las páginas de producto (products/) las rutas suben un nivel: data-base="../".
+  var BASE = cat.getAttribute('data-base') || '';
   function url(m, f, s) {
-    return 'productos.html' + (m ? '?m=' + encodeURIComponent(m) : '') + (f ? '&f=' + encodeURIComponent(f) : '') + (s ? '&s=' + encodeURIComponent(s) : '');
+    if (s) {
+      var x = buscar((buscar((buscar(MARCAS, m) || {}).familias, f) || {}).subfamilias, s);
+      if (x && x.ruta) return BASE + 'products/' + encodeURIComponent(x.ruta) + '.html';
+    }
+    return BASE + 'productos.html' + (m ? '?m=' + encodeURIComponent(m) : '') + (f ? '&f=' + encodeURIComponent(f) : '') + (s ? '&s=' + encodeURIComponent(s) : '');
   }
   function plural(n, uno, varios) { return n + ' ' + (n === 1 ? uno : varios); }
 
@@ -57,9 +64,13 @@
     var sp = new URLSearchParams(window.location.search);
     q = { m: sp.get('m') || '', f: sp.get('f') || '', s: sp.get('s') || '' };
   } catch (e) { q = { m: '', f: '', s: '' }; }
+  var esPagina = !!cat.getAttribute('data-s');
+  if (esPagina) q = { m: cat.getAttribute('data-m'), f: cat.getAttribute('data-f'), s: cat.getAttribute('data-s') };
   var marca = buscar(MARCAS, q.m);
   var fam = marca && buscar(marca.familias, q.f);
   var sub = fam && (buscar(fam.subfamilias, q.s) || (fam.subfamilias.length === 1 ? fam.subfamilias[0] : null));
+  // Los enlaces viejos (productos.html?m=…&f=…&s=…) llevan a la página propia del producto.
+  if (sub && !esPagina) { window.location.replace(url(marca.id, fam.id, sub.id)); return; }
 
   // ---------- Piezas comunes ----------
   function ruta(partes) {
@@ -70,9 +81,10 @@
       }).join('') + '</nav>';
   }
   function cabecera(partes, titulo, texto, volver, subtitulo) {
+    var tit = esPagina ? 'h1' : 'h2';
     return '<div style="display: flex; flex-direction: column; gap: 10px;">' + ruta(partes) +
-      '<h2 style="margin: 4px 0 0; font-size: 30px; line-height: 1.2; font-weight: 700; color: #013451;">' + esc(titulo) +
-        (subtitulo ? '<span style="display: block; margin-top: 6px; font-size: 17px; line-height: 1.4; font-weight: 500; color: #167E89;">' + esc(subtitulo) + '</span>' : '') + '</h2>' +
+      '<' + tit + ' style="margin: 4px 0 0; font-size: 30px; line-height: 1.2; font-weight: 700; color: #013451;">' + esc(titulo) +
+        (subtitulo ? '<span style="display: block; margin-top: 6px; font-size: 17px; line-height: 1.4; font-weight: 500; color: #167E89;">' + esc(subtitulo) + '</span>' : '') + '</' + tit + '>' +
       (texto ? '<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #514C4C;">' + texto + '</p>' : '') +
       (volver ? '<a href="' + volver.href + '" style="align-self: flex-start; font-size: 15px; font-weight: 700; color: #167E89;">← ' + esc(volver.t) + '</a>' : '') +
     '</div>';
@@ -88,7 +100,7 @@
     // Foto hecha con IA que lo indica en su nombre («…-ilustrativa-…»): lleva el rótulo en la foto grande (10 dic).
     var rotuloIA = lleno && /-ilustrativa-/i.test(src)
       ? '<span style="position: absolute; left: 10px; bottom: 10px; padding: 3px 10px; border-radius: 999px; background: rgba(1,52,81,.78); color: #FFFFFF; font-size: 12px;">Imagen ilustrativa</span>' : '';
-    return '<div class="' + (clase || '') + '" style="' + base + (rotuloIA ? ' position: relative;' : '') + '"><img src="' + esc(src) + '" alt="' + esc(alt) + '" loading="lazy" style="' + img + '">' + rotuloIA + '</div>';
+    return '<div class="' + (clase || '') + '" style="' + base + (rotuloIA ? ' position: relative;' : '') + '"><img src="' + esc(BASE + src) + '" alt="' + esc(alt) + '" loading="lazy" style="' + img + '">' + rotuloIA + '</div>';
   }
   // Foto de la subfamilia y, si hay más (campo fotos), miniaturas que la cambian (8 dic).
   // propias (10 dic): las fotos de un producto (campo fotos del producto); se ven dentro de su tarjeta al abrirlo.
@@ -103,7 +115,7 @@
       '<div class="galeria-principal">' + foto(lista[0], alt, 200, '', true) + '</div>' +
       (lista.length < 2 ? '' : '<div style="display: flex; gap: 8px;">' + lista.map(function (src, i) {
         return '<button type="button" class="galeria-mini' + (i === iPres ? ' galeria-pres' : '') + '" data-src="' + esc(src) + '" aria-label="Ver foto ' + (i + 1) + ' de ' + lista.length + '" aria-pressed="' + (i ? 'false' : 'true') + '" style="flex: 1 1 0; height: 56px; padding: 0; border-radius: 10px; border: 2px solid ' + (i ? '#C9D9DE' : '#167E89') + '; background: #F4F8F9; overflow: hidden; cursor: pointer;">' +
-          '<img src="' + esc(src) + '" alt="" loading="lazy" style="width: 100%; height: 100%; object-fit: ' + (/-ambiente\./i.test(src) ? 'cover' : 'contain') + '; display: block;"></button>';
+          '<img src="' + esc(BASE + src) + '" alt="" loading="lazy" style="width: 100%; height: 100%; object-fit: ' + (/-ambiente\./i.test(src) ? 'cover' : 'contain') + '; display: block;"></button>';
       }).join('') + '</div>') + '</div>';
   }
   function tarjeta(href, img, nombre, detalle, precio) {
@@ -120,7 +132,7 @@
     return '<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 18px;">' + html + '</div>';
   }
   function precioDesde(x) { var d = desde(x); return d !== null ? 'Desde ' + usd(d) : 'Consultar precio'; }
-  var RAIZ = { t: 'Productos', href: 'productos.html' };
+  var RAIZ = { t: 'Productos', href: BASE + 'productos.html' };
 
   // ---------- Nivel 1: marcas ----------
   if (!marca) {
@@ -135,7 +147,7 @@
   // ---------- Nivel 2: familias de la marca ----------
   if (!fam) {
     document.title = marca.nombre + ' · Productos · CTH · Propuesta para revisión';
-    cat.innerHTML = cabecera([RAIZ, { t: marca.nombre }], marca.nombre, 'Elige una familia de productos.', { t: 'Todas las marcas', href: 'productos.html' }) +
+    cat.innerHTML = cabecera([RAIZ, { t: marca.nombre }], marca.nombre, 'Elige una familia de productos.', { t: 'Todas las marcas', href: BASE + 'productos.html' }) +
       rejilla(marca.familias.map(function (f) {
         var una = f.subfamilias.length === 1;
         var det = una ? plural(productosDe(f).length, 'producto', 'productos') : plural(f.subfamilias.length, 'tipo', 'tipos') + ' · ' + plural(productosDe(f).length, 'producto', 'productos');
@@ -157,23 +169,11 @@
   // ---------- Nivel 4: productos de la subfamilia ----------
   var una = fam.subfamilias.length === 1;
   var grupo = sub.titulo || (fam.nombre + (una ? '' : ' ' + sub.nombre));
-  document.title = grupo + ' · Productos · CTH · Propuesta para revisión';
   var partes = [RAIZ, { t: marca.nombre, href: url(marca.id) }].concat(una ? [{ t: fam.nombre }] : [{ t: fam.nombre, href: url(marca.id, fam.id) }, { t: sub.nombre }]);
   var volver = una ? { t: marca.nombre, href: url(marca.id) } : { t: fam.nombre, href: url(marca.id, fam.id) };
-  // Usos por presentación (Jenny, 10 dic): si el producto lleva «usos», reemplaza el texto de la sección «# Usos»
-  // de la descripción de la subfamilia (por ejemplo, el formato para el sacro solo se usa en esa zona).
-  function textoDe(p) {
-    if (!p.usos || !sub.descripcion) return sub.descripcion;
-    var dentro = false, out = [];
-    sub.descripcion.split('\n').forEach(function (l) {
-      if (/^#\s+/.test(l)) {
-        dentro = /^#\s+Usos\s*$/.test(l);
-        out.push(l);
-        if (dentro) out.push(p.usos);
-      } else if (!dentro || /^!\s+/.test(l)) out.push(l);
-    });
-    return out.join('\n');
-  }
+  // La descripción va arriba, una sola vez (1 ene 2027; antes se repetía en cada presentación al abrirla).
+  // Usos por presentación (Jenny, 10 dic): si el producto lleva «usos», se ven en su tarjeta
+  // (por ejemplo, el formato para el sacro solo se usa en esa zona).
   function descripcionHtml(texto) {
     var desc = texto ? esc(texto) : '[Descripción según la ficha del fabricante]';
     // «Ver más» (Jenny, 7 dic): se ve la primera oración; el resto se abre con el botón. Los avisos
@@ -233,9 +233,12 @@
   var icoCarro = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6h15l-1.5 9h-12z"></path><path d="M6 6L5 3H2"></path><circle cx="9" cy="20" r="1.4"></circle><circle cx="18" cy="20" r="1.4"></circle></svg>';
 
   cat.innerHTML =
-    '<div style="display: flex; flex-wrap: wrap; gap: 20px 28px; align-items: center;">' +
+    '<div style="display: flex; flex-wrap: wrap; gap: 20px 28px; align-items: flex-start;">' +
       galeria(sub, grupo) +
-      '<div style="flex: 1 1 320px; min-width: 0;">' + cabecera(partes, grupo, plural(sub.productos.length, 'producto', 'productos') + '. Toca uno para ver su precio y pedirlo.', volver, sub.subtitulo) + '</div>' +
+      '<div style="flex: 1 1 320px; min-width: 0;">' + cabecera(partes, grupo, '', volver, sub.subtitulo) +
+        '<div class="desc-producto" style="margin-top: 14px; display: flex; flex-direction: column; gap: 8px;">' + descripcionHtml(sub.descripcion) + '</div>' +
+        '<p style="margin: 16px 0 0; font-size: 20px; font-weight: 700; color: #013451;">' + (sub.productos.length === 1 && sub.productos[0].precio != null ? usd(sub.productos[0].precio) : precioDesde(sub)) + (desde(sub) !== null ? ' <span style="font-size: 15px; font-weight: 400; color: #514C4C;">por unidad</span>' : '') + '</p>' +
+        '<p style="margin: 6px 0 0; font-size: 16px; line-height: 1.6; color: #514C4C;">' + (sub.productos.length === 1 ? 'Una presentación. Tócala para pedirla.' : sub.productos.length + ' presentaciones. Toca una para ver su precio y pedirla.') + '</p></div>' +
     '</div>' +
     '<div id="lista-productos" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 14px;">' +
       sub.productos.map(function (p, i) {
@@ -257,7 +260,7 @@
     return '<div style="display: flex; flex-wrap: wrap; gap: 18px 32px; padding-top: 16px;">' +
         (p.fotos ? galeria(sub, nombre, p.fotos) : '') +
         '<div style="flex: 1 1 280px; min-width: 0; display: flex; flex-direction: column; gap: 10px;">' +
-          descripcionHtml(textoDe(p)) +
+          (p.usos ? '<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #514C4C;"><strong style="color: #013451;">Usos.</strong> ' + esc(p.usos) + '</p>' : '') +
           '<p style="margin: 0; font-size: 15px; color: #013451;"><strong>Presentación:</strong> ' + esc(p.nombre) + ', por unidad</p>' +
           '<p style="margin: 0; font-size: 22px; font-weight: 700; color: #013451;">' + (p.precio != null ? usd(p.precio) + ' <span style="font-size: 15px; font-weight: 400; color: #514C4C;">por unidad</span>' : 'Consultar precio') + '</p>' +
           '<p style="margin: 0; font-size: 13px; color: #514C4C;">Código ' + esc(p.codigo) + '</p>' +
@@ -298,12 +301,17 @@
     var b = gal && p.foto ? gal.querySelector('.galeria-pres') : null;
     if (!b) return;
     b.setAttribute('data-src', p.foto);
-    b.querySelector('img').src = p.foto;
+    b.querySelector('img').src = BASE + p.foto;
     verFoto(b);
   }
   cat.addEventListener('click', function (e) {
     var b = e.target.closest ? e.target.closest('.galeria-mini') : null;
     if (b) verFoto(b);
+    var vm = e.target.closest ? e.target.closest('.ver-mas') : null;
+    if (vm) {
+      var mas = cat.querySelector('.desc-mas'), ab = mas.hidden;
+      mas.hidden = !ab; vm.textContent = ab ? 'Ver menos' : 'Ver más'; vm.setAttribute('aria-expanded', ab ? 'true' : 'false');
+    }
   });
   var lista = document.getElementById('lista-productos');
   lista.addEventListener('click', function (e) {
@@ -325,18 +333,12 @@
       if (it.scrollIntoView) it.scrollIntoView({ block: 'nearest' });
       return;
     }
-    var vm = t.closest('.ver-mas');
-    if (vm) {
-      var mas = it.querySelector('.desc-mas'), ab = mas.hidden;
-      mas.hidden = !ab; vm.textContent = ab ? 'Ver menos' : 'Ver más'; vm.setAttribute('aria-expanded', ab ? 'true' : 'false');
-      return;
-    }
     var n = parseInt(it.getAttribute('data-n'), 10) || 1;
     if (t.closest('.menos')) { if (n > 1) n--; }
     else if (t.closest('.mas')) { if (n < 99) n++; }
     else if (t.closest('.agregar')) {
       if (PEDIDO && PEDIDO.agregar(p.codigo, n)) {
-        it.querySelector('.agregado').innerHTML = 'Agregado a tu pedido: ' + n + ' × ' + esc(p.nombre) + '. <a href="pedido.html" style="color: #167E89;">Ver pedido</a>';
+        it.querySelector('.agregado').innerHTML = 'Agregado a tu pedido: ' + n + ' × ' + esc(p.nombre) + '. <a href="' + BASE + 'pedido.html" style="color: #167E89;">Ver pedido</a>';
         n = 1;
       }
     } else return;

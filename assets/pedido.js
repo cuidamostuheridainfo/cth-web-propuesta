@@ -25,7 +25,7 @@
     return 'USD ' + s[0] + ',' + s[1];
   }
 
-  // Índice por código: nombre completo, presentación, precio y dirección de su subfamilia en el catálogo.
+  // Índice por código: nombre completo, presentación, precio y página de su producto.
   var INDICE = {};
   ((window.CTH_CATALOGO || {}).marcas || []).forEach(function (m) {
     (m.familias || []).forEach(function (f) {
@@ -35,7 +35,7 @@
         (s.productos || []).forEach(function (x) {
           INDICE[x.codigo] = {
             codigo: x.codigo, grupo: grupo, presentacion: x.nombre, precio: x.precio,
-            enlace: 'productos.html?m=' + encodeURIComponent(m.id) + '&f=' + encodeURIComponent(f.id) + '&s=' + encodeURIComponent(s.id)
+            enlace: 'products/' + encodeURIComponent(s.ruta) + '.html'
           };
         });
       });
@@ -99,7 +99,8 @@
     var r = resumen();
     if (!barra) {
       barra = document.createElement('a');
-      barra.href = 'pedido.html';
+      var c = document.getElementById('catalogo');
+      barra.href = ((c && c.getAttribute('data-base')) || '') + 'pedido.html'; // en products/ sube un nivel
       barra.id = 'barra-pedido';
       barra.setAttribute('style', 'position: fixed; left: 16px; bottom: 24px; z-index: 49; max-width: calc(100% - 118px); box-sizing: border-box; display: none; align-items: center; gap: 12px; min-height: 62px; padding: 8px 20px 8px 10px; border-radius: 999px; background: #013451; color: #FFFFFF; text-decoration: none; font-family: Roboto, Arial, sans-serif; box-shadow: 0 8px 22px rgba(1,52,81,.28);');
       document.body.appendChild(barra);

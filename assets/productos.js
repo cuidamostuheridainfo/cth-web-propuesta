@@ -6,6 +6,8 @@
    Cada subfamilia es un título de la lista (por ejemplo «CovaWound Hydrocolloid Con borde»), y su foto es la de la lista.
    Una foto de ambiente (producto en escena, no recortado) se nombra «…-ambiente.jpg»: llena todo el recuadro
    en lugar de verse pequeña al centro (8 dic).
+   ruta (1 ene 2027): la dirección de su página, products/<ruta>.html. Es la que Google ya conoce: no se cambia.
+   Al cambiar algo aquí, correr: node herramientas/generar-productos.js
    Opcionales en la subfamilia (8 dic): titulo y subtitulo (reemplazan «Familia Subfamilia» en la página del
    producto y en el pedido), fotos (fotos adicionales, se ven como miniaturas debajo de la principal) y
    fotoTarjeta (otra foto para la tarjeta de la subfamilia en la página de la familia).
@@ -40,6 +42,7 @@ window.CTH_CATALOGO = {
         subfamilias: [
           {
             id: 'silicone-sin-borde',
+            ruta: 'covalon-covawound-silicone-aposito-autoadherente-espuma-de-silicona-sin-borde',
             nombre: 'Silicone sin borde',
             // Nombre y texto (10 dic, Jenny): mismo texto base en los cuatro Silicone; cambian el exudado y cómo se fija.
             titulo: 'CovaWound™ Silicone sin borde',
@@ -66,6 +69,7 @@ window.CTH_CATALOGO = {
           },
           {
             id: 'silicone-con-borde',
+            ruta: 'covalon-covawound-silicone',
             nombre: 'Silicone con borde',
             // Nombre como en Shopify; texto preparado con la descripción del fabricante y la ficha de Shopify, aprobado por
             // Jenny (10 dic). «Ayuda a aliviar el dolor»: confirmado por la Dra. Milagros para CovaWound (10 dic).
@@ -96,6 +100,7 @@ window.CTH_CATALOGO = {
           },
           {
             id: 'silicone-con-borde-lite',
+            ruta: 'covalon-covawound-silicone-lite-aposito',
             nombre: 'Silicone con borde Lite',
             // Nombre y texto (10 dic, Jenny): mismo texto base en los cuatro Silicone; cambian el exudado y cómo se fija.
             titulo: 'CovaWound™ Silicone con borde Lite',
@@ -122,6 +127,7 @@ window.CTH_CATALOGO = {
           },
           {
             id: 'silicone-sin-borde-lite',
+            ruta: 'covalon-covawound-silicone-aposito-espuma-sin-borde',
             nombre: 'Silicone sin borde Lite',
             // Nombre y texto (10 dic, Jenny): mismo texto base en los cuatro Silicone; cambian el exudado y cómo se fija.
             titulo: 'CovaWound™ Silicone sin borde Lite',
@@ -145,6 +151,7 @@ window.CTH_CATALOGO = {
           },
           {
             id: 'foam-sin-borde',
+            ruta: 'covalon-covawound-foam-aposito-1',
             nombre: 'Foam sin borde',
             // Nombre y texto aprobados por Jenny (10 dic), con la descripción del fabricante.
             titulo: 'CovaWound™ Foam sin borde',
@@ -170,6 +177,7 @@ window.CTH_CATALOGO = {
           },
           {
             id: 'foam-con-borde',
+            ruta: 'covalon-covawound-foam-aposito',
             nombre: 'Foam con borde',
             // Nombre y texto aprobados por Jenny (10 dic), con la descripción del fabricante.
             titulo: 'CovaWound™ Foam con borde',
@@ -194,6 +202,7 @@ window.CTH_CATALOGO = {
           },
           {
             id: 'alginate-sin-plata',
+            ruta: 'covalon-covawound-aposito-alginato-calcio',
             nombre: 'Alginate sin plata',
             // Nombre como en Shopify y texto de Jenny (8 dic), con las reglas de lenguaje del sitio.
             titulo: 'CovaWound™ Alginate',
@@ -225,6 +234,7 @@ window.CTH_CATALOGO = {
           },
           {
             id: 'alginate-con-plata',
+            ruta: 'covalon-covawound-aposito-alginato-calcio-plata',
             nombre: 'Alginate con plata',
             // Nombre como en Shopify y texto de Jenny (8 dic), con las reglas de lenguaje del sitio.
             titulo: 'CovaWound™ Alginate Ag',
@@ -253,6 +263,7 @@ window.CTH_CATALOGO = {
           },
           {
             id: 'super-absorbent',
+            ruta: 'covalon-covawound-superabsorbente',
             nombre: 'Super Absorbent',
             // Nombre y texto aprobados por Jenny (10 dic), con la descripción del fabricante. «Aliviar el dolor»: la Dra. Milagros (10 dic).
             titulo: 'CovaWound™ SuperAbsorbent',
@@ -275,6 +286,7 @@ window.CTH_CATALOGO = {
           },
           {
             id: 'hydrocolloid-sin-borde',
+            ruta: 'covalon-covawound-hydrocolloid-aposito-1',
             nombre: 'Hydrocolloid sin borde',
             // Nombre como en Shopify y texto del fabricante por secciones (17 dic). Exudado según Covalon (leve a moderado): la Dra. Milagros pidió usar lo del fabricante (17 dic).
             titulo: 'CovaWound™ Hydrocolloid sin borde',
@@ -302,6 +314,7 @@ window.CTH_CATALOGO = {
           },
           {
             id: 'hydrocolloid-con-borde',
+            ruta: 'covalon-covawound-hydrocolloid-aposito',
             nombre: 'Hydrocolloid con borde',
             // Nombre como en Shopify y texto del fabricante por secciones (17 dic). Exudado según Covalon (leve a moderado): la Dra. Milagros pidió usar lo del fabricante (17 dic).
             titulo: 'CovaWound™ Hydrocolloid con borde',
@@ -328,6 +341,7 @@ window.CTH_CATALOGO = {
           },
           {
             id: 'hydrocolloid-delgado',
+            ruta: 'covalon-covawound-hydrocolloid-delgado',
             nombre: 'Hydrocolloid delgado / transparente',
             // Nombre como en Shopify y texto del fabricante por secciones (17 dic). Exudado según Covalon (leve a moderado): la Dra. Milagros pidió usar lo del fabricante (17 dic).
             titulo: 'CovaWound™ Hydrocolloid delgado',
@@ -365,6 +379,7 @@ window.CTH_CATALOGO = {
         subfamilias: [
           {
             id: 'sin-plata',
+            ruta: 'covalon-colactive-aposito-colageno-plata',
             nombre: 'Sin plata',
             // Nombre como en Shopify (Jenny, 8 dic).
             titulo: 'ColActive® PLUS',
@@ -395,6 +410,7 @@ window.CTH_CATALOGO = {
           },
           {
             id: 'con-plata',
+            ruta: 'covalon-colactive-ag-aposito-alginato-plata',
             nombre: 'Con plata',
             // Nombre como en Shopify (Jenny, 8 dic): título y, debajo, en letra más pequeña, el subtítulo.
             titulo: 'ColActive® PLUS Ag',
@@ -430,6 +446,7 @@ window.CTH_CATALOGO = {
         subfamilias: [
           {
             id: 'iv-clear',
+            ruta: 'covalon-iv-clear-aposito-antimicrobiano-para-cateter',
             nombre: 'IV Clear™',
             // Nombre y texto aprobados por Jenny (10 dic), con la descripción del fabricante. El aviso lo agregamos nosotras (10 dic):
             // confirmarlo con las instrucciones de uso del fabricante.
@@ -462,6 +479,7 @@ window.CTH_CATALOGO = {
         subfamilias: [
           {
             id: 'surgiclear',
+            ruta: 'covalon-surgiclear®',
             nombre: 'SurgiClear™',
             // Nombre y texto aprobados por Jenny (10 dic), con la descripción del fabricante. El aviso lo agregamos nosotras (10 dic):
             // confirmarlo con las instrucciones de uso del fabricante.
@@ -503,6 +521,7 @@ window.CTH_CATALOGO = {
         subfamilias: [
           {
             id: 'platsul-a-crema',
+            ruta: 'platsul-a®-crema-de-aplicacion-topica-dermica',
             nombre: 'Platsul-A crema',
             foto: 'assets/productos/platsul-a-crema.png',
             // Nombre, subtítulo y texto de la ficha de Shopify de CTH con la descripción del fabricante, por secciones (16 dic).
@@ -531,6 +550,7 @@ window.CTH_CATALOGO = {
         subfamilias: [
           {
             id: 'platsul-a-aerosol',
+            ruta: 'platsul-a®-aerosol',
             nombre: 'Platsul-A aerosol',
             foto: 'assets/productos/platsul-a-aerosol.png',
             fotos: ['assets/productos/platsul-a-aerosol-aplicacion-ambiente.jpg'], // Shopify de CTH (16 dic)
@@ -558,6 +578,7 @@ window.CTH_CATALOGO = {
         subfamilias: [
           {
             id: 'platsul-ag-hilos-de-plata',
+            ruta: 'platsul®-ag-aposito-de-hilo-de-plata',
             nombre: 'Platsul-Ag hilos de plata',
             foto: 'assets/productos/platsul-ag-hilos-de-plata-caja.jpg', // Shopify de CTH (16 dic)
             // Nombre, subtítulo y texto de la ficha de Shopify de CTH con la descripción del fabricante, por secciones (16 dic).
