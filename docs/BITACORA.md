@@ -231,5 +231,5 @@
 - Redirecciones preparadas en `docs/preparado-migracion/` (81 reglas y `404.html`), con `herramientas/generar-redirecciones.js`. Probadas con el simulador de Cloudflare: 122 comprobaciones, sin fallas. Después, con la sesión de Jenny en Shopify, se leyeron las 53 que ya existían (sin cambiar nada) y se agregaron: 144 reglas.
 - Política de privacidad: borrador para el abogado de CTH, en un Doc y en `politica-de-privacidad.html`, con el aviso «Borrador en revisión legal». El enlace del pie de todas las páginas lleva a ella.
 - Términos y condiciones: borrador con el mismo formato (`terminos-y-condiciones.html` y Doc), a partir de lo que publica Shopify (términos, reembolsos y envíos) y de cómo funcionan los pedidos por WhatsApp.
-- Videos: los seis Shorts aprobados por el comité que ya están en el canal, colocados en Unidad, Atención domiciliaria, Telemedicina y Prevención.
+- Videos: los seis Shorts aprobados por el comité que ya están en el canal, colocados en Unidad, Atención domiciliaria, Telemedicina y Prevención. «Cómo llegar» de las dos sedes abre su reel de Instagram.
 - Nada de esto afecta a las otras marcas: no hay entrada nueva en el Registro de cambios del plan común.

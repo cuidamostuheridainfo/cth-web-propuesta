@@ -153,7 +153,7 @@ Selección en `DECISIONES-VIGENTES.md` (15 dic). Siguen:
 
 ## Unidad (14 dic)
 
-- **Videos «Cómo llegar»:** CTH envía los originales de San Bernardino y Altamira (ver «Video guía a cada sede»). **1 ene 2027:** Altamira ya abre su reel de Instagram (`DcuV2ncJjlr`); falta el enlace de San Bernardino. Con los originales, se verán dentro de la página.
+- **Videos «Cómo llegar»:** CTH envía los originales de San Bernardino y Altamira (ver «Video guía a cada sede»). **1 ene 2027:** cada sede abre su reel de Instagram (Altamira `DcuV2ncJjlr`, San Bernardino `DOOdiCpETME`). Con los originales, se verán dentro de la página.
 - **Láser:** cuando CTH avise que está armado, quitar «Próximamente» de la sección del láser de Unidad y revisar los textos con la Dra. Milagros (¿Para qué sirve?: várices y cuidado de la piel todavía no tienen texto validado).
 - **Avisar a la Dra. Milagros** de los dos cambios en sus textos: «ecografía Doppler» en la pregunta frecuente y el láser en «Próximamente» en Unidad. **15 dic:** va en la tabla de preguntas (pregunta 5).
 - ~~**Enfermera Carmen:** Jenny pide a CTH su pieza (foto), su nombre completo y, si se publican, sus días y horario. Va en «Cuidado de heridas», con «Enfermería» y sin especialidad médica. No es la Carmen que atiende los correos de Shopify, salvo que CTH diga lo contrario.~~ **Cerrado el 1 ene 2027:** llegó su pieza (Carmen Ayala) y está en Unidad.
