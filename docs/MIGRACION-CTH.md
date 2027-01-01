@@ -46,7 +46,7 @@ Exportación de 16 meses (fuera del repositorio: `Documents\CTH WEB\linea-base-s
 
 ## Artículos ya hechos en la propuesta (29 dic)
 
-`aprende/consejos-en-caso-de-quemaduras/`, `aprende/que-aposito-usar-en-una-herida/` y `aprende/diferencia-entre-aposito-y-gasa/`: al migrar pasan a `/blogs/aprenda-mas/<slug>`, sin redirección. El texto de «¿Qué es un apósito?» (`diferencias-aposito-gasa`) está aprobado y su página está hecha (1 ene 2027).
+`aprende/consejos-en-caso-de-quemaduras/`, `aprende/que-aposito-usar-en-una-herida/` y `aprende/diferencia-entre-aposito-y-gasa/`: al migrar pasan a `/blogs/aprenda-mas/<slug>`, sin redirección. El texto de «¿Qué es un apósito?» (`diferencias-aposito-gasa`) está aprobado y su página está hecha (1 ene 2027). **El menú «Aprende» de todas las páginas apunta a `aprende/index.html` (1 ene 2027), y la tarjeta de quemaduras del inicio, a su artículo:** cambiar esos enlaces al mover la carpeta.
 
 ## Redirecciones preparadas (1 ene 2027)
 
