@@ -357,3 +357,8 @@ Reemplaza, solo para los productos, «la web no vende ni muestra precios» (11 n
 - **«Aprende» en el inicio:** tres artículos en carrusel, en este orden: quemaduras por fuegos artificiales, qué apósito usar y diferencia entre gasa y apósito. Reemplazan las tres tarjetas anteriores.
 - **Los artículos viven en `aprende/<slug>/`,** con el slug del blog actual, para que la ruta se conserve al migrar.
 - **Datos personales en el sitio actual:** si aparece el nombre o la cédula de un paciente en Shopify, se corrige de inmediato, con aprobación de Jenny, sin esperar a la migración; y se pide a Google que borre el fragmento y vuelva a leer la página.
+
+## Equipo de la Unidad (1 ene 2027, Jenny)
+
+- **Se publican también** la Dra. Marianela Rojas, el Dr. Jesús Lozada y Carmen Ayala (enfermera), con los datos de sus piezas. Reemplaza «solo los cuatro» del 9 dic. El equipo de la web queda con siete personas (respuesta de la Dra. Milagros, 1 ene): Dra. Milagros Jaimes, Dr. Pedro Hinojosa, Dra. Risnel Cedeño, Dr. Jesús Lozada, Dra. Marianela Rojas, Lic. Zerimar Fernández y Carmen Ayala. Los demás médicos no se publican todavía y no se vuelve a preguntar por ellos; si Jenny lo indica, se agregan con su ficha.
+- **Carmen Ayala** va en «Cuidado de heridas», como Enfermería, sin especialidad médica.

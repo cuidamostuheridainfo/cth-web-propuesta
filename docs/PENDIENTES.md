@@ -1,6 +1,6 @@
 # PENDIENTES — Rediseño web de CTH
 
-Última actualización: 29 dic 2026.
+Última actualización: 1 ene 2027.
 
 ## Productos y pedido (4 dic)
 
@@ -112,7 +112,9 @@ Selección en `DECISIONES-VIGENTES.md` (15 dic). Siguen:
 
 - **Dra. Milagros:** validar los textos nuevos de `fisiatria.html`: «cicatrices que limitan el movimiento» en la lista, la tarjeta «Cicatrices que limitan el movimiento» y «mide cuánto se mueve cada articulación (evaluación funcional)».
 - **Reel del Dr. Carlos Blanca** sobre cicatrices que limitan el movimiento: Jenny pidió permiso para usarlo en la página. Si dicen que sí, es el video de Fisiatría que faltaba (subirlo al canal de YouTube cuando llegue la invitación).
-- El Dr. Carlos Blanca (Medicina Física) no está en el equipo de la web: entra en la pregunta 7 del comité (fichas de los médicos que faltan).
+- El Dr. Carlos Blanca (Medicina Física) no está en el equipo de la web: entra en la pregunta 7 del comité (fichas de los médicos que faltan). **1 ene 2027:** llegaron las fichas de la Dra. Marianela Rojas, el Dr. Jesús Lozada y Carmen Ayala (publicadas). **Cerrado el mismo día (respuesta de la Dra. Milagros al mensaje de Jenny):** el Dr. Carlos Blanca, la Dra. Julia Mendoza, la Dra. Lenys Peña y el Dr. José Gregorio Barrio no se publican todavía como parte del equipo. No se vuelve a preguntar por ellos.
+- **Estética facial del Dr. Lozada (1 ene 2027):** el comité pidió publicarla (21 dic), pero su pieza no la nombra y no está decidido dónde va mientras Cuidamos tu piel siga «Próximamente». No se agregó a su ficha.
+- **Pieza del Dr. Lozada:** dice «Cobrtura cutánea»; en la web va «Cobertura». Avisar a CTH para que corrijan la pieza.
 
 ## Artículos de Aprende en carrusel (21 dic; en el inicio desde el 29 dic)
 
@@ -151,7 +153,7 @@ Selección en `DECISIONES-VIGENTES.md` (15 dic). Siguen:
 - **Videos «Cómo llegar»:** CTH envía los originales de San Bernardino y Altamira (ver «Video guía a cada sede»).
 - **Láser:** cuando CTH avise que está armado, quitar «Próximamente» de la sección del láser de Unidad y revisar los textos con la Dra. Milagros (¿Para qué sirve?: várices y cuidado de la piel todavía no tienen texto validado).
 - **Avisar a la Dra. Milagros** de los dos cambios en sus textos: «ecografía Doppler» en la pregunta frecuente y el láser en «Próximamente» en Unidad. **15 dic:** va en la tabla de preguntas (pregunta 5).
-- **Enfermera Carmen:** Jenny pide a CTH su pieza (foto), su nombre completo y, si se publican, sus días y horario. Va en «Cuidado de heridas», con «Enfermería» y sin especialidad médica. No es la Carmen que atiende los correos de Shopify, salvo que CTH diga lo contrario.
+- ~~**Enfermera Carmen:** Jenny pide a CTH su pieza (foto), su nombre completo y, si se publican, sus días y horario. Va en «Cuidado de heridas», con «Enfermería» y sin especialidad médica. No es la Carmen que atiende los correos de Shopify, salvo que CTH diga lo contrario.~~ **Cerrado el 1 ene 2027:** llegó su pieza (Carmen Ayala) y está en Unidad.
 
 ## Para el comité (enviado el 19 nov)
 

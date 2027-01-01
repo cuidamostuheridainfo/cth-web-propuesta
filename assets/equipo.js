@@ -30,6 +30,7 @@
   9 dic 2026 (Jenny): solo se publican los especialistas con ficha de CTH. Los demás,
   y las especialidades que dependen de ellos, se agregan cuando CTH lo confirme
   (sus bloques están en el commit 963d1d0).
+  1 ene 2027 (Jenny): fichas de la Dra. Marianela Rojas, el Dr. Jesús Lozada y Carmen Ayala (enfermera).
 */
 window.CTH_EQUIPO = {
   heridas: {
@@ -40,7 +41,9 @@ window.CTH_EQUIPO = {
   especialidades: [
     { id: 'cg', nombre: 'Cirugía general' },
     { id: 'cc', nombre: 'Cirugía cardiovascular' },
+    { id: 'cp', nombre: 'Cirugía plástica' },
     { id: 'mg', nombre: 'Medicina general' },
+    { id: 'mi', nombre: 'Medicina interna e infectología' },
     { id: 'mf', nombre: 'Medicina física y rehabilitación', enlace: { texto: 'Conoce Fisiatría avanzada y terapia láser →', href: 'fisiatria.html' } },
     { id: 'nc', nombre: 'Nutrición clínica' },
     {
@@ -84,6 +87,38 @@ window.CTH_EQUIPO = {
         'Tratamiento de escleroterapia.'
       ],
       horario: 'Consulta: los miércoles, de 8:00 a. m. a 5:00 p. m.'
+    },
+    {
+      nombre: 'Dr. Jesús Lozada',
+      foto: 'assets/equipo/lozada.jpg',
+      especialidad: 'Cirugía plástica',
+      en: ['heridas', 'cp'],
+      areas: [
+        'Manejo quirúrgico de quemaduras.',
+        'Cobertura cutánea y reconstrucción.',
+        'Prevención de secuelas y cicatrices.'
+      ],
+      horario: 'Consulta: los jueves, de 8:00 a. m. a 12:00 p. m.'
+    },
+    {
+      nombre: 'Dra. Marianela Rojas',
+      foto: 'assets/equipo/rojas.jpg',
+      especialidad: 'Medicina interna e infectología',
+      en: ['heridas', 'mi'],
+      areas: [
+        'Manejo de infecciones en heridas.',
+        'Control de enfermedades de base.',
+        'Selección dirigida de antimicrobianos.'
+      ],
+      horario: 'Consulta: los jueves, de 8:00 a. m. a 12:00 p. m.'
+    },
+    {
+      nombre: 'Carmen Ayala',
+      foto: 'assets/equipo/ayala.jpg',
+      especialidad: 'Enfermería · Coordinadora de la Unidad de Cuidado Avanzado de Heridas',
+      en: ['heridas'],
+      areas: ['Especialista en atención de heridas.'],
+      horario: 'Atención: de lunes a viernes, de 8:00 a. m. a 5:00 p. m.'
     },
     {
       nombre: 'Lic. Zerimar Fernández',

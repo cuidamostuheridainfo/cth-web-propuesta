@@ -1,6 +1,6 @@
 # ESTADO — Rediseño web de CTH
 
-Última actualización: 29 dic 2026 (tres artículos de «Aprende» en carrusel, enlazados desde el inicio; nombre y cédula de una paciente retirados del sitio actual y de Google).
+Última actualización: 1 ene 2027 (fichas de la Dra. Marianela Rojas, el Dr. Jesús Lozada y la enfermera Carmen Ayala).
 
 ## Dónde estamos
 
@@ -13,6 +13,12 @@
 - **Hosting (19 nov):** el sitio final irá a Cloudflare Pages (plan gratuito), no a Netlify. Primero se migra la Cumbre; después, CTH.
 - El 9 nov se publicó la propuesta para la revisión del comité.
 - 11 nov: llegaron las respuestas a los puntos 2, 3 y parte del 4 del mensaje del 30 oct (detalle en `PENDIENTES.md`). El logo del grupo quedó elegido el 16 nov (completado). El feedback de Social Media todavía no llega.
+
+## 1 ene 2027
+
+- **Tres personas más en el equipo de Unidad,** con las piezas que envió CTH: Dr. Jesús Lozada (cirugía plástica, jueves de 8:00 a. m. a 12:00 p. m.), Dra. Marianela Rojas (medicina interna e infectología, jueves de 8:00 a. m. a 12:00 p. m.) y Carmen Ayala (enfermera, coordinadora de la Unidad, lunes a viernes de 8:00 a. m. a 5:00 p. m.). Son siete personas publicadas.
+- Vuelven los botones «Cirugía plástica» y «Medicina interna e infectología». Los tres salen también en «Cuidado de heridas».
+- Servicios: los de sus piezas. Retratos recortados de las piezas, en `assets/equipo/`.
 
 ## 23 y 29 dic 2026
 
@@ -180,7 +186,7 @@
 | Página | Módulo | Código de WhatsApp |
 |---|---|---|
 | `corporativo.html` | Corporativo e instituciones (Empresas, Aseguradoras, Instituciones, Hospitales clínicas y cirujanos, cómo trabajamos, formulario de propuesta) | `WEB-CORPORATIVO` |
-| `unidad.html` | Cuidamos tu herida (encabezado con videos «Cómo llegar», sedes, qué atendemos, ecografía Doppler con jornadas, láser «Próximamente», unidad multidisciplinaria con los cuatro especialistas publicados y OH Laboratorio, cómo te atendemos; 14 dic) | `WEB-UNIDAD` (jornadas: `WEB-ECOGRAFIA`) |
+| `unidad.html` | Cuidamos tu herida (encabezado con videos «Cómo llegar», sedes, qué atendemos, ecografía Doppler con jornadas, láser «Próximamente», unidad multidisciplinaria con las siete personas del equipo publicadas (1 ene) y OH Laboratorio, cómo te atendemos; 14 dic) | `WEB-UNIDAD` (jornadas: `WEB-ECOGRAFIA`) |
 | `atencion-domiciliaria.html` | Cuidamos tu herida | `WEB-DOMICILIO` |
 | `telemedicina.html` | Cuidamos tu herida | `WEB-TELEMEDICINA` |
 | `prevencion-de-complicaciones.html` | Prevención y cuidado de la piel (15 dic: para quien tiene una herida reciente o una cirugía programada; etapas de la cicatrización, cuándo prevenir, cómo funciona, ecografía Doppler y láser «Próximamente») | `WEB-PREVENCION` |
