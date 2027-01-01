@@ -368,4 +368,4 @@ Reemplaza, solo para los productos, «la web no vende ni muestra precios» (11 n
 - **Los artículos llevan la cabecera y el pie del sitio,** como las demás páginas.
 - **«¿Qué es un apósito?»** va como artículo normal, no en carrusel: responde la pregunta en la primera frase, que es lo que Google muestra.
 - **Lista de todos los artículos** en `aprende/index.html`, con los que se conservan según el inventario SEO.
-- **«Abierto ahora»** en las sedes y en el pie, con la hora de Caracas. CTH no atiende el 1 de enero, el 1 de mayo, el 24 de junio, el 5 de julio, el 12 de octubre ni el 25 de diciembre; los demás feriados, atiende normal.
+- **«Abierto ahora»** en las sedes y en el pie, con la hora de Caracas. CTH no atiende el 1 de enero, el 1 de mayo, el 24 de junio, el 5 de julio, el 12 de octubre ni el 25 de diciembre; los demás feriados, atiende normal. **La web no dice «cerrado»** ni por feriado ni por horario, porque CTH responde por WhatsApp: cuando las sedes no atienden, el aviso no sale.

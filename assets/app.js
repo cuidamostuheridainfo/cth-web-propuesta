@@ -225,39 +225,28 @@
       var a = el.closest('a'); if (a) a.setAttribute('aria-label', n ? 'Tu pedido: ' + n + (n === 1 ? ' producto' : ' productos') : 'Tu pedido: carrito de compras');
     });
   }
-  // «Abierto ahora» (1 ene 2027): <span data-abierto> dice si las sedes atienden en este momento, con la hora de Caracas,
-  // esté donde esté la persona. Las dos sedes tienen el mismo horario. Los feriados son los días en que CTH no atiende
-  // (Jenny, 1 ene 2027); en los demás feriados nacionales atiende normal. Si cambia el horario, se cambia aquí y en los textos.
-  var HORARIO = { dias: [1, 2, 3, 4, 5], abre: 8, cierra: 17, abreT: '8:00 a. m.', cierraT: '5:00 p. m.' };
-  var FERIADOS = ['1-1', '5-1', '6-24', '7-5', '10-12', '12-25']; // mes-día
-  var DIAS = ['el domingo', 'el lunes', 'el martes', 'el miércoles', 'el jueves', 'el viernes', 'el sábado'];
-  function esFeriado(d) { return FERIADOS.indexOf((d.getUTCMonth() + 1) + '-' + d.getUTCDate()) !== -1; } // d: medianoche UTC
-  function estadoSedes(ahora) {
+  // «Abierto ahora» (1 ene 2027): <span data-abierto> sale solo cuando las sedes atienden, con la hora de Caracas, esté donde
+  // esté la persona. Fuera de horario, el fin de semana y en feriado no se muestra nada: la web no dice «cerrado», porque CTH
+  // responde por WhatsApp (Jenny). Si cambia el horario, se cambia aquí y en los textos de las páginas.
+  var HORARIO = { dias: [1, 2, 3, 4, 5], abre: 8, cierra: 17, cierraT: '5:00 p. m.' };
+  var FERIADOS = ['1-1', '5-1', '6-24', '7-5', '10-12', '12-25']; // mes-día: las sedes no abren
+  function sedesAbiertas(ahora) {
     var c = new Date(ahora.getTime() - 4 * 36e5); // Venezuela: UTC-4 todo el año
-    var dia = new Date(Date.UTC(c.getUTCFullYear(), c.getUTCMonth(), c.getUTCDate()));
     var hora = c.getUTCHours() + c.getUTCMinutes() / 60;
-    function laborable(d) { return HORARIO.dias.indexOf(d.getUTCDay()) !== -1; }
-    var feriado = laborable(dia) && esFeriado(dia);
-    if (laborable(dia) && !feriado && hora >= HORARIO.abre && hora < HORARIO.cierra) return { k: 'abierto', t: 'Abierto ahora · hasta las ' + HORARIO.cierraT };
-    if (laborable(dia) && !feriado && hora < HORARIO.abre) return { k: 'cerrado', t: 'Cerrado ahora · abre hoy a las ' + HORARIO.abreT };
-    for (var i = 1; i < 12; i++) {
-      var d = new Date(dia.getTime() + i * 864e5);
-      if (laborable(d) && !esFeriado(d)) return { k: 'cerrado', t: (feriado ? 'Cerrado hoy por feriado' : 'Cerrado ahora') + ' · abre ' + (i === 1 ? 'mañana' : DIAS[d.getUTCDay()]) + ' a las ' + HORARIO.abreT };
-    }
-    return null;
+    return HORARIO.dias.indexOf(c.getUTCDay()) !== -1 && hora >= HORARIO.abre && hora < HORARIO.cierra &&
+      FERIADOS.indexOf((c.getUTCMonth() + 1) + '-' + c.getUTCDate()) === -1;
   }
   function pintarAbierto() {
-    var e = estadoSedes(new Date());
+    var si = sedesAbiertas(new Date());
     document.querySelectorAll('[data-abierto]').forEach(function (el) {
-      el.hidden = !e; if (!e) return;
-      el.textContent = '';
+      el.textContent = ''; el.style.cssText = ''; el.hidden = !si;
+      if (!si) return;
       el.style.cssText = 'align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 700;' + (el.getAttribute('data-abierto') === 'claro' ? ' color: #013451;' : ' color: #FFFFFF;');
-      el.appendChild(node('span', 'flex: 0 0 auto; width: 10px; height: 10px; border-radius: 999px; background: ' + (e.k === 'abierto' ? '#84B953' : '#9DB4BF') + ';'));
-      el.appendChild(node('span', '', e.t));
+      el.appendChild(node('span', 'flex: 0 0 auto; width: 10px; height: 10px; border-radius: 999px; background: #84B953;'));
+      el.appendChild(node('span', '', 'Abierto ahora · hasta las ' + HORARIO.cierraT));
     });
   }
   if (document.querySelector('[data-abierto]')) { pintarAbierto(); window.setInterval(pintarAbierto, 60000); }
-  window.CTH_ESTADO_SEDES = estadoSedes; // para probarlo con otra fecha
   contarPedido();
   window.addEventListener('storage', function (e) { if (!e.key || e.key === 'cth-pedido') contarPedido(); });
   window.addEventListener('cth-pedido', contarPedido);

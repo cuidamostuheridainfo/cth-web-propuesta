@@ -20,7 +20,7 @@
 - Vuelven los botones «Cirugía plástica» y «Medicina interna e infectología». Los tres salen también en «Cuidado de heridas».
 - Servicios: los de sus piezas. Retratos recortados de las piezas, en `assets/equipo/`.
 - **«Aprende» completo:** los tres artículos en carrusel llevan la cabecera, el menú, el carrito y el pie del sitio; página nueva de «¿Qué es un apósito?» (texto aprobado por la Dra. Milagros, más el aviso del hidrocoloide en el pie diabético), y lista de todos los artículos en `aprende/index.html`, adonde lleva «Ver todos los artículos». La lista tiene los 30 artículos que se conservan: cuatro con página nueva y 26 que, por ahora, abren la web actual.
-- **«Abierto ahora»:** en las dos sedes de Unidad y en el pie de todas las páginas, con la hora de Caracas. CTH no atiende el 1 de enero, el 1 de mayo, el 24 de junio, el 5 de julio, el 12 de octubre ni el 25 de diciembre: esos días dice «Cerrado hoy por feriado» y cuándo abre.
+- **«Abierto ahora»:** en las dos sedes de Unidad y en el pie de todas las páginas, con la hora de Caracas. CTH no atiende el 1 de enero, el 1 de mayo, el 24 de junio, el 5 de julio, el 12 de octubre ni el 25 de diciembre: esos días, los fines de semana y fuera de horario no se muestra nada.
 - **Imágenes más livianas:** fotos grandes en WebP (las de Atención domiciliaria, Telemedicina, Fisiatría, Corporativo, Cumbre y los artículos pesan menos de la mitad), carga diferida de las que están más abajo y medidas declaradas.
 - **Arreglos menores:** «Escríbenos» de Preguntas frecuentes abre WhatsApp (antes apuntaba a su propia sección); año del pie, 2027.
 - Pruebas con Playwright en las 20 páginas a 1280 y 390 px: sin errores, sin desborde, sin enlaces internos ni imágenes rotas.
