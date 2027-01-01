@@ -236,6 +236,6 @@
 - Cuidamos tu piel: fuera péptidos, otros servicios y beneficios; quedan tres áreas. Foto del encabezado con IA (Magnific, GPT 2.6): láser en la cara, en el consultorio de CTH.
 - Últimos espacios vacíos: Prevención, zonas de Atención domiciliaria, fecha de la Cumbre en el inicio y foto de `laser.html` con IA (135 créditos).
 - Enlaces: «Conocer la Cumbre», el logo del grupo, Ethical Shields AI y las cuatro tarjetas de heridas del inicio, que no llevaban a ninguna parte.
-- El menú del encabezado va directo a cada página, en las 41 páginas.
+- El menú del encabezado va directo a cada página, en las 41 páginas. Franja en Unidad hacia domicilio y telemedicina.
 - Cierre: documentos al día y lista «Qué falta para publicar» en `PENDIENTES.md`.
 - Para las otras marcas: en CTH, el logo del grupo y Ethical Shields AI ya llevan enlace. Queda a criterio de Jenny si la Cumbre hace lo mismo (ese chat lo lleva ella).
